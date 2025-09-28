@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"تىلدا سۈنئىي ئىدراك • شەخسىي سۈنئىي ئىدراك"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM گە خۇش كېلىسىز",
+                "description":"ئالىي تىل مودېللىرى بىلەن تەمىنلەنگەن شەخسىي سۈنئىي ئىدراك asistentiڭىز."
+            },
+            "onboarding_1":{
+                "title":"مودېللىرىڭىزنى تاللاڭ",
+                "description":"ئىھتىياجىڭىزغا ئەڭ ماس كېلىدىغان بىرنى تېپىش ئۈچۈن ھەر خىل سۈنئىي ئىدراك مودېللىرىدىن تاللاڭ"
+            },
+            "onboarding_2":{
+                "title":"تەبىئىي پاراڭلىشىڭ",
+                "description":"سۈنئىي ئىدراك asistentiڭىز بىلەن تەبىئىي پاراڭلاشتىڭ"
+            },
+            "onboarding_3":{
+                "title":"تەپسىلاتىنى ساقلاڭ",
+                "description":"جاۋاب ۋاقتى ۋە مودېل ئىقتىدارى ئۆلچىمىنى نازارەت قىلىڭ"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Terms & Privacy",
+            "tp_terms_title":"Terms",
+            "tp_privacy_title":"Privacy",
+            "tp_accept_checkbox":"Terms and Privacy Policy",
+            "tp_accept_button":"Accept"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ماڭا ھەممە نەرسىنى سورىسىڭىز بولىدۇ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"تىلدا سۈنئىي ��ىدراك • شەخسىي سۈنئىي ئىدراك",
+            "chat_select_model":"Model"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ከመስመር ውጭ AI • የግል AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ወደ ZentithLLM እንኳን ደህና መጡ",
+                "description":"የእርስዎ የግል አርቲፊሻል ኢንተለጀንስ ረዳት፣ የላቁ የቋንቋ ሞዴሎችን በመጠቀም የተሰራ ነው።"
+            },
+            "onboarding_1":{
+                "title":"ሞዴልዎን ይምረጡ",
+                "description":"ለፍላጎትዎ በጣም የሚስማማውን ለመምረጥ ከተለያዩ የ AI ሞ���ሎች ይምረጡ"
+            },
+            "onboarding_2":{
+                "title":"በተፈጥሮ ይወያዩ",
+                "description":"ከአርቲፊሻል ኢንተለጀንስ ረዳትዎ ጋር ተፈጥሯዊ ውይይቶችን ያድርጉ"
+            },
+            "onboarding_3":{
+                "title":"አፈጻጸምን ይከታተሉ",
+                "description":"የምላሽ ጊዜያትን እና የሞዴል አፈጻጸም መለኪያዎችን ይቆጣጠሩ"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"ውሎች እና ግላዊነት",
+            "tp_terms_title":"ውሎች",
+            "tp_privacy_title":"ግላዊነት",
+            "tp_accept_checkbox":"የውሎቹን እና የግላዊነት ፖሊሲውን አንብቤያለሁ እና እስማማለሁ",
+            "tp_accept_button":"ተቀበል"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ማንኛውንም ነገር ጠይቀኝ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ከመስመር ውጭ AI • የግል AI",
+            "chat_select_model":"ሞዴል ይምረጡ"
+        }
+    ]
+}

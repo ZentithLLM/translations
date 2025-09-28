@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Nje ya Mtandao • AI Binafsi"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Karibu ZentithLLM",
+                "description":"Msaidizi wako binafsi wa AI unaoendeshwa na lugha za hali ya juu."
+            },
+            "onboarding_1":{
+                "title":"Chagua Modeli Yako",
+                "description":"Chagua kutoka kwa modeli mbalimbali za AI ili kupata ile inayokidhi mahitaji yako."
+            },
+            "onboarding_2":{
+                "title":"Ongea kwa Asili",
+                "description":"Fanya mazungumzo ya kawaida na msaidizi wako wa AI."
+            },
+            "onboarding_3":{
+                "title":"Fuatilia Utendaji",
+                "description":"Fuata nyakati za majibu na vipimo vya utendaji wa modeli."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Sheria na Faragha",
+            "tp_terms_title":"Sheria",
+            "tp_privacy_title":"Faragha",
+            "tp_accept_checkbox":"Nimesoma na kukubali Sera ya Sheria na Faragha",
+            "tp_accept_button":"Kubali"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Nipeane chochote...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Nje ya Mtandao • AI Binafsi",
+            "chat_select_model":"Chagua Modeli"
+        }
+    ]
+}

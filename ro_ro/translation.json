@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Privat"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Bine ați venit la ZentithLLM",
+                "description":"Asistentul dvs. personal AI, operat de modele lingvistice avansate."
+            },
+            "onboarding_1":{
+                "title":"Alegeți Modelul Dvs.",
+                "description":"Selectați din diverse modele AI pentru a găsi cel mai potrivit nevoilor dvs."
+            },
+            "onboarding_2":{
+                "title":"Chat Natural",
+                "description":"Purtați conversa��ii naturale cu asistentul dvs. AI"
+            },
+            "onboarding_3":{
+                "title":"Monitorizați Performanța",
+                "description":"Monitorizați timpii de răspuns și metricile de performanță ale modelului"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termeni și Confidențialitate",
+            "tp_terms_title":"Termeni",
+            "tp_privacy_title":"Confidențialitate",
+            "tp_accept_checkbox":"Am citit și sunt de acord cu Termenii și Politica de Confidențialitate",
+            "tp_accept_button":"Accept"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Întreabă-mă orice...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Privat",
+            "chat_select_model":"Selectați Modelul"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "AI yeOffline • AI yePachivande"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Kugamuchirwa kuZentithLLM",
+                "description": "Mubatsiri wako weAI wega, achishandisa mitauro yepamusoro-soro."
+            },
+            "onboarding_1": {
+                "title": "Sarudza Muenzaniso Wako",
+                "description": "Sarudza kubva kune akasiyana ma-AI models kuti uwane iyo inonyatsokodzera zvaunoda."
+            },
+            "onboarding_2": {
+                "title": "Taura Zvakasikwa",
+                "description": "Gamuchira nhaurirano dzakasikwa nemubatsiri wako weAI."
+            },
+            "onboarding_3": {
+                "title": "Tarisa Kuita Kwazvo",
+                "description": "Tarisa nguva dzekupindura uye metrics dzekuita kwemamodels."
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Terms & Zvakavanzika",
+            "tp_terms_title": "Terms",
+            "tp_privacy_title": "Zvakavanzika",
+            "tp_accept_checkbox": "Ndaverenga uye ndabvumirana neTerms nePrivacy Policy",
+            "tp_accept_button": "Gamuchira"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Ndiudze chero chinhu...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "AI yeOffline • AI yePachivande",
+            "chat_select_model": "Sarudza Model"
+        }
+    ]
+}

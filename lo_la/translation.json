@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI ອอฟລາຍ • AI ສ່ວນຕົວ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ຍິນດີຕ້ອນຮັບສູ່ ZentithLLM",
+                "description":"ຜູ້ຊ່ວຍ AI ສ່ວນຕົວຂອງທ່ານ, ໃຊ້ພະລັງຂອງແບບຈຳລອງພາສາຂັ້ນສູງ."
+            },
+            "onboarding_1":{
+                "title":"ເລືອກແບບຈຳລອງຂອງທ່ານ",
+                "description":"ເລືອກຈາກແບບຈຳລອງ AI ຕ່າງໆ ເພື່ອຊອກຫາອັນທີ່ເໝາະສົມກັບຄວາມຕ້ອງການຂອງທ່ານທີ່ສຸດ"
+            },
+            "onboarding_2":{
+                "title":"ສົນທະນາແບບທຳມະຊາດ",
+                "description":"ສົນທະນາແບບທຳມະຊາດກັບຜູ້ຊ່ວຍ AI ຂອງທ່ານ"
+            },
+            "onboarding_3":{
+                "title":"ຕິດຕາມຜົນການດຳເນີນງານ",
+                "description":"ຕິດຕາມເວລາຕອບສະໜອງ ແລະ ຕົວຊີ້ວັດຜົນການດຳເນີນງານຂອງແບບຈຳລອງ"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"ຂໍ້ກຳນົດ ແລະ ນະໂຍบายຄວາມເປັນສ່ວນຕົວ",
+            "tp_terms_title":"ຂໍ້ກຳນົດ",
+            "tp_privacy_title":"ນະໂຍบายຄວາມເປັນສ່ວນຕົວ",
+            "tp_accept_checkbox":"ຂ້າພະເຈົ້າໄດ້ອ່ານ ແລະ ຕົກລົງເຫັນດີກັບຂໍ້ກຳນົດ ແລະ ນະໂຍบายຄວາມເປັນສ່ວນຕົວ",
+            "tp_accept_button":"ຍອມຮັບ"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ຖາມຂ້ອຍໄດ້ທຸກຢ່າງ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI ອอฟລາຍ • AI ສ່ວນຕົວ",
+            "chat_select_model":"ເລືອກແບບຈຳລອງ"
+        }
+    ]
+}

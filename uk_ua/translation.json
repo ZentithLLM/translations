@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Офлайн ШІ • Приватний ШІ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Ласкаво просимо до ZentithLLM",
+                "description":"Ваш особистий ШІ-асистент на базі передових мовних моделей."
+            },
+            "onboarding_1":{
+                "title":"Виберіть свою модель",
+                "description":"Виберіть з різних моделей ШІ, щоб знайти ту, яка найкраще відповідає вашим потребам"
+            },
+            "onboarding_2":{
+                "title":"Спілкуйтеся природно",
+                "description":"Ведіть природні розмови зі своїм ШІ-асистентом"
+            },
+            "onboarding_3":{
+                "title":"Відстежуйте продуктивність",
+                "description":"Відстежуйте час відгуку та метрики продуктивності моделі"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Умови та конфіденційність",
+            "tp_terms_title":"Умови",
+            "tp_privacy_title":"Конфіденційність",
+            "tp_accept_checkbox":"Я прочитав і погоджуюся з Умовами та Політикою конфіденційності",
+            "tp_accept_button":"Прийняти"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Запитай мене про що завгодно...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Офлайн ШІ • Приватний ШІ",
+            "chat_select_model":"Вибрати модель"
+        }
+    ]
+}

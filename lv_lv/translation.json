@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Bezsaistes AI • Privāts AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Laipni lūdzam ZentithLLM",
+                "description":"Jūsu personīgais AI palīgs, ko nodrošina uzlaboti valodu modeļi."
+            },
+            "onboarding_1":{
+                "title":"Izvēlieties savu modeli",
+                "description":"Izvēlieties no dažādiem AI modeļiem, lai atrastu to, kas vislabāk atbilst jūsu vajadzībām."
+            },
+            "onboarding_2":{
+                "title":"Tērzējiet dabiski",
+                "description":"Runājiet dabiski ar savu AI palīgu."
+            },
+            "onboarding_3":{
+                "title":"Sekojiet līdzi veiktspējai",
+                "description":"Uzraudzīt atbildes laikus un modeļa veiktspējas metriku."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Noteikumi un privātums",
+            "tp_terms_title":"Noteikumi",
+            "tp_privacy_title":"Privātums",
+            "tp_accept_checkbox":"Esmu izlasījis un piekrītu Noteikumiem un Privātuma politikai.",
+            "tp_accept_button":"Pieņemt"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Jautājiet man visu...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Bezsaistes AI • Privāts AI",
+            "chat_select_model":"Izvēlieties modeli"
+        }
+    ]
+}

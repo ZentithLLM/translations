@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Idahuza na Internet • AI Yihariye"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Murakaza neza kuri ZentithLLM",
+                "description":"Ubufasha bwawe bwa AI bwizewe ku mikino ngigisho yubuhanga buhanitse."
+            },
+            "onboarding_1":{
+                "title":"Hitamo Igipimo Cyawe",
+                "description":"Gira uhitemo ibipimo bitandukanye bya AI kugirango ubone ibikwiriye cyane ibyo ukeneye"
+            },
+            "onboarding_2":{
+                "title":"Biganira Bisanzwe",
+                "description":"Girana ibiganiro bisanzwe n'ubufasha bwawe bwa AI"
+            },
+            "onboarding_3":{
+                "title":"Genzura Imikorere",
+                "description":"Genzura igihe cyo gusubiza n'ibipimo by'imikorere y'igipimo"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Amategeko & Irebeho",
+            "tp_terms_title":"Amategeko",
+            "tp_privacy_title":"Irebeho",
+            "tp_accept_checkbox":"Ndasoma kandi nemeza Amategeko n'Amabwiriza y'Irebeho",
+            "tp_accept_button":"Byemeza"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Ndebere ikintu cyose...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Idahuza na Internet • AI Yihariye",
+            "chat_select_model":"Hitamo Igipimo"
+        }
+    ]
+}

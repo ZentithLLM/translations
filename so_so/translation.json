@@ -1,0 +1,44 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "AI Offline • AI Gaar ah"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Ku soo dhowow ZentithLLM",
+                "description": "Kaaliyahaaga AI ee shakhsiyaadka ah oo ay ku shaqeeyaan moodooyinka luqadda horumarsan."
+            },
+            "onboarding_1": {
+                "title": "Dooro Moodeelkaaga",
+                "description": "Ka soo xulo moodooyinka AI ee kala duwan si aad u hesho midka ugu habboon baahiyahaaga."
+            },
+            "onboarding_2": {
+                "title": "Si Dabiici ah Ula Xidhiidh",
+                "description": "La yeesho wada hadalo dabiici ah kaaliyahaaga AI."
+            },
+            "onboarding_3": {
+                "title": "La socodka Waxqabadka",
+                "description": "La socodka wakhtiyada jawaabta iyo cabbirrada waxqabadka moodelka."
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Shuruudaha & Qarsoonnimada",
+            "tp_terms_title": "Shuruudaha",
+            "tp_privacy_title": "Qarsoonnimada",
+            "tp_accept_checkbox": "Waan akhriyay waxaanan ku raacsanahay Shuruudaha iyo Siyaasadda Qarsoonnimada",
+            "tp_accept_button": "Aqbal"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "I weydii wax kasta...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "AI Offline • AI Gaar ah",
+            "chat_select_model": "Dooro Moodeelka"
+        }
+    ]
+}

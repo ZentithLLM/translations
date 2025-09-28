@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Офлајн АИ • Приватна АИ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Добредојдовте во ZentithLLM",
+                "description":"Вашиот личен АИ асистент напојуван од напредни јазични модели."
+            },
+            "onboarding_1":{
+                "title":"Изберете го вашиот модел",
+                "description":"Изберете од различни АИ модели за да го најдете оној што најдобро одговара на вашите потреби."
+            },
+            "onboarding_2":{
+                "title":"Разговарајте природно",
+                "description":"Водете природни разговори со вашиот АИ асистент."
+            },
+            "onboarding_3":{
+                "title":"Следете ја изведбата",
+                "description":"Следете ги времињата на одговор и метриките за перформансите на моделот."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Услови и приватност",
+            "tp_terms_title":"Услови",
+            "tp_privacy_title":"Приватност",
+            "tp_accept_checkbox":"Прочитав и се согласувам со Условите и Политиката за приватност",
+            "tp_accept_button":"Прифати"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Прашај ме нешто...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Офлајн АИ • Приватна АИ",
+            "chat_select_model":"Изберете модел"
+        }
+    ]
+}

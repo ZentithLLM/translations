@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI អอฟไลน์ • AI ឯកជន"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"សូមស្វាគមន៍មកកាន់ ZentithLLM",
+                "description":"ជំនួយការ AI ផ្ទាល់ខ្លួនរបស់អ្នក ដំណើរការដោយម៉ូដែលភាសាទំនើប"
+            },
+            "onboarding_1":{
+                "title":"ជ្រើសរើសម៉ូដែលរបស់អ្នក",
+                "description":"ជ្រើសរើសពី��៉ូដែល AI ផ្សេងៗគ្នា ដើម្បីស្វែងរកម៉ូដែលដែលសាកសមនឹងតម្រូវការរបស់អ្នកបំផុត"
+            },
+            "onboarding_2":{
+                "title":"ជជែកដោយធម្មជាតិ",
+                "description":"ជជែកដោយធម្មជាតិជាមួយជំនួយការ AI របស់អ្នក"
+            },
+            "onboarding_3":{
+                "title":"តាមដានការអនុវត្ត",
+                "description":"ត្រួតពិនិត្យពេលវេលាឆ្លើយតប និងសន្ទស្សន៍ការអនុវត្តម៉ូដែល"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"លក្ខខណ្ឌ និងឯកជនភាព",
+            "tp_terms_title":"លក្ខខណ្ឌ",
+            "tp_privacy_title":"ឯកជនភាព",
+            "tp_accept_checkbox":"ខ្ញុំបានអាន និងយ��់ព្រមលើលក្ខខណ្ឌ និងគោលការណ៍ឯកជនភាព",
+            "tp_accept_button":"យល់ព្រម"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"សួរខ្ញុំអ្វីក៏បាន...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI អอฟไลน์ • AI ឯកជន",
+            "chat_select_model":"ជ្រើសរើសម៉ូដែល"
+        }
+    ]
+}

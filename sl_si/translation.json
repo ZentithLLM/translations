@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI brez povezave • Zasebni AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Dobrodošli v ZentithLLM",
+                "description":"Vaš osebni AI-asistent, ki ga poganjajo napredni jezikovni modeli."
+            },
+            "onboarding_1":{
+                "title":"Izberite svoj model",
+                "description":"Izberite med različnimi AI-modeli, da najdete tistega, ki najbolje ustreza vašim potrebam."
+            },
+            "onboarding_2":{
+                "title":"Klepetajte naravno",
+                "description":"S svojim AI-asistentom vodite naravne pogovore."
+            },
+            "onboarding_3":{
+                "title":"Spremljajte uspešnost",
+                "description":"Spremljajte odzivne čase in metrike uspešnosti modela."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Pogoji in zasebnost",
+            "tp_terms_title":"Pogoji",
+            "tp_privacy_title":"Zasebnost",
+            "tp_accept_checkbox":"Prebral/a sem in se strinjam s Pogoji in Pravilnikom o zasebnosti.",
+            "tp_accept_button":"Sprejmi"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Vprašajte me karkoli...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI brez povezave • Zasebni AI",
+            "chat_select_model":"Izberite model"
+        }
+    ]
+}

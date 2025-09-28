@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI an-tserasera • AI manokana"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Tongasoa eto amin'ny ZentithLLM",
+                "description":"Ny mpanampy anao manokana, ampiasaina amin'ny maodely fiteny mandroso."
+            },
+            "onboarding_1":{
+                "title":"Mifidiana ny Maodelinao",
+                "description":"Mifidiana amin'ny maodely AI isan-karazany mba hahitana ilay mety indrindra amin'ny zavatra ilainao"
+            },
+            "onboarding_2":{
+                "title":"Mifandraisa amin'ny fomba voajanahary",
+                "description":"Manaova fifanakalozan-kevitra voajanahary amin'ny mpanampy AI anao"
+            },
+            "onboarding_3":{
+                "title":"Araho ny fampisehoana",
+                "description":"Araho ny fotoana famaliana sy ny metrika fampisehoana ny maodely"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Terms & Privacy",
+            "tp_terms_title":"Terms",
+            "tp_privacy_title":"Privacy",
+            "tp_accept_checkbox":"Vakiko sy nanaiky ny Terms sy ny Policy momba ny fiainana manokana aho",
+            "tp_accept_button":"Ekena"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Anontanio ahy izay tianao...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI an-tserasera • AI manokana",
+            "chat_select_model":"Mifidiana Maodely"
+        }
+    ]
+}

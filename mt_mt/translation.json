@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Privata"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Merħba f'ZentithLLM",
+                "description":"L-assistent tal-AI personali tiegħek imħaddem minn mudelli lingwistiċi avvanzati."
+            },
+            "onboarding_1":{
+                "title":"Agħżel il-Mudell Tiegħek",
+                "description":"Agħżel minn diversi mudelli tal-AI biex issib dak li l-aktar jaqbel mal-bżonnijiet tiegħek."
+            },
+            "onboarding_2":{
+                "title":"Chat b'mod naturali",
+                "description":"Staqsi konversazzjonijiet naturali mal-assistent tal-AI tiegħek."
+            },
+            "onboarding_3":{
+                "title":"Segwi l-Prestazzjoni",
+                "description":"Immonitorja l-ħinijiet ta' rispons u l-metriċi tal-prestazzjoni tal-mudell."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termini u Privatezza",
+            "tp_terms_title":"Termini",
+            "tp_privacy_title":"Privatezza",
+            "tp_accept_checkbox":"Qrajt u naqbel mat-Termini u l-Politika tal-Privatezza.",
+            "tp_accept_button":"Aċċetta"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Staqsini xi ħaġa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Privata",
+            "chat_select_model":"Agħżel Mudell"
+        }
+    ]
+}

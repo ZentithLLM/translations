@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Privaten AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Wëllkomm bei ZentithLLM",
+                "description":"Är perséinlech AI-Assistent ugedriwwe vun fortgeschratten Sproochmodeller."
+            },
+            "onboarding_1":{
+                "title":"Wielt Äre Modell",
+                "description":"Wielt aus verschiddene AI-Modeller fir deen ze fannen, deen am beschte passt."
+            },
+            "onboarding_2":{
+                "title":"Chat Natierlech",
+                "description":"Féiert natierlech Gespréicher mat Ärem AI-Assistent"
+            },
+            "onboarding_3":{
+                "title":"Track Performance",
+                "description":"Iwwerwaacht Äntwertzäiten a Modell Leeschtungsmetriken"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Konditioune & Privatsphär",
+            "tp_terms_title":"Konditioune",
+            "tp_privacy_title":"Privatsphär",
+            "tp_accept_checkbox":"Ech hunn d'Konditioune a Privatsphärspolitik gelies an averstanen",
+            "tp_accept_button":"Akzeptéieren"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Frot mech alles...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Privaten AI",
+            "chat_select_model":"Modell auswielen"
+        }
+    ]
+}

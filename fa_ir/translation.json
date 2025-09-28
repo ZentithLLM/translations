@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"هوش مصنوعی آفلاین • هوش مصنوعی خصوصی"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"به ZentithLLM خوش آمدید",
+                "description":"دستیار هوش مصنوعی شخصی شما که توسط مدل‌های زبان پیشرفته نیرو می‌گیرد."
+            },
+            "onboarding_1":{
+                "title":"مدل خود را انتخاب کنید",
+                "description":"از بین مدل‌های مختلف هوش مصنوعی انتخاب کنید تا مد��ی را بیابید که به بهترین وجه نیازهای شما را برآورده کند."
+            },
+            "onboarding_2":{
+                "title":"به طور طبیعی چت کنید",
+                "description":"با دستیار هوش مصنوعی خود گفتگوهای طبیعی داشته باشید."
+            },
+            "onboarding_3":{
+                "title":"عملکرد را پیگیری کنید",
+                "description":"زمان پاسخ‌دهی و معیارهای عملکرد مدل را نظارت کنید."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"شرایط و حریم خصوصی",
+            "tp_terms_title":"شرایط",
+            "tp_privacy_title":"حریم خصوصی",
+            "tp_accept_checkbox":"من شرایط و خط مشی رازداری را خوانده‌ام و با آن موافقم",
+            "tp_accept_button":"پذیرفتن"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"از من هر چیزی بپرسید...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"هوش مصنوعی آفلاین • هوش مصنوعی خصوصی",
+            "chat_select_model":"انتخاب مدل"
+        }
+    ]
+}

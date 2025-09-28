@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Ótengt gervigreind • Persónulegt gervigreind"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Velkomin(n) til ZentithLLM",
+                "description":"Þinn persónulegi gervigreindaraðstoðarmaður knúinn af háþróuðum tungumálalíkönum."
+            },
+            "onboarding_1":{
+                "title":"Veldu þína gerð",
+                "description":"Veldu úr ýmsum gervigreindarlíkönum til að finna það sem hentar þínum þörfum best."
+            },
+            "onboarding_2":{
+                "title":"Spjallaðu náttúrulega",
+                "description":"Hafðu eðlilegar samræður við gervigreindaraðstoðarmann þinn."
+            },
+            "onboarding_3":{
+                "title":"Fylgjast með afköstum",
+                "description":"Fylgstu með viðbragðstímum og mælikvörðum um frammistöðu líkana."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Skilmálar & Persónuvernd",
+            "tp_terms_title":"Skilmálar",
+            "tp_privacy_title":"Persónuvernd",
+            "tp_accept_checkbox":"Ég hef lesið og samþykki skilmála og persónuverndarstefnu.",
+            "tp_accept_button":"Samþykkja"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Spurðu mig að hverju sem er...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Ótengt gervigreind • Persónulegt gervigreind",
+            "chat_select_model":"Velja líkan"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI לא מקוון • AI פרטי"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ברוכים הבאים ל-ZentithLLM",
+                "description":"העוזר האישי שלך המופעל על ידי מודלים שפה מתקדמים."
+            },
+            "onboarding_1":{
+                "title":"בחר את המודל שלך",
+                "description":"בחר מבין מגוון מודלי AI כדי למצוא את המתאים ביותר לצרכיך"
+            },
+            "onboarding_2":{
+                "title":"שוחח באופן טבעי",
+                "description":"נהל שיחות טבעיות עם העוזר האישי שלך"
+            },
+            "onboarding_3":{
+                "title":"עקוב אחר ביצועים",
+                "description":"עקוב אחר זמני תגובה ומדדי ביצועי מודל"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"תנאים ופרטיות",
+            "tp_terms_title":"תנאים",
+            "tp_privacy_title":"פרטיות",
+            "tp_accept_checkbox":"קראתי ואני מסכים לתנאים ולמדיניות הפרטיות",
+            "tp_accept_button":"אשר"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"שאל אותי כל דבר...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI לא מקוון • AI פרטי",
+            "chat_select_model":"בחר מודל"
+        }
+    ]
+}

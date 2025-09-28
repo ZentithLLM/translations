@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Privat AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Velkommen til ZentithLLM",
+                "description":"Din personlige AI-assistent drevet af avancerede sprogmodeller."
+            },
+            "onboarding_1":{
+                "title":"Vælg Din Model",
+                "description":"Vælg mellem forskellige AI-modeller for at finde den, der passer bedst til dine behov"
+            },
+            "onboarding_2":{
+                "title":"Chat Naturligt",
+                "description":"Hav naturlige samtaler med din AI-assistent"
+            },
+            "onboarding_3":{
+                "title":"Spor Ydeevne",
+                "description":"Overvåg svartider og modelpræstationsmålinger"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Betingelser & Privatliv",
+            "tp_terms_title":"Betingelser",
+            "tp_privacy_title":"Privatliv",
+            "tp_accept_checkbox":"Jeg har læst og accepterer Betingelser og Privatlivspolitik",
+            "tp_accept_button":"Accepter"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Spørg mig om hvad som helst...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Privat AI",
+            "chat_select_model":"Vælg Model"
+        }
+    ]
+}

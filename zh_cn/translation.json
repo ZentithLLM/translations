@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"离线AI • 私人AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"欢迎来到ZentithLLM",
+                "description":"您的人工智能助手，由先进的语言模型提供支持。"
+            },
+            "onboarding_1":{
+                "title":"选择您的模型",
+                "description":"从各种AI模型中进行选择，找到最适合您需求的模型。"
+            },
+            "onboarding_2":{
+                "title":"自然对话",
+                "description":"与您的人工智能助手进行自然对话。"
+            },
+            "onboarding_3":{
+                "title":"跟踪性能",
+                "description":"监控响应时间和模型性能指标。"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"条款与隐私",
+            "tp_terms_title":"条款",
+            "tp_privacy_title":"隐私",
+            "tp_accept_checkbox":"我已阅读并同意《条款和隐私政策》",
+            "tp_accept_button":"接受"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"问我任何问题...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"离线AI • 私人AI",
+            "chat_select_model":"选择模型"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ඔෆ්ලයින් AI • පුද්ගලික AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM වෙත සාදරයෙන් පිළිගනිමු",
+                "description":"ඔබගේ පුද්ගලික AI සහායක, දියුණු භාෂා මාදිලි මගින් බලගන්වා ඇත."
+            },
+            "onboarding_1":{
+                "title":"ඔබේ මාදිලි (Model) තෝරන්න",
+                "description":"ඔබගේ අවශ්‍යතා සඳහා වඩාත් සුදුසු මාදිලි (model) සොයා ගැනීමට විවිධ AI මාදිලි වලින් තෝරන්න."
+            },
+            "onboarding_2":{
+                "title":"ස්වාභාවිකවම කතා කරන්න",
+                "description":"ඔබේ AI සහායකයා සමඟ ස්වාභාවික සංවාද පවත්වන්න."
+            },
+            "onboarding_3":{
+                "title":"කාර්ය සාධනය නිරීක්ෂණය කරන්න",
+                "description":"ප්‍රතිචාර කාලය සහ මාදිලි (model) කාර්ය සාධන මිනුම් නිරීක්ෂණය කරන්න."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"නීති සහ රහස්‍යතා",
+            "tp_terms_title":"නීති",
+            "tp_privacy_title":"රහස්‍යතා",
+            "tp_accept_checkbox":"මම නීති සහ රහස්‍යතා ප්‍රතිපත්තිය කියවා එකඟ වී ඇත",
+            "tp_accept_button":"පිළිගන්න"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"මට ඕනෑම දෙයක් අහන්න...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ඔෆ්ලයින් AI • පුද්ගලික AI",
+            "chat_select_model":"මාදිලි (Model) තෝරන්න"
+        }
+    ]
+}

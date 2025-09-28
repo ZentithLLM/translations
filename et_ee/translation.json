@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Võrguühenduseta tehisintellekt • Privaatne tehisintellekt"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Tere tulemast ZentithLLM-i",
+                "description":"Teie isiklik tehisintellekti assistent, mida toetavad täiustatud keelemudelid."
+            },
+            "onboarding_1":{
+                "title":"Vali oma mudel",
+                "description":"Valige erinevate tehisintellekti mudelite hulgast, et leida see, mis vastab teie vajadustele kõige paremini"
+            },
+            "onboarding_2":{
+                "title":"Vestle loomulikult",
+                "description":"Pidage loomulikke vestlusi oma tehisintellekti assistendiga"
+            },
+            "onboarding_3":{
+                "title":"Jälgi jõudlust",
+                "description":"Jälgige reageerimisaegu ja mudeli jõudluse mõõdikuid"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Tingimused ja privaatsus",
+            "tp_terms_title":"Tingimused",
+            "tp_privacy_title":"Privaatsus",
+            "tp_accept_checkbox":"Olen lugenud ja nõustun kasutustingimuste ja privaatsuspoliitikaga",
+            "tp_accept_button":"Nõustu"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Küsige minult kõike...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Võrguühenduseta tehisintellekt • Privaatne tehisintellekt",
+            "chat_select_model":"Vali mudel"
+        }
+    ]
+}

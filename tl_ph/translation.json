@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Pribadong AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Maligayang Pagdating sa ZentithLLM",
+                "description":"Ang iyong personal na AI assistant na pinapagana ng mga advanced na language model."
+            },
+            "onboarding_1":{
+                "title":"Piliin ang Iyong Modelo",
+                "description":"Pumili mula sa iba't ibang AI model upang mahanap ang pinakaangkop sa iyong mga pangangailangan"
+            },
+            "onboarding_2":{
+                "title":"Makipag-usap nang Natural",
+                "description":"Magkaroon ng natural na pakikipag-usap sa iyong AI assistant"
+            },
+            "onboarding_3":{
+                "title":"Subaybayan ang Pagganap",
+                "description":"Subaybayan ang mga oras ng tugon at mga sukatan ng pagganap ng modelo"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Mga Tuntunin at Privacy",
+            "tp_terms_title":"Mga Tuntunin",
+            "tp_privacy_title":"Privacy",
+            "tp_accept_checkbox":"Nabasa ko na at sumasang-ayon ako sa Mga Tuntunin at Patakaran sa Privacy",
+            "tp_accept_button":"Tanggapin"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Magtanong ka ng kahit ano...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Pribadong AI",
+            "chat_select_model":"Piliin ang Modelo"
+        }
+    ]
+}

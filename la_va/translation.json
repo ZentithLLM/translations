@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Inops • Privata AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Gratia tibi, ZentithLLM",
+                "description":"Tua personalis adiutor AI potestate linguarum provectarum."
+            },
+            "onboarding_1":{
+                "title":"Elige tuum Exemplar",
+                "description":"Eligere ex variis AI exemplis ut invenias unum quod necessitatibus tuis optime convenit."
+            },
+            "onboarding_2":{
+                "title":"Dispute Naturaliter",
+                "description":"Habere naturalem sermonem cum adiutore tuo AI."
+            },
+            "onboarding_3":{
+                "title":"Sequere Effectum",
+                "description":"Monitor responsi tempora et exemplarium effectus metrics."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termini & Secretum",
+            "tp_terms_title":"Termini",
+            "tp_privacy_title":"Secretum",
+            "tp_accept_checkbox":"Legi et consensi Terminos et consilium Secreti",
+            "tp_accept_button":"Accipe"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Interroga me aliquid...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Inops • Privata AI",
+            "chat_select_model":"Elige Exemplar"
+        }
+    ]
+}

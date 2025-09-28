@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"अफलाइन एआई • निजी एआई"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM मा स्वागत छ",
+                "description":"तपाईंको व्यक्तिगत एआई सहायक, उन्नत भाषा मोडेलहरूद्वारा सञ्चालित।"
+            },
+            "onboarding_1":{
+                "title":"तपाईंको मोडेल छान्नुहोस्",
+                "description":"विभिन्न एआ��� मोडेलहरूबाट छनौट गर्नुहोस् ताकि तपाईंको आवश्यकताको लागि सबैभन्दा उपयुक्त फेला पार्न सक्नुहोस्"
+            },
+            "onboarding_2":{
+                "title":"स्वाभाविक रूपमा च्याट गर्नुहोस्",
+                "description":"तपाईंको एआई सहायकसँग स्वाभाविक कुराकानी गर्नुहोस्"
+            },
+            "onboarding_3":{
+                "title":"प्रदर्शन ट्र्याक गर्नुहोस्",
+                "description":"प्रतिक्रिया समय र मोडेल प्रदर्शन मेट्रिक्स अनुगमन गर्नुहोस्"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"नियम र गोपनीयता",
+            "tp_terms_title":"नियमहरू",
+            "tp_privacy_title":"गोपनीयता",
+            "tp_accept_checkbox":"मैले नियम र गोपनीयता नीति पढेको छु र सहमत छु",
+            "tp_accept_button":"स्वीकार गर्नुहोस्"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"मलाई जे पनि सोध्नुहोस्...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"अफलाइन एआई • निजी एआई",
+            "chat_select_model":"मोडेल चयन गर्नुहोस्"
+        }
+    ]
+}

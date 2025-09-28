@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Անցանց AI • Մասնավոր AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Բարի գալուստ ZentithLLM",
+                "description":"Ձեր անձնական AI օգնականը՝ հագեցած առաջադեմ լեզվական մոդելներով։"
+            },
+            "onboarding_1":{
+                "title":"Ընտրեք Ձեր Մոդելը",
+                "description":"Ընտրեք տարբեր AI մոդելներից՝ ձեր կարիքներին լավագույնս համապատասխանողը գտնելո�� համար։"
+            },
+            "onboarding_2":{
+                "title":"Զրուցեք Բնականաբար",
+                "description":"Մասնակցեք բնական զրույցների ձեր AI օգնականի հետ։"
+            },
+            "onboarding_3":{
+                "title":"Հետևեք Կատարողականին",
+                "description":"Հետևեք պատասխանների ժամանակին և մոդելի կատարողականի չափանիշներին։"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Պայմաններ և Գաղտնիություն",
+            "tp_terms_title":"Պայմաններ",
+            "tp_privacy_title":"Գաղտնիություն",
+            "tp_accept_checkbox":"Ես կարդացել եմ և համաձայնվում եմ Պայմաններին և Գաղտնիության Քաղաքականությանը",
+            "tp_accept_button":"Ընդունել"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Հարցրո՛ւ ինձ ամեն ��նչ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Անցանց AI • Մասնավոր AI",
+            "chat_select_model":"Ընտրել Մոդել"
+        }
+    ]
+}

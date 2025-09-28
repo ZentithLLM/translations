@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Lineako AI • Pribatua AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Ongi etorri ZentithLLM-era",
+                "description":"Zure AI pertsonala, hizkuntza-eredu aurreratuek bultzatuta."
+            },
+            "onboarding_1":{
+                "title":"Aukeratu Zure Modela",
+                "description":"Aukeratu AI modelo desberdinetatik zure beharretara hobekien egokitzen dena aurkitzeko"
+            },
+            "onboarding_2":{
+                "title":"Txateatu Naturaltasunez",
+                "description":"Eman elkarrizketa naturalak zure AI laguntzailearekin"
+            },
+            "onboarding_3":{
+                "title":"Jarraitu Errendimendua",
+                "description":"Monitorizatu erantzun-denborak eta modeloaren errendimendu-metrikak"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Baldintzak eta Pribatutasuna",
+            "tp_terms_title":"Baldintzak",
+            "tp_privacy_title":"Pribatutasuna",
+            "tp_accept_checkbox":"Baldintzak eta Pribatutasun Politika irakurri eta onartu ditut",
+            "tp_accept_button":"Onartu"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Galdidazu edozer...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Lineako AI • Pribatua AI",
+            "chat_select_model":"Aukeratu Modela"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ਔਫਲਾਈਨ AI • ਪ੍ਰਾਈਵੇਟ AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ",
+                "description":"ਤੁਹਾਡਾ ਨਿੱਜੀ AI ਸਹਾਇਕ, ਜੋ ਕਿ ਐਡਵਾਂਸਡ ਭਾਸ਼ਾ ਮਾਡਲਾਂ ਦੁਆਰਾ ਸੰਚਾਲਿਤ ਹੈ।"
+            },
+            "onboarding_1":{
+                "title":"ਆਪਣਾ ਮਾਡਲ ਚੁਣੋ",
+                "description":"ਆਪਣੀਆਂ ਲੋੜਾਂ ਦ��� ਅਨੁਸਾਰ ਸਭ ਤੋਂ ਵਧੀਆ ਮਾਡਲ ਲੱਭਣ ਲਈ ਵੱਖ-ਵੱਖ AI ਮਾਡਲਾਂ ਵਿੱਚੋਂ ਚੁਣੋ।"
+            },
+            "onboarding_2":{
+                "title":"ਕੁਦਰਤੀ ਤੌਰ 'ਤੇ ਗੱਲਬਾਤ ਕਰੋ",
+                "description":"ਆਪਣੇ AI ਸਹਾਇਕ ਨਾਲ ਕੁਦਰਤੀ ਗੱਲਬਾਤ ਕਰੋ।"
+            },
+            "onboarding_3":{
+                "title":"ਪ੍ਰਦਰਸ਼ਨ ਨੂੰ ਟਰੈਕ ਕਰੋ",
+                "description":"ਜਵਾਬ ਦੇਣ ਦੇ ਸਮੇਂ ਅਤੇ ਮਾਡਲ ਦੀ ਕਾਰਗੁਜ਼ਾਰੀ ਦੇ ਮੈਟ੍ਰਿਕਸ ਦੀ ਨਿਗਰਾਨੀ ਕਰੋ।"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"ਨਿਯਮ ਅਤੇ ਗੋਪਨੀਯਤਾ",
+            "tp_terms_title":"ਨਿਯਮ",
+            "tp_privacy_title":"ਗੋਪਨੀਯਤਾ",
+            "tp_accept_checkbox":"ਮੈਂ ਨਿਯਮਾਂ ਅਤੇ ਗੋਪਨੀਯਤਾ ਨੀਤੀ ਪੜ੍ਹ ਲਈ ਹੈ ਅਤੇ ਸਹਿਮਤ ਹਾਂ",
+            "tp_accept_button":"ਸਵੀਕਾਰ ਕਰੋ"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ਮੈਨੂੰ ਕੁਝ ਵੀ ਪੁੱਛੋ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ਔਫਲਾਈਨ AI • ਪ੍ਰਾਈਵੇਟ AI",
+            "chat_select_model":"ਮਾਡਲ ਚੁਣੋ"
+        }
+    ]
+}

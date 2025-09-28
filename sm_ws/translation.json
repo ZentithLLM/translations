@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Lē Lē Malosi • AI Lē Lē Malosi"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Talofa i le ZentithLLM",
+                "description":"O lau lava AI fesoasoani faʻaogaina e faʻamodels gagana maualuluga."
+            },
+            "onboarding_1":{
+                "title":"Filifili Lau Fa'ata'ita'iga",
+                "description":"Filifili mai faʻataʻitaʻiga eseese AI ina ia maua le tasi e sili ona fetaui ma ou manaʻoga."
+            },
+            "onboarding_2":{
+                "title":"Talanoa Fa'atasi",
+                "description":"Ia faʻamatalaga masani ma lau AI fesoasoani."
+            },
+            "onboarding_3":{
+                "title":"Su'esu'e Fa'atinoga",
+                "description":"Su'esu'e taimi tali ma fua fa'atatau fa'atinoga fa'ata'ita'iga."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Tu'utu'uga & Fa'alilolilo",
+            "tp_terms_title":"Tu'utu'uga",
+            "tp_privacy_title":"Fa'alilolilo",
+            "tp_accept_checkbox":"Ua ou faitau ma malilie i Tu'utu'uga ma Fa'alilolilo Fa'iga",
+            "tp_accept_button":"Talia"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Talosaga mai ia te au se mea...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Lē Lē Malosi • AI Lē Lē Malosi",
+            "chat_select_model":"Filifili Fa'ata'ita'iga"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Luar Talian • AI Peribadi"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Selamat datang ke ZentithLLM",
+                "description":"Pembantu AI peribadi anda dikuasakan oleh model bahasa termaju."
+            },
+            "onboarding_1":{
+                "title":"Pilih Model Anda",
+                "description":"Pilih daripada pelbagai model AI untuk mencari yang paling sesuai dengan keperluan anda"
+            },
+            "onboarding_2":{
+                "title":"Sembang Secara Semulajadi",
+                "description":"Lakukan perbualan semula jadi dengan pembantu AI anda"
+            },
+            "onboarding_3":{
+                "title":"Jejaki Prestasi",
+                "description":"Pantau masa respons dan metrik prestasi model"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Terma & Privasi",
+            "tp_terms_title":"Terma",
+            "tp_privacy_title":"Privasi",
+            "tp_accept_checkbox":"Saya telah membaca dan bersetuju dengan Terma dan Dasar Privasi",
+            "tp_accept_button":"Terima"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Tanya saya apa sahaja...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Luar Talian • AI Peribadi",
+            "chat_select_model":"Pilih Model"
+        }
+    ]
+}

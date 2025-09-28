@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Оффлайн ИИ • Шәхси ИИ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM - га рәхим итегез",
+                "description":"Сезнең шәхси ярдәмче ИИ, ул алдынгы тел модельләре белән эшли."
+            },
+            "onboarding_1":{
+                "title":"Үз моделегезне сайлагыз",
+                "description":"Төрле ИИ модельләреннән сайлап, сезнең ихтыяҗларыгызга иң туры килгәнен табыгыз"
+            },
+            "onboarding_2":{
+                "title":"Табигый сөйләшегез",
+                "description":"Сезнең ярдәмче ИИ белән табигый әңгәмәләр алып барыгыз."
+            },
+            "onboarding_3":{
+                "title":"Эшчәнлекне күзәтегез",
+                "description":"Җавап бирү вакытларын һәм модельнең эшчәнлек метрикасын күзәтегез."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Шартлар һәм Хосусыйлык",
+            "tp_terms_title":"Шартлар",
+            "tp_privacy_title":"Хосусыйлык",
+            "tp_accept_checkbox":"Мин Шартларны һәм Хосусыйлык Сәясәтен укыдым һәм ризамын",
+            "tp_accept_button":"Кабул итәргә"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Миңа берәр нәрсә сора...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Оффлайн ИИ • Шәхси ИИ",
+            "chat_select_model":"Модельне сайлагыз"
+        }
+    ]
+}

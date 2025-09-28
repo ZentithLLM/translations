@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Privé"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Byenveni nan ZentithLLM",
+                "description":"Asistan AI pèsonèl ou ki mache ak gwo modèl lang yo."
+            },
+            "onboarding_1":{
+                "title":"Chwazi Modèl Ou",
+                "description":"Chwazi nan divès modèl AI pou jwenn sa ki pi bon pou bezwen ou yo"
+            },
+            "onboarding_2":{
+                "title":"Pale Natirèlman",
+                "description":"Fè konvèsasyon natirèl ak asistan AI ou a"
+            },
+            "onboarding_3":{
+                "title":"Swiv Pèfòmans",
+                "description":"Siveye tan repons yo ak mezi pèfòmans modèl la"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Tèm & Konfidansyalite",
+            "tp_terms_title":"Tèm",
+            "tp_privacy_title":"Konfidansyalite",
+            "tp_accept_checkbox":"Mwen li epi mwen dakò ak Tèm ak Règleman Konfidansyalite yo",
+            "tp_accept_button":"Aksepte"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Mande m anyen...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Privé",
+            "chat_select_model":"Chwazi Modèl"
+        }
+    ]
+}

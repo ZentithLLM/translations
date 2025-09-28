@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ʻIke ʻole ʻia • Ponoʻī AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Aloha ʻoe iā ZentithLLM",
+                "description":"ʻO kāu kōkua AI pilikino i hoʻohana ʻia e nā kumu hoʻohālike ʻōlelo kiʻekiʻe."
+            },
+            "onboarding_1":{
+                "title":"Koho i kāu Mākaʻi",
+                "description":"E koho mai i nā kumu hoʻohālike AI like ʻole e ʻike i ka mea kūpono loa no kou mau pono."
+            },
+            "onboarding_2":{
+                "title":"Kamaʻilio Maʻalahi",
+                "description":"E kamaʻilio maʻalahi me kāu kōkua AI."
+            },
+            "onboarding_3":{
+                "title":"Nānā i ka Hana",
+                "description":"E nānā i nā manawa pane a me nā ana hana kumu hoʻohālike."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Nā ʻĀpono & Nā Kulekele Pilikino",
+            "tp_terms_title":"Nā ʻĀpono",
+            "tp_privacy_title":"Nā Kulekele Pilikino",
+            "tp_accept_checkbox":"Ua heluhelu au a ʻae hoʻi au i nā ʻĀpono a me ke Kulekele Pilikino",
+            "tp_accept_button":"ʻAe"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"E nīnau mai iaʻu i kekahi mea...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ʻIke ʻole ʻia • Ponoʻī AI",
+            "chat_select_model":"Koho i ke kumu hoʻohālike"
+        }
+    ]
+}

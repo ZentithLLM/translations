@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Аўтаномны ІІ • прыватны ІІ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Сардэчна запрашаем у ZentithLLM",
+                "description":"Ваш асабісты ІІ-асістэнт на базе сучасных моўных мадэляў."
+            },
+            "onboarding_1":{
+                "title":"Выберыце сваю мадэль",
+                "description":"Выбірайце з розных ІІ-мадэляў, каб знайсці тую, якая найлепш адпавяда�� вашым патрэбам."
+            },
+            "onboarding_2":{
+                "title":"Чатыруйце натуральна",
+                "description":"Вядзіце натуральныя размовы з вашым ІІ-асістэнтам."
+            },
+            "onboarding_3":{
+                "title":"Адсочвайце прадукцыйнасць",
+                "description":"Адсочвайце час адказу і метрыкі прадукцыйнасці мадэлі."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Умовы і прыватнасць",
+            "tp_terms_title":"Умовы",
+            "tp_privacy_title":"Прыватнасць",
+            "tp_accept_checkbox":"Я прачытаў і згаджаюся з Умовамі і Палітыкай прыватнасці.",
+            "tp_accept_button":"Прыняць"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Спытайце мяне пра што заўгодна...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Аўтаномны ІІ • прыватны ІІ",
+            "chat_select_model":"Выбраць мадэль"
+        }
+    ]
+}

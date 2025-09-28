@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline-tekoäly • Yksityinen tekoäly"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Tervetuloa ZentithLLM:ään",
+                "description":"Henkilökohtainen tekoälyavustajasi, joka toimii kehittyneillä kielimalleilla."
+            },
+            "onboarding_1":{
+                "title":"Valitse mallisi",
+                "description":"Valitse useista tekoälymalleista löytääksesi tarpeisiisi parhaiten sopivan."
+            },
+            "onboarding_2":{
+                "title":"Keskustele luonnollisesti",
+                "description":"Käy luonnollisia keskusteluja tekoälyavustajasi kanssa."
+            },
+            "onboarding_3":{
+                "title":"Seuraa suorituskykyä",
+                "description":"Seuraa vastausaikoja ja mallin suorituskykymittareita."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Ehdot ja tietosuoja",
+            "tp_terms_title":"Ehdot",
+            "tp_privacy_title":"Tietosuoja",
+            "tp_accept_checkbox":"Olen lukenut ja hyväksyn käyttöehdot ja tietosuojakäytännön",
+            "tp_accept_button":"Hyväksy"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Kysy mitä tahansa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline-tekoäly • Yksityinen tekoäly",
+            "chat_select_model":"Valitse malli"
+        }
+    ]
+}

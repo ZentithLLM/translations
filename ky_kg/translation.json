@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Офлайн AI • Жеке AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLMге кош келиңиз",
+                "description":"Өркүндөтүлгөн тил моделдери менен иштеген сиздин жеке AI жардамчыңыз."
+            },
+            "onboarding_1":{
+                "title":"Моделиңизди тандаңыз",
+                "description":"Сиздин муктаждыктарыңызга эң туура келген моделди табуу үчүн ар кандай AI моделдеринин арасынан тандаңыз."
+            },
+            "onboarding_2":{
+                "title":"Табигый сүйлөшүңүз",
+                "description":"AI жардамчыңыз менен табигый баарлашыңыз."
+            },
+            "onboarding_3":{
+                "title":"Аткарууну көзөмөлдө��",
+                "description":"Жооп берүү убакыттарын жана моделдин аткаруу көрсөткүчтөрүн көзөмөлдөңүз."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Шарттар жана Купуялык",
+            "tp_terms_title":"Шарттар",
+            "tp_privacy_title":"Купуялык",
+            "tp_accept_checkbox":"Мен Шарттарды жана Купуялык саясатын окуп, макулмун",
+            "tp_accept_button":"Кабыл алуу"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Мага эмнени сурасаңыз да сураңыз...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Офлайн AI • Жеке AI",
+            "chat_select_model":"Моделди тандоо"
+        }
+    ]
+}

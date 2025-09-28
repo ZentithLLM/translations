@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Pribado nga AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Maayong pag-abot sa ZentithLLM",
+                "description":"Ang imong personal nga AI assistant nga gipaandar sa mga advanced nga language model."
+            },
+            "onboarding_1":{
+                "title":"Pilia ang Imong Modelo",
+                "description":"Pumili gikan sa lain-laing mga AI model aron makaplagan ang labing angay sa imong mga panginahanglan"
+            },
+            "onboarding_2":{
+                "title":"Makigsulti nga Natural",
+                "description":"Makig-istorya og natural sa imong AI assistant"
+            },
+            "onboarding_3":{
+                "title":"Subay sa Pagganap",
+                "description":"Bantayi ang mga oras sa tubag ug mga sukatan sa pagganap sa modelo"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Mga Termino ug Pagkapribado",
+            "tp_terms_title":"Mga Termino",
+            "tp_privacy_title":"Pagkapribado",
+            "tp_accept_checkbox":"Nabasa nako ug uyon ko sa mga Termino ug Patakaran sa Pagkapribado",
+            "tp_accept_button":"Dawata"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Pangutan-a ko og bisan unsa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Pribado nga AI",
+            "chat_select_model":"Pilia ang Modelo"
+        }
+    ]
+}

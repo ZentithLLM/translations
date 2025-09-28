@@ -1,0 +1,44 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "Offline KI • Private KI"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Willkommen bei ZentithLLM",
+                "description": "Ihr persönlicher KI-Assistent, angetrieben von fortschrittlichen Sprachmodellen."
+            },
+            "onboarding_1": {
+                "title": "Wählen Sie Ihr Modell",
+                "description": "Wählen Sie aus verschiedenen KI-Modellen, um dasjenige zu finden, das Ihren Anforderungen am besten entspricht."
+            },
+            "onboarding_2": {
+                "title": "Chatten Sie natürlich",
+                "description": "Führen Sie natürliche Gespräche mit Ihrem KI-Assistenten."
+            },
+            "onboarding_3": {
+                "title": "Leistung verfolgen",
+                "description": "Überwachen Sie Antwortzeiten und Modellleistungskennzahlen."
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Allgemeine Geschäftsbedingungen & Datenschutz",
+            "tp_terms_title": "Bedingungen",
+            "tp_privacy_title": "Datenschutz",
+            "tp_accept_checkbox": "Ich habe die Allgemeinen Geschäftsbedingungen und die Datenschutzrichtlinie gelesen und stimme ihnen zu",
+            "tp_accept_button": "Akzeptieren"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Fragen Sie mich alles...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "Offline KI • Private KI",
+            "chat_select_model": "Modell auswählen"
+        }
+    ]
+}

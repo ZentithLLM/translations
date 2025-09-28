@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Malreta AI • Privata AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Bonvenon al ZentithLLM",
+                "description":"Via persona AI-asistanto funkciigita per altnivelaj lingvaj modeloj."
+            },
+            "onboarding_1":{
+                "title":"Elektu Vian Modelon",
+                "description":"Elektu el diversaj AI-modeloj por trovi tiun, kiu plej taŭgas al viaj bezonoj"
+            },
+            "onboarding_2":{
+                "title":"Babilu Nature",
+                "description":"Havu naturajn konversaciojn kun via AI-asistanto"
+            },
+            "onboarding_3":{
+                "title":"Spuri Agadon",
+                "description":"Monitoru respondajn tempojn kaj modelajn agado-mezurojn"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Terminoj kaj Privateco",
+            "tp_terms_title":"Terminoj",
+            "tp_privacy_title":"Privateco",
+            "tp_accept_checkbox":"Mi legis kaj konsentas kun la Terminoj kaj Privateca Politiko",
+            "tp_accept_button":"Akcepti"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Demandu min ion ajn...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Malreta AI • Privata AI",
+            "chat_select_model":"Elektu Modelon"
+        }
+    ]
+}

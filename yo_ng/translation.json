@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Ìpamọ́ AI • Ara ẹni AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Karun si ZentithLLM",
+                "description":"Oluranlọwọ AI ti ara ẹni rẹ ti awọn awoṣe ede ti ilọsiwaju pese."
+            },
+            "onboarding_1":{
+                "title":"Yan Awoṣe Rẹ",
+                "description":"Yan lati inu awọn awoṣe AI oriṣiriṣi lati wa eyi ti o ba awọn iwulo rẹ mu julọ."
+            },
+            "onboarding_2":{
+                "title":"Sọrọ Ni Ailagbara",
+                "description":"Ni awọn ibaraẹnisọrọ adayeba pẹlu oluranlọwọ AI rẹ"
+            },
+            "onboarding_3":{
+                "title":"Tọpa Iṣẹ",
+                "description":"Ṣe abojuto awọn akoko idahun ati awọn metrics iṣẹ awoṣe"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Awọn ofin & Aṣiri",
+            "tp_terms_title":"Awọn ofin",
+            "tp_privacy_title":"Ìpamọ́",
+            "tp_accept_checkbox":"Mo ti ka ati pe mo gba si Awọn ofin ati Afihan Aṣiri",
+            "tp_accept_button":"Gba"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Beere ohun gbogbo lọwọ mi...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Ìpamọ́ AI • Ara ẹni AI",
+            "chat_select_model":"Yan Awoṣe"
+        }
+    ]
+}

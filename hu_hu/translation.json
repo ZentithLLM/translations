@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Privát AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Üdvözöljük a ZentithLLM-ben",
+                "description":"Az Ön személyes AI asszisztense, amelyet fejlett nyelvi modellek működtetnek."
+            },
+            "onboarding_1":{
+                "title":"Válassza ki a modelljét",
+                "description":"Válasszon a különböző AI modellek közül, hogy megtalálja az igényeinek leginkább megfelelőt"
+            },
+            "onboarding_2":{
+                "title":"Csevegjen természetesen",
+                "description":"Beszélgessen természetesen az AI asszisztensevel"
+            },
+            "onboarding_3":{
+                "title":"Kövesse nyomon a teljesítményt",
+                "description":"Figyelje a válaszidőket és a modell teljesítménymutatóit"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Feltételek és Adatvédelem",
+            "tp_terms_title":"Feltételek",
+            "tp_privacy_title":"Adatvédelem",
+            "tp_accept_checkbox":"Elolvastam és elfogadom a Feltételeket és az Adatvédelmi irányelveket",
+            "tp_accept_button":"Elfogadom"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Kérdezzen bármit...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Privát AI",
+            "chat_select_model":"Modell kiválasztása"
+        }
+    ]
+}

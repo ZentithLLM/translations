@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"IA sin conexión • IA privada"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Bienvenido a ZentithLLM",
+                "description":"Tu asistente de IA personal impulsado por modelos de lenguaje avanzados."
+            },
+            "onboarding_1":{
+                "title":"Elige tu modelo",
+                "description":"Selecciona entre varios modelos de IA para encontrar el que mejor se adapte a tus necesidades."
+            },
+            "onboarding_2":{
+                "title":"Chatea de forma natural",
+                "description":"Mantén conversaciones naturales con tu asistente de IA."
+            },
+            "onboarding_3":{
+                "title":"Rastrea el rendimiento",
+                "description":"Monitoriza los tiempos de respuesta y las métricas de rendimiento del modelo."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Términos y Privacidad",
+            "tp_terms_title":"Términos",
+            "tp_privacy_title":"Privacidad",
+            "tp_accept_checkbox":"He leído y acepto los Términos y la Política de Privacidad",
+            "tp_accept_button":"Aceptar"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Pregúntame cualquier cosa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"IA sin conexión • IA privada",
+            "chat_select_model":"Seleccionar modelo"
+        }
+    ]
+}

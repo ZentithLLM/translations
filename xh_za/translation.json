@@ -1,0 +1,44 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "I-AI engasebenzi • I-AI yobuqu"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Wamkelekile kwiZentithLLM",
+                "description": "Incedisi yakho ye-AI, equiniswe yiimodeli zolwimi eziphucukileyo."
+            },
+            "onboarding_1": {
+                "title": "Khetha Imodyeli Yakho",
+                "description": "Khetha kwiimodeli ezahlukeneyo ze-AI ukuze ufumane leyo ihambelana neemfuno zakho"
+            },
+            "onboarding_2": {
+                "title": "Ncokola Ngendlela Yendalo",
+                "description": "Yiba neengxoxo zemveli nencedisi yakho ye-AI"
+            },
+            "onboarding_3": {
+                "title": "Landelela Ukusebenza",
+                "description": "Jonga amaxesha empendulo kunye nemilinganiselo yokusebenza yomzekelo"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Imigaqo Nemigaqo Nobumfihlo",
+            "tp_terms_title": "Imigaqo Nemigaqo",
+            "tp_privacy_title": "Ubumfihlo",
+            "tp_accept_checkbox": "Ndifunde kwaye ndiyavuma kwiMigqoNemigaqo kunye neNqaxubha yobuFihlo",
+            "tp_accept_button": "Yamkela"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Ndibuze nantoni na...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "I-AI engasebenzi • I-AI yobuqu",
+            "chat_select_model": "Khetha Imodyeli"
+        }
+    ]
+}

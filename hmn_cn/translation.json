@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Lub AI Offline • Lub AI Ntiag tug"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Zoo siab tos txais rau ZentithLLM",
+                "description":"Koj tus pab cuam AI tus kheej uas siv cov qauv lus siab heev."
+            },
+            "onboarding_1":{
+                "title":"Xaiv Koj Lub Qauv",
+                "description":"Xaiv ntawm ntau yam qauv AI kom nrhiav tau qhov zoo tshaj plaws rau koj xav tau"
+            },
+            "onboarding_2":{
+                "title":"Sib Tham Tau Zoo Li Niaj Hnub",
+                "description":"Tham tau zoo nrog koj tus pab cuam AI"
+            },
+            "onboarding_3":{
+                "title":"Saib Xyuas Kev Ua Haujlwm",
+                "description":"Saib xyuas cov lus teb thiab cov qauv kev ua haujlwm ntsuas"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Cov Nqe Lus & Kev Cia Siab",
+            "tp_terms_title":"Cov Nqe Lus",
+            "tp_privacy_title":"Kev Cia Siab",
+            "tp_accept_checkbox":"Kuv tau nyeem thiab pom zoo rau Cov Nqe Lus thiab Txoj Cai Kev Cia Siab",
+            "tp_accept_button":"Pom Zoo"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Nug kuv txhua yam...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Lub AI Offline • Lub AI Ntiag tug",
+            "chat_select_model":"Xaiv Lub Qauv"
+        }
+    ]
+}

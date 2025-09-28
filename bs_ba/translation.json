@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Privatna AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Dobrodošli u ZentithLLM",
+                "description":"Vaš lični AI asistent pokretan naprednim jezičkim modelima."
+            },
+            "onboarding_1":{
+                "title":"Odaberite svoj model",
+                "description":"Odaberite iz različitih AI modela da pronađete onaj koji najbolje odgovara vašim potrebama"
+            },
+            "onboarding_2":{
+                "title":"Razgovarajte prirodno",
+                "description":"Vodite prirodne razgovore sa svojim AI asistentom"
+            },
+            "onboarding_3":{
+                "title":"Pratite performanse",
+                "description":"Pratite vreme odziva i metrike performansi modela"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Uslovi i privatnost",
+            "tp_terms_title":"Uslovi",
+            "tp_privacy_title":"Privatnost",
+            "tp_accept_checkbox":"Pročitao/la sam i slažem se sa Uslovima i Politikom privatnosti",
+            "tp_accept_button":"Prihvati"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Pitajte me bilo šta...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Privatna AI",
+            "chat_select_model":"Odaberite model"
+        }
+    ]
+}

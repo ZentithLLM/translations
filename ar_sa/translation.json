@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"الذكاء الاصطناعي دون اتصال • الذكاء الاصطناعي الخاص"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"مرحباً بك في ZentithLLM",
+                "description":"مساعدك الشخصي بالذكاء الاصطناعي مدعوم بنماذج لغوية متقدمة."
+            },
+            "onboarding_1":{
+                "title":"اختر نموذجك",
+                "description":"اختر من بين نماذج الذكاء الاصطناعي المختلفة للعثور على النموذج الذي يناسب احتياجاتك بشكل أفضل."
+            },
+            "onboarding_2":{
+                "title":"تحدث بشكل طبيعي",
+                "description":"أجرِ محادثات طبيعية مع مساعد الذكاء الاصطناعي الخاص بك."
+            },
+            "onboarding_3":{
+                "title":"تتبع الأداء",
+                "description":"راقب أوقات الاستجابة ومقاييس أداء النموذج."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"الشروط والخصوصية",
+            "tp_terms_title":"الشروط",
+            "tp_privacy_title":"الخصوصية",
+            "tp_accept_checkbox":"لقد قرأت ووافقت على الشروط وسياسة الخصوصية",
+            "tp_accept_button":"قبول"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"اسألني أي شيء...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"الذكاء الاصطناعي دون اتصال • الذكاء الاصطناعي الخاص",
+            "chat_select_model":"تحديد النموذج"
+        }
+    ]
+}

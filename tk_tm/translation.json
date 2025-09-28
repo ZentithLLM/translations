@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Oflýan AI • Hususy AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM-e hoş geldiňiz",
+                "description":"Siziň şahsy AI kömekçiňiz, kämil dil modelleri bilen işleýän."
+            },
+            "onboarding_1":{
+                "title":"Modeliňizi saýlaň",
+                "description":"Iň amatlyny tapmak üçin dürli AI modellerinden saýlaň."
+            },
+            "onboarding_2":{
+                "title":"Tabiň söhbetdeş boluň",
+                "description":"AI kömekçiňiz bilen tebigy gepleşikler alyp baryň."
+            },
+            "onboarding_3":{
+                "title":"Käkilikleriň ýerine ýetirişini yzarlamak",
+                "description":"Jogap bermek wagtlaryny we model käkilik ölçeglerini yzarlamak."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Şertler we Gizlinlik",
+            "tp_terms_title":"Şertler",
+            "tp_privacy_title":"Gizlinlik",
+            "tp_accept_checkbox":"Men Şertleri we Gizlinlik syýasatyny okadym we razy",
+            "tp_accept_button":"Kabul et"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Menden näme-de bolsa soraň...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Oflýan AI • Hususy AI",
+            "chat_select_model":"Modeli saýlaň"
+        }
+    ]
+}

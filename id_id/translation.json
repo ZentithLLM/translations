@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Pribadi"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Selamat Datang di ZentithLLM",
+                "description":"Asisten AI pribadi Anda yang didukung oleh model bahasa canggih."
+            },
+            "onboarding_1":{
+                "title":"Pilih Model Anda",
+                "description":"Pilih dari berbagai model AI untuk menemukan yang paling sesuai dengan kebutuhan Anda"
+            },
+            "onboarding_2":{
+                "title":"Mengobrol Secara Alami",
+                "description":"Lakukan percakapan alami dengan asisten AI Anda"
+            },
+            "onboarding_3":{
+                "title":"Lacak Kinerja",
+                "description":"Pantau waktu respons dan metrik kinerja model"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Syarat & Privasi",
+            "tp_terms_title":"Syarat",
+            "tp_privacy_title":"Privasi",
+            "tp_accept_checkbox":"Saya telah membaca dan menyetujui Kebijakan Syarat dan Privasi",
+            "tp_accept_button":"Terima"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Tanyakan apa saja...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Pribadi",
+            "chat_select_model":"Pilih Model"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Neprisijungęs DI • Privatus DI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Sveiki atvykę į ZentithLLM",
+                "description":"Jūsų asmeninis DI padėjėjas, maitinamas pažangių kalbos modelių."
+            },
+            "onboarding_1":{
+                "title":"Pasirinkite savo modelį",
+                "description":"Pasirinkite iš įvairių DI modelių, kad rastumėte tinkamiausią jūsų poreikiams."
+            },
+            "onboarding_2":{
+                "title":"Kalbėkite natūraliai",
+                "description":"Veskite natūralias pokalbius su savo DI padėjėju."
+            },
+            "onboarding_3":{
+                "title":"Stebėkite našumą",
+                "description":"Stebėkite atsakymų trukmę ir modelio našumo metriką."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Sąlygos ir privatumas",
+            "tp_terms_title":"Sąlygos",
+            "tp_privacy_title":"Privatumas",
+            "tp_accept_checkbox":"Perskaičiau ir sutinku su Sąlygomis ir Privatumo politika",
+            "tp_accept_button":"Sutikti"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Klauskite manęs bet ko...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Neprisijungęs DI • Privatus DI",
+            "chat_select_model":"Pasirinkti modelį"
+        }
+    ]
+}

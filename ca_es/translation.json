@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"IA fora de línia • IA privada"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Benvingut a ZentithLLM",
+                "description":"El teu assistent d'IA personal impulsat per models de llenguatge avançats."
+            },
+            "onboarding_1":{
+                "title":"Tria el teu model",
+                "description":"Selecciona entre diversos models d'IA per trobar el que millor s'adapti a les teves necessitats"
+            },
+            "onboarding_2":{
+                "title":"Xateja naturalment",
+                "description":"Tingues converses naturals amb el teu assistent d'IA"
+            },
+            "onboarding_3":{
+                "title":"Fes un seguiment del rendiment",
+                "description":"Monitoritza els temps de resposta i les mètriques de rendiment del model"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termes i privadesa",
+            "tp_terms_title":"Termes",
+            "tp_privacy_title":"Privadesa",
+            "tp_accept_checkbox":"He llegit i accepto els Termes i la Política de privadesa",
+            "tp_accept_button":"Acceptar"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Pregunta'm qualsevol cosa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"IA fora de línia • IA privada",
+            "chat_select_model":"Selecciona model"
+        }
+    ]
+}

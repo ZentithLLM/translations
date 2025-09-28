@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"I-AI Ephansi Kwe-inthanethi • I-AI Eyimfihlo"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Sikwamukele ku-ZentithLLM",
+                "description":"Umsizi wakho siqu we-AI onikwe amandla amamodeli olimi oluthuthukisiwe."
+            },
+            "onboarding_1":{
+                "title":"Khetha Imodyuli Yakho",
+                "description":"Khetha kumamodeli ahlukahlukene e-AI ukuze uthole lowo ofanelana kangcono nezidingo zakho"
+            },
+            "onboarding_2":{
+                "title":"Xoxa Ngobuhlakani",
+                "description":"Yiba nezingxoxo zemvelo nomsizi wakho we-AI"
+            },
+            "onboarding_3":{
+                "title":"Landelela Ukusebenza",
+                "description":"Gada izikhathi zempendulo nemininingwane yokusebenza kwemodeli"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Imigomo & Ubumfihlo",
+            "tp_terms_title":"Imigomo",
+            "tp_privacy_title":"Ubumfihlo",
+            "tp_accept_checkbox":"Ngifundile futhi ngiyavumelana neMigomo Nenqubomgomo Yobumfihlo",
+            "tp_accept_button":"Yamukela"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Ungibuze noma yini...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"I-AI Ephansi Kwe-inthanethi • I-AI Eyimfihlo",
+            "chat_select_model":"Khetha Imodyuli"
+        }
+    ]
+}

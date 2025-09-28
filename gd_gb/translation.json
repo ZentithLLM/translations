@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI far-loidhne • AI prìobhaideach"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Fàilte gu ZentithLLM",
+                "description":"Do neach-taicse AI pearsanta air a chumhachdachadh le modalan cànain adhartach."
+            },
+            "onboarding_1":{
+                "title":"Tagh do Mhodail",
+                "description":"Tagh bho dhiofar mhodalan AI gus am fear a tha as freagarraiche do na feumalachdan agad a lorg."
+            },
+            "onboarding_2":{
+                "title":"Còmhraidhean Nàdarrach",
+                "description":"Bi còmhradh nàdarra leis an neach-taicse AI agad."
+            },
+            "onboarding_3":{
+                "title":"Cum sùil air Coileanadh",
+                "description":"Cùm sùil air amannan freagairt agus tomhais coileanaidh modal."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Cumhachan & Prìobhaideachd",
+            "tp_terms_title":"Cumhachan",
+            "tp_privacy_title":"Prìobhaideachd",
+            "tp_accept_checkbox":"Tha mi air an Teirmichean is am Poileasaidh Prìobhaideachd a leughadh agus ag aontachadh ris.",
+            "tp_accept_button":"Gabhail ris"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Faighnich rud sam bith dhomh...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI far-loidhne • AI prìobhaideach",
+            "chat_select_model":"Tagh Modail"
+        }
+    ]
+}

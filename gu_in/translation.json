@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ઑફલાઇન AI • ખાનગી AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ઝેનિથએલએલએમમાં આપનું સ્વાગત છે",
+                "description":"અદ્યતન ભાષા મોડેલો દ્વારા સંચાલિત તમારું વ્યક્તિગત AI સહાયક."
+            },
+            "onboarding_1":{
+                "title":"તમારું મોડેલ પસંદ કરો",
+                "description":"તમારી જરૂરિયાતોને શ્રેષ્ઠ અનુરૂપ હોય તે શોધવા માટે વિવિધ AI મોડેલોમાંથી પસંદ કરો"
+            },
+            "onboarding_2":{
+                "title":"કુદરતી રીતે ચેટ કરો",
+                "description":"તમારા AI સહાયક સાથે કુદરતી વાતચીત કરો"
+            },
+            "onboarding_3":{
+                "title":"પ્રદર્શન ટ્રૅક કરો",
+                "description":"પ્રતિભાવ સમય અને મોડેલ પ્રદર્શન મેટ્રિક્સનું નિરીક્ષણ કરો"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"નિયમો અને ગોપનીયતા",
+            "tp_terms_title":"નિયમો",
+            "tp_privacy_title":"ગોપનીયતા",
+            "tp_accept_checkbox":"મેં નિયમો અને ગોપનીયતા નીતિ વાંચી છ��� અને હું સંમત છું",
+            "tp_accept_button":"સ્વીકારો"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"મને કંઈપણ પૂછો...",
+            "chat_title":"ઝેનિથએલએલએમ",
+            "chat_description":"ઑફલાઇન AI • ખાનગી AI",
+            "chat_select_model":"મોડેલ પસંદ કરો"
+        }
+    ]
+}

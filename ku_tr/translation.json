@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Taybet"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Bi ZentithLLM re xêr hatî",
+                "description":"Asîstana AI ya kesane ya ku ji hêla modelên zimanî yên pêşkeftî ve tê hêz kirin."
+            },
+            "onboarding_1":{
+                "title":"Modela xwe hilbijêrin",
+                "description":"Ji modelên AI yên cûrbecûr hilbijêrin da ku ya ku herî baş li gorî hewcedariyên we ye bibînin."
+            },
+            "onboarding_2":{
+                "title":"Bêşîr bi xwezayî",
+                "description":"Bi asîstana AI ya xwe re danûstendinên xwezayî bikin."
+            },
+            "onboarding_3":{
+                "title":"Perforansê bişopînin",
+                "description":"Demên bersivdanê û pîvanên performansa modelê bişopînin."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Term û Nepartî",
+            "tp_terms_title":"Term",
+            "tp_privacy_title":"Nepartî",
+            "tp_accept_checkbox":"Min Siyaseta Term û Nepartî xwendiye û ez razî me.",
+            "tp_accept_button":"Qebûl bike"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Ji min her tiştî bipirse...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Taybet",
+            "chat_select_model":"Model hilbijêre"
+        }
+    ]
+}

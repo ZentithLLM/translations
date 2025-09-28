@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI офлайн • AI хусусӣ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Ба ZentithLLM хуш омадед",
+                "description":"Ёрдамчии шахсии шумо бо истифода аз моделҳои забонии пешрафта."
+            },
+            "onboarding_1":{
+                "title":"Модели худро интихоб кунед",
+                "description":"Аз байни моделҳои гуногуни AI интихоб кунед, то онро, ки ба талаботи шумо мувофиқ аст, пайдо кунед."
+            },
+            "onboarding_2":{
+                "title":"Табиатан сӯҳбат кунед",
+                "description":"Бо ёрдамчии AI-и худ муколамаҳои табиӣ дошта бошед."
+            },
+            "onboarding_3":{
+                "title":"Баҳогузории иҷро",
+                "description":"Вақти посух ва метрикаҳои иҷрои моделро назорат кунед."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Шартҳо ва махфият",
+            "tp_terms_title":"Шартҳо",
+            "tp_privacy_title":"Махфият",
+            "tp_accept_checkbox":"Ман Сиёсати шартҳо ва махфиятиро хондаам ва розӣ ҳастам",
+            "tp_accept_button":"Қабул кардан"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Аз ман чизеро бипурс...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI офлайн • AI хусусӣ",
+            "chat_select_model":"Интихоби модел"
+        }
+    ]
+}

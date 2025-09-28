@@ -1,0 +1,44 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "Offline AI • Prive AI"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Wolkom by ZentithLLM",
+                "description": "Jo persoanlike AI-assistent oandreaun troch avansearre taalmodellen."
+            },
+            "onboarding_1": {
+                "title": "Kies dyn Model",
+                "description": "Kies út ferskate AI-modellen om dejinge te finen dy't it bêste by jo behoeften past."
+            },
+            "onboarding_2": {
+                "title": "Chat Natuerlik",
+                "description": "Haw natuerlike petearen mei jo AI-assistent."
+            },
+            "onboarding_3": {
+                "title": "Folgje prestaasjes",
+                "description": "Monitoret reaksjetiiden en modelprestaasjemetrikken."
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Betingsten & Privacy",
+            "tp_terms_title": "Betingsten",
+            "tp_privacy_title": "Privacy",
+            "tp_accept_checkbox": "Ik haw de Betingsten en it Privacybelied lêzen en gean dermei akkoard.",
+            "tp_accept_button": "Akseptearje"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Freegje my alles...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "Offline AI • Prive AI",
+            "chat_select_model": "Kies Model"
+        }
+    ]
+}

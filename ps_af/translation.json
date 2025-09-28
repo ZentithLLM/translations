@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"آفلاین AI • شخصي AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM ته ښه راغلاست",
+                "description":"ستاسو شخصي AI مرستیال چې د پرمختللو ژبې ماډلونو لخوا پرمخ وړل کیږي."
+            },
+            "onboarding_1":{
+                "title":"خپل ماډل غوره کړئ",
+                "description":"د مختلفو AI ماډلونو څخه غوره کړئ ترڅو هغه ومومئ چې ستاسو اړتیاوې پوره کوي."
+            },
+            "onboarding_2":{
+                "title":"په طبیعي ډول خبرې وکړئ",
+                "description":"خپل AI مرستیال سره طبیعي خبرې اترې ولرئ."
+            },
+            "onboarding_3":{
+                "title":"د فعالیت تعقیب کړئ",
+                "description":"د ځواب وخت او د ماډل فعالیت میتریکونو څارنه وکړئ."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":" شرایط او محرمیت",
+            "tp_terms_title":"شرایط",
+            "tp_privacy_title":"محرمیت",
+            "tp_accept_checkbox":"ما د شرایطو او محرمیت پالیسي لوستلې او موافق یم",
+            "tp_accept_button":"منل"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"له ما څخه څه هم وپوښتئ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"آفلاین AI • شخصي AI",
+            "chat_select_model":"ماډل غوره کړئ"
+        }
+    ]
+}

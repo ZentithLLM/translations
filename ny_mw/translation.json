@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Yopanda Intaneti • AI Yachinsinsi"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Mwalandiridwa ku ZentithLLM",
+                "description":"Wothandizira wanu wa AI yemwe amagwiritsa ntchito zitsanzo zazikulu zilankhulo."
+            },
+            "onboarding_1":{
+                "title":"Sankhani Chitsanzo Chanu",
+                "description":"Sankhani mitundu yosiyanasiyana ya AI kuti mupeze yomwe ikukwanirani bwino."
+            },
+            "onboarding_2":{
+                "title":"Kulankhula Mwazolowera",
+                "description":"Khalani ndi zokambirana zachibadwa ndi wothandizira wanu wa AI"
+            },
+            "onboarding_3":{
+                "title":"Kutsatira Magwiridwe",
+                "description":"Kuyang'anira nthawi yoyankha ndi miyeso ya magwiridwe antchito a chitsanzo"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Nkhani ndi Zambiri Zachinsinsi",
+            "tp_terms_title":"Nkhani",
+            "tp_privacy_title":"Zambiri Zachinsinsi",
+            "tp_accept_checkbox":"Ndinawerenga ndipo ndikuvomereza Nkhani ndi Ndondomeko Zachinsinsi",
+            "tp_accept_button":"Landirani"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Nifunseni chilichonse...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Yopanda Intaneti • AI Yachinsinsi",
+            "chat_select_model":"Sankhani Chitsanzo"
+        }
+    ]
+}

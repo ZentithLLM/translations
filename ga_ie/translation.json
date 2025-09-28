@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AIG Oifigiúil • AIG Príobháideach"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Fáilte go ZentithLLM",
+                "description":"Is é seo do chúntóir pearsanta AI, cumhachtaithe ag samhlacha teanga ardráta."
+            },
+            "onboarding_1":{
+                "title":"Roghnaigh Do Mhúnla",
+                "description":"Roghnaigh ó mhúnlaí éagsúla AI chun an ceann is fearr a oireann do riachtanais a fháil."
+            },
+            "onboarding_2":{
+                "title":"Comhrá go Nádúrtha",
+                "description":"Bíodh comhráite nádúrtha agat le do chúntóir AI."
+            },
+            "onboarding_3":{
+                "title":"Monatóir Fheidhmíocht",
+                "description":"Déan monatóireacht ar amanna freagartha agus ar mhéadrachtaí feidhmíochta an mhúnla."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Téarmaí & Príobháideacht",
+            "tp_terms_title":"Téarmaí",
+            "tp_privacy_title":"Príobháideacht",
+            "tp_accept_checkbox":"Tá na Téarmaí agus Polasaí Príobháideachta léite agam agus aontaím leo",
+            "tp_accept_button":"Glac"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Fiafraigh rud ar bith díom...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AIG Oifigiúil • AIG Príobháideach",
+            "chat_select_model":"Roghnaigh Mhúnla"
+        }
+    ]
+}

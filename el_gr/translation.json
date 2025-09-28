@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI εκτός σύνδεσης • Ιδιωτική AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Καλώς ήρθατε στο ZentithLLM",
+                "description":"Ο προσωπικός σας βοηθός AI που τροφοδοτείται από προηγμένα γλωσσικά μοντέλα."
+            },
+            "onboarding_1":{
+                "title":"Επιλέξτε το Μοντέλο σας",
+                "description":"Επιλέξτε από διάφορα μοντέλα AI για να βρείτε αυτό που ταιριάζει καλύτερα στις ανάγκες σας"
+            },
+            "onboarding_2":{
+                "title":"Συνομιλήστε Φυσικά",
+                "description":"Κάντε φυσικές συνομιλίες με τον βοηθό σας AI"
+            },
+            "onboarding_3":{
+                "title":"Παρακολούθηση Απόδοσης",
+                "description":"Παρακολουθήστε τους χρόνους απόκρισης και τις μετρήσεις απόδοσης του μοντέλου"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Όροι & Απόρρητο",
+            "tp_terms_title":"Όροι",
+            "tp_privacy_title":"Απόρρητο",
+            "tp_accept_checkbox":"Έχω διαβάσει και συμφωνώ με τους Όρους και την Πολιτική Απορρήτου",
+            "tp_accept_button":"Αποδοχή"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Ρωτήστε με οτ��δήποτε...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI εκτός σύνδεσης • Ιδιωτική AI",
+            "chat_select_model":"Επιλογή Μοντέλου"
+        }
+    ]
+}

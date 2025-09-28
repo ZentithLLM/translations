@@ -1,0 +1,44 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "AI Mpụghị Anya • AI nke Onwe"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Nnọọ na ZentithLLM",
+                "description": "Onye enyemaka AI nkeonwe gị nke teknụzụ asụsụ dị elu kwadoro."
+            },
+            "onboarding_1": {
+                "title": "Họrọ Model Gị",
+                "description": "Họrọ site na ụdị AI dị iche iche iji chọta nke kacha dabara mkpa gị"
+            },
+            "onboarding_2": {
+                "title": "Kwuo Okwu nke ọma",
+                "description": "Nwee mkparịta ụka nkịtị na onye enyemaka AI gị"
+            },
+            "onboarding_3": {
+                "title": "Soro Nlele Anya",
+                "description": "Nyochaa oge nzaghachi na nha nlele anya nke model"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Usoro & Nzuzo",
+            "tp_terms_title": "Usoro",
+            "tp_privacy_title": "Nzuzo",
+            "tp_accept_checkbox": "Agụọla m ma kwere na Usoro na Iwu Nzuzo",
+            "tp_accept_button": "Nabata"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Jụ m ihe ọ bụla...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "AI Mpụghị Anya • AI nke Onwe",
+            "chat_select_model": "Họrọ Model"
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Офлайн AI • Частно AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Добре дошли в ZentithLLM",
+                "description":"Вашият личен AI асистент, задвижван от усъвършенствани езикови модели."
+            },
+            "onboarding_1":{
+                "title":"Изберете Вашия Модел",
+                "description":"Изберете от различни AI модели, за да намерите този, който най-добре отговаря на вашите нужди"
+            },
+            "onboarding_2":{
+                "title":"Разговаряйте Естествено",
+                "description":"Водете естествени разговори с вашия AI асистент"
+            },
+            "onboarding_3":{
+                "title":"Проследяване на Произ��одителността",
+                "description":"Наблюдавайте времената за отговор и показателите за производителност на модела"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Условия и Поверителност",
+            "tp_terms_title":"Условия",
+            "tp_privacy_title":"Поверителност",
+            "tp_accept_checkbox":"Прочетох и съм съгласен с Общите условия и Политиката за поверителност",
+            "tp_accept_button":"Приемам"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Попитайте ме нещо...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Офлайн AI • Частно AI",
+            "chat_select_model":"Изберете Модел"
+        }
+    ]
+}

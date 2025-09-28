@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Çevrimdışı Yapay Zeka • Özel Yapay Zeka"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM'e Hoş Geldiniz",
+                "description":"Gelişmiş dil modelleriyle desteklenen kişisel yapay zeka yardımcınız."
+            },
+            "onboarding_1":{
+                "title":"Modelinizi Seçin",
+                "description":"İhtiyaçlarınıza en uygun olanı bulmak için çeşitli yapay zeka modelleri arasından seçim yapın."
+            },
+            "onboarding_2":{
+                "title":"Doğal Sohbet Edin",
+                "description":"Yapay zeka yardımcınızla doğal sohbetler yapın."
+            },
+            "onboarding_3":{
+                "title":"Performansı İzleyin",
+                "description":"Yanıt sürelerini ve model performans metriklerini izleyin."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Hükümler ve Gizlilik",
+            "tp_terms_title":"Hükümler",
+            "tp_privacy_title":"Gizlilik",
+            "tp_accept_checkbox":"Hüküm ve Gizlilik Politikasını okudum ve kabul ediyorum",
+            "tp_accept_button":"Kabul Et"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Bana her şeyi sorun...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Çevrimdışı Yapay Zeka • Özel Yapay Zeka",
+            "chat_select_model":"Model Seç"
+        }
+    ]
+}

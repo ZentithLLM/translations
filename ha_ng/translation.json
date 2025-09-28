@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI na waje • AI na sirri"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Barka da zuwa ZentithLLM",
+                "description":"Masanin AI na sirrinka wanda manyan tsarin harsuna ke sarrafa shi."
+            },
+            "onboarding_1":{
+                "title":"Zaɓi Tsarin Ka",
+                "description":"Zaɓi daga tsarin AI daban-daban don nemo wanda ya fi dacewa da bukatunka"
+            },
+            "onboarding_2":{
+                "title":"Yi Magana ta Halitta",
+                "description":"Yi dogon bayani na halitta tare da mataimakin AI na ka"
+            },
+            "onboarding_3":{
+                "title":"Bibiyan Ayyuka",
+                "description":"Kula da lokutan amsa da kuma ma'auni na aikin tsarin"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Sharuɗɗa & Sirri",
+            "tp_terms_title":"Sharuɗɗa",
+            "tp_privacy_title":"Sirri",
+            "tp_accept_checkbox":"Na karanta kuma na yarda da Sharuɗɗa da Manufofin Sirri",
+            "tp_accept_button":"Yardawa"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Tambaye ni komai...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI na waje • AI na sirri",
+            "chat_select_model":"Zaɓi Tsarin"
+        }
+    ]
+}

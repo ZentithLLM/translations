@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Privatu"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Benvenuti in ZentithLLM",
+                "description":"U vostru assistente AI persunale alimentatu da mudelli di lingua avanzati."
+            },
+            "onboarding_1":{
+                "title":"Sceglite u vostru mudellu",
+                "description":"Selezziunate trà vari mudelli AI per truvà quellu chì risponde megliu à i vostri bisogni"
+            },
+            "onboarding_2":{
+                "title":"Chatta Naturalmente",
+                "description":"Averete cunversazioni naturali cù u vostru assistente AI"
+            },
+            "onboarding_3":{
+                "title":"Seguite a Prestazione",
+                "description":"Monitorate i tempi di risposta è e metriche di prestazione di u mudellu"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termini & Privacy",
+            "tp_terms_title":"Termini",
+            "tp_privacy_title":"Privacy",
+            "tp_accept_checkbox":"Aghju lettu è accunsentu à i Termini è a Politica di Privacy",
+            "tp_accept_button":"Accetta"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Dumandatemi qualcosa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Privatu",
+            "chat_select_model":"Selezziunate Mudellu"
+        }
+    ]
+}

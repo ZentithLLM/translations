@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Ā-ipurangi AI • Motuhake AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Nau mai ki ZentithLLM",
+                "description":"To kaikōrero AI whaiaroaro, e whakahaeretia ana e ngā tauira reo matatau."
+            },
+            "onboarding_1":{
+                "title":"Kōwhirihia Tō Tauira",
+                "description":"Tīpakohia mai i ngā tauira AI rerekē kia kitea ai te tauira e tino hāngai ana ki ō hiahia."
+            },
+            "onboarding_2":{
+                "title":"Kōrero Ngāwari",
+                "description":"Hangaia ngā kōrero māori ki tō kaikōrero AI."
+            },
+            "onboarding_3":{
+                "title":"Aroturuki Mahinga",
+                "description":"Aroturuki i ngā wā whakautu me ngā tawhā o te mahinga tauira."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Ngā Tikanga me te Tūmataiti",
+            "tp_terms_title":"Ngā Tikanga",
+            "tp_privacy_title":"Tūmataiti",
+            "tp_accept_checkbox":"Kua pānui au, ā, kua whakaae au ki ngā Tikanga me te Kaupapa Here Tūmataiti",
+            "tp_accept_button":"Whakaae"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Pātai mai i tētahi mea...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Ā-ipurangi AI • Motuhake AI",
+            "chat_select_model":"Tīpakohia te Tauira"
+        }
+    ]
+}
