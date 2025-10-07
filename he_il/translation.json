@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI לא מקוון • AI פרטי"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ברוכים הבאים ל-ZentithLLM",
+                "description":"עוזר ה-AI האישי שלך, המופעל על ידי מודלי שפה מתקדמים."
+            },
+            "onboarding_1":{
+                "title":"בחר את המודל שלך",
+                "description":"בחר מבין מודלי AI שונים כדי למצוא את המתאים ביותר לצרכים שלך"
+            },
+            "onboarding_2":{
+                "title":"שוחח באופן טבעי",
+                "description":"נהל שיחות טבעיות עם עוזר ה-AI שלך"
+            },
+            "onboarding_3":{
+                "title":"עקוב אחר ביצועים",
+                "description":"נטר זמני תגובה ומדדי ביצועי מודל"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"תנאים ופרטיות",
+            "tp_terms_title":"תנאים",
+            "tp_privacy_title":"פרטיות",
+            "tp_accept_checkbox":"קראתי ואני מסכים לתנאים ולמדיניות הפרטיות",
+            "tp_accept_button":"קבל"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"שאל אותי כל דבר...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI לא מקוון • AI פרטי",
+            "chat_select_model":"בחר מודל",
+            "response":[
+                {
+                    "response_caution_text":"תגובת AI עלולה להיות שגויה. \n אנא בדוק את התשובה באופן עצמאי.",
+                    "response_show_stats":"הצג סטטיסטיקות",
+                    "response_hide_stats":"הסתר סטטיסטיקות",
+                    "response_stats_units":[
+                        {
+                            "seconds":"שניות",
+                            "tokens_seconds":"טוקנים/שנייה"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"טוקן ראשון",
+                            "prefill_speed":"מהירות מילוי מראש",
+                            "decode_speed":"מהירות פענוח",
+                            "latency":"זמן השהיה"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

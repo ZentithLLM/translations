@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Ανώνυμη Τεχνητή Νοημοσύνη • Ιδιωτική Τεχνητή Νοημοσύνη"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Καλώς ορίσατε στο ZentithLLM",
+                "description":"Ο προσωπικός σας βοηθός AI, που υποστηρίζεται από προηγμένα γλωσσικά μοντέλα."
+            },
+            "onboarding_1":{
+                "title":"Επιλέξτε το Μοντέλο σας",
+                "description":"Επιλέξτε από διάφορα μοντέλα AI για να βρείτε αυτό που ταιριάζει καλύτερα στις ανάγκες σας."
+            },
+            "onboarding_2":{
+                "title":"Συνομιλήστε Φυσικά",
+                "description":"Κάντε φυσικές συνομιλίες με τον βοηθό σας AI."
+            },
+            "onboarding_3":{
+                "title":"Παρακολούθηση Απόδοσης",
+                "description":"Παρακολουθήστε τους χρόνους απόκρισης και τις μετρήσεις απόδοσης του μοντέλου."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Όροι & Απόρρητο",
+            "tp_terms_title":"Όροι",
+            "tp_privacy_title":"Απόρρητο",
+            "tp_accept_checkbox":"Έχω διαβάσει και συμφωνώ με τους Όρους και την Πολιτική Απορρήτου.",
+            "tp_accept_button":"Αποδοχή"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Ρωτήστε με οτιδήποτε...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Ανώνυμη Τεχνητή Νοημοσύνη • Ιδιωτική Τεχνητή Νοημοσύνη",
+            "chat_select_model":"Επιλογή Μοντέλου",
+            "response":[{"response_caution_text":"Η απάντηση της AI μπορεί να είναι λανθασμένη. \n Ελέγξτε την απάντηση ανεξάρτητα.","response_show_stats":"Εμφάνιση Στατιστικών","response_hide_stats":"Απόκρυψη Στατιστικών","response_stats_units":[{"seconds":"δευτ.","tokens_seconds":"tokens/s"}],"response_stats_titles":[{"1st_token":"1ο token","prefill_speed":"Ταχύτητα προφότωσης","decode_speed":"Ταχύτητα αποκωδικοποίησης","latency":"Χρόνος αναμονής"}]}]}
+    ]
+}

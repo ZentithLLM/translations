@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI-da Offline • AI-da Gaarka ah"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Ku soo dhowoow ZentithLLM",
+                "description":"Kaaliyehaaga AI ee shakhsiyaadka ah oo ay awood siyeen moodooyinka luqadda horumarsan."
+            },
+            "onboarding_1":{
+                "title":"Dooro Moodeelkaaga",
+                "description":"Ka soo xulo moodooyinka AI-da kala duwan si aad u hesho midka ugu habboon baahiyahaaga."
+            },
+            "onboarding_2":{
+                "title":"La hadal si dabiici ah",
+                "description":"La yeesho wada hadal dabiici ah kaaliyehaaga AI."
+            },
+            "onboarding_3":{
+                "title":"La socodka Waxqabadka",
+                "description":"La wada socodso waqtiyada jawaabaha iyo cabbirada waxqabadka moodeelka."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Shuruudaha & Asturnaanta",
+            "tp_terms_title":"Shuruudaha",
+            "tp_privacy_title":"Asturnaanta",
+            "tp_accept_checkbox":"Waan aqristay oo waxaan ku raacsanahay Shuruudaha iyo Siyaasadda Asturnaanta",
+            "tp_accept_button":"Aqbal"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Wax walba iga weydii...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI-da Offline • AI-da Gaarka ah",
+            "chat_select_model":"Dooro Moodeelka",
+            "response":[{"response_caution_text":"Jawaabta AI-da waxaa laga yaabaa inay khaldantahay. \n Fadlan si madaxbannaan u hubi jawaabta.","response_show_stats":"Muuji Tirakoobka","response_hide_stats":"Qari Tirakoobka","response_stats_units":[{"seconds":"sec","tokens_seconds":"tokens/s"}],"response_stats_titles":[{"1st_token":"1aad token","prefill_speed":"Xawaaraha buuxinta","decode_speed":"Xawaaraha furfurida","latency":"Dib u dhac"}]}]}
+    ]
+}

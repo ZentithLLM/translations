@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"অফলাইন এআই • ব্যক্তিগত এআই"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM-এ স্বাগতম",
+                "description":"আপনার ব্যক্তিগত এআই সহকারী, উন্নত ভাষা মডেল দ্বারা চালিত।"
+            },
+            "onboarding_1":{
+                "title":"আপনার মডেল নির্বাচন করুন",
+                "description":"আপনার প্রয়োজন��র জন্য সবচেয়ে উপযুক্ত মডেল খুঁজে পেতে বিভিন্ন এআই মডেল থেকে নির্বাচন করুন"
+            },
+            "onboarding_2":{
+                "title":"স্বাভাবিকভাবে চ্যাট করুন",
+                "description":"আপনার এআই সহকারীর সাথে স্বাভাবিক কথোপকথন করুন"
+            },
+            "onboarding_3":{
+                "title":"কর্মক্ষমতা ট্র্যাক করুন",
+                "description":"প্রতিক্রিয়ার সময় এবং মডেলের কর্মক্ষমতা মেট্রিক্স নিরীক্ষণ করুন"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"শর্তাবলী এবং গোপনীয়তা",
+            "tp_terms_title":"শর্তাবলী",
+            "tp_privacy_title":"গোপনীয়তা",
+            "tp_accept_checkbox":"আমি শর্তাবলী এবং গোপনীয়তা নীতি পড়েছি এবং সম্মত হয়েছি",
+            "tp_accept_button":"গ্রহণ করুন"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"আমাকে কিছু জিজ্ঞাসা করুন...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"অফলাইন এআই • ব্যক্তিগত এআই",
+            "chat_select_model":"মডেল নির্বাচন করুন",
+            "response":[
+                {
+                    "response_caution_text":"এআই প্রতিক্রিয়া ভুল হতে পারে। \n অনুগ্রহ করে উত্তরটি স্বাধীনভাবে যাচাই করুন।",
+                    "response_show_stats":"পরিসংখ্যান দেখান",
+                    "response_hide_stats":"পরিসংখ্যান লুকান",
+                    "response_stats_units":[
+                        {
+                            "seconds":"সেকেন্ড",
+                            "tokens_seconds":"টোকেন/সেকেন্ড"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"প্রথম টোকেন",
+                            "prefill_speed":"প্রিফিল গতি",
+                            "decode_speed":"ডিকোড গতি",
+                            "latency":"লেটেন্সি"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

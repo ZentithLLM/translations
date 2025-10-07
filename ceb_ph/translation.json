@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI nga Offline • Pribado nga AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Pag-abi-abi sa ZentithLLM",
+                "description":"Imong personal nga AI assistant nga gipaandar sa mga advanced nga modelo sa lengguwahe."
+            },
+            "onboarding_1":{
+                "title":"Pilia Imong Modelo",
+                "description":"Pili gikan sa nagkalain-laing mga AI model aron makit-an ang labing angay sa imong mga panginahanglan."
+            },
+            "onboarding_2":{
+                "title":"Makig-istorya nga Natural",
+                "description":"Makig-istorya og natural sa imong AI assistant."
+            },
+            "onboarding_3":{
+                "title":"Subaybayan ang Pasundayag",
+                "description":"Pagmonitor sa mga oras sa tubag ug mga sukod sa pasundayag sa modelo."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Mga Termino ug Pagkapribado",
+            "tp_terms_title":"Mga Termino",
+            "tp_privacy_title":"Pagkapribado",
+            "tp_accept_checkbox":"Nabasa nako ug miuyon sa Mga Termino ug Patakaran sa Pagkapribado.",
+            "tp_accept_button":"Dawata"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Pangutan-i ko og bisan unsa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI nga Offline • Pribado nga AI",
+            "chat_select_model":"Pilia ang Modelo",
+            "response":[{"response_caution_text":"Ang tubag sa AI mahimong sayop. \n Palihug susiha ang tubag sa imong kaugalingon.","response_show_stats":"Ipakita ang Stats","response_hide_stats":"Itago ang Stats","response_stats_units":[{"seconds":"sec","tokens_seconds":"tokens/s"}],"response_stats_titles":[{"1st_token":"Unang token","prefill_speed":"Katulin sa pag-prefill","decode_speed":"Katulin sa pag-decode","latency":"Latency"}]}]}
+]
+}

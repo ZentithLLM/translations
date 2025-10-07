@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline KI • Private KI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Willkommen bei ZentithLLM",
+                "description":"Ihr persönlicher KI-Assistent, angetrieben von fortschrittlichen Sprachmodellen."
+            },
+            "onboarding_1":{
+                "title":"Wählen Sie Ihr Modell",
+                "description":"Wählen Sie aus verschiedenen KI-Modellen, um dasjenige zu finden, das Ihren Bedürfnissen am besten entspricht."
+            },
+            "onboarding_2":{
+                "title":"Natürlich chatten",
+                "description":"Führen Sie natürliche Gespräche mit Ihrem KI-Assistenten."
+            },
+            "onboarding_3":{
+                "title":"Leistung verfolgen",
+                "description":"Reaktionszeiten und Modellleistungsmetriken überwachen."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Bedingungen & Datenschutz",
+            "tp_terms_title":"Bedingungen",
+            "tp_privacy_title":"Datenschutz",
+            "tp_accept_checkbox":"Ich habe die Allgemeinen Geschäftsbedingungen und die Datenschutzrichtlinie gelesen und stimme zu.",
+            "tp_accept_button":"Akzeptieren"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Fragen Sie mich alles...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline KI • Private KI",
+            "chat_select_model":"Modell auswählen",
+            "response":[
+                {
+                    "response_caution_text":"KI-Antwort könnte falsch sein. \n Bitte überprüfen Sie die Antwort unabhängig.",
+                    "response_show_stats":"Statistiken anzeigen",
+                    "response_hide_stats":"Statistiken ausblenden",
+                    "response_stats_units":[
+                        {
+                            "seconds":"Sek.",
+                            "tokens_seconds":"Token/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"Erstes Token",
+                            "prefill_speed":"Prefill-Geschwindigkeit",
+                            "decode_speed":"Dekodiergeschwindigkeit",
+                            "latency":"Latenz"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

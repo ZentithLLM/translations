@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Оффлайн AI • Жеке AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLMге кош келиңиз",
+                "description":"Сиздин жеке AI жардамчыңыз, өнүккөн тил моделдери менен иштейт."
+            },
+            "onboarding_1":{
+                "title":"Моделиңизди тандаңыз",
+                "description":"Сиздин муктаждыктарыңызга эң туура келген моделди табуу үчүн ар кандай AI модел��еринин арасынан тандаңыз"
+            },
+            "onboarding_2":{
+                "title":"Табигый түрдө баарлашыңыз",
+                "description":"AI жардамчыңыз менен табигый баарлашууларды жүргүзүңүз"
+            },
+            "onboarding_3":{
+                "title":"Көрсөткүчтөрдү байкап туруңуз",
+                "description":"Жооп берүү убактысын жана моделдин иштөө көрсөткүчтөрүн көзөмөлдөңүз"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Шарттар жана Купуялык",
+            "tp_terms_title":"Шарттар",
+            "tp_privacy_title":"Купуялык",
+            "tp_accept_checkbox":"Мен Шарттарды жана Купуялык саясатын окуп, макулмун",
+            "tp_accept_button":"Кабыл алуу"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Мага баары�� сураңыз...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Оффлайн AI • Жеке AI",
+            "chat_select_model":"Моделди тандоо",
+            "response":[
+                {
+                    "response_caution_text":"AI жообу туура эмес болушу мүмкүн. \n Сураныч, жоопту өз алдынча текшериңиз.",
+                    "response_show_stats":"Статистиканы көрсөтүү",
+                    "response_hide_stats":"Статистиканы жашыруу",
+                    "response_stats_units":[
+                        {
+                            "seconds":"сек",
+                            "tokens_seconds":"токен/с"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1-токен",
+                            "prefill_speed":"Алдын ала толтуруу ылдамдыгы",
+                            "decode_speed":"Декоддоо ылдамдыгы",
+                            "latency":"Кечигүү"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

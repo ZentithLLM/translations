@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"IA sen fíos • IA privada"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Benvido a ZentithLLM",
+                "description":"O teu asistente de IA persoal impulsado por modelos de linguaxe avanzados."
+            },
+            "onboarding_1":{
+                "title":"Elixe o teu modelo",
+                "description":"Selecciona entre varios modelos de IA para atopar o que mellor se adapte ás túas necesidades"
+            },
+            "onboarding_2":{
+                "title":"Chatea de forma natural",
+                "description":"Mantén conversas naturais co teu asistente de IA"
+            },
+            "onboarding_3":{
+                "title":"Facer seguimento do rendemento",
+                "description":"Monitoriza os tempos de resposta e as métricas de rendemento do modelo"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termos e privacidade",
+            "tp_terms_title":"Termos",
+            "tp_privacy_title":"Privacidade",
+            "tp_accept_checkbox":"Leín e acepto os Termos e a Política de privacidade",
+            "tp_accept_button":"Aceptar"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Pregúntame o que queiras...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"IA sen fíos • IA privada",
+            "chat_select_model":"Seleccionar modelo",
+            "response":[{"response_caution_text":"A resposta da IA pode ser incorrecta. \n Comproba a resposta de forma independente.","response_show_stats":"Mostrar estatísticas","response_hide_stats":"Ocultar estatísticas","response_stats_units":[{"seconds":"seg","tokens_seconds":"tokens/s"}],"response_stats_titles":[{"1st_token":"1º token","prefill_speed":"Velocidade de pre-carga","decode_speed":"Velocidade de decodificación","latency":"Latencia"}]}]}
+    ]
+}

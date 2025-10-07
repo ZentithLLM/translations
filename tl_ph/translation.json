@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Pribadong AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Maligayang Pagdating sa ZentithLLM",
+                "description":"Ang iyong personal na AI assistant na pinapagana ng mga advanced na language model."
+            },
+            "onboarding_1":{
+                "title":"Piliin ang Iyong Modelo",
+                "description":"Pumili mula sa iba't ibang mga AI model upang mahanap ang pinakaangkop sa iyong mga pangangailangan"
+            },
+            "onboarding_2":{
+                "title":"Makipag-chat nang Natural",
+                "description":"Magkaroon ng natural na mga pag-uusap sa iyong AI assistant"
+            },
+            "onboarding_3":{
+                "title":"Subaybayan ang Pagganap",
+                "description":"Subaybayan ang mga oras ng pagtugon at mga sukatan ng pagganap ng modelo"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Mga Tuntunin at Privacy",
+            "tp_terms_title":"Mga Tuntunin",
+            "tp_privacy_title":"Privacy",
+            "tp_accept_checkbox":"Nabasa ko na at sumasang-ayon ako sa Mga Tuntunin at Patakaran sa Privacy",
+            "tp_accept_button":"Tanggapin"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Magtanong ka sa akin ng kahit ano...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Pribadong AI",
+            "chat_select_model":"Piliin ang Modelo",
+            "response":[{"response_caution_text":"Maaaring mali ang tugon ng AI. \n Pakisuri nang independiyente ang sagot.","response_show_stats":"Ipakita ang Stats","response_hide_stats":"Itago ang Stats","response_stats_units":[{"seconds":"seg","tokens_seconds":"tokens/s"}],"response_stats_titles":[{"1st_token":"Unang token","prefill_speed":"Bilis ng Prefill","decode_speed":"Bilis ng Decode","latency":"Latency"}]}]}
+    ]
+}

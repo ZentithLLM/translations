@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Oflayn AI • Xususiy AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM ga xush kelibsiz",
+                "description":"Sizning shaxsiy AI yordamchingiz, ilg'or til modellari bilan ishlaydi."
+            },
+            "onboarding_1":{
+                "title":"Modelingizni tanlang",
+                "description":"Kengaytirilgan AI modellari orasidan sizning ehtiyojlaringizga eng mos keladiganini tanlang"
+            },
+            "onboarding_2":{
+                "title":"Tabiiy suhbatlashing",
+                "description":"AI yordamchingiz bilan tabiiy suhbatlar qiling"
+            },
+            "onboarding_3":{
+                "title":"Ishlashni kuzatish",
+                "description":"Javob vaqtlarini va modelning ishlash ko'rsatkichlarini nazorat qiling"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Shartlar va Maxfiylik",
+            "tp_terms_title":"Shartlar",
+            "tp_privacy_title":"Maxfiylik",
+            "tp_accept_checkbox":"Men Shartlar va Maxfiylik siyosatini o'qidim va roziman",
+            "tp_accept_button":"Qabul qilish"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Menga nimani istasangiz so'rang...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Oflayn AI • Xususiy AI",
+            "chat_select_model":"Model tanlang",
+            "response":[
+                {
+                    "response_caution_text":"AI javobi noto'g'ri bo'lishi mumkin. \n Iltimos, javobni mustaqil ravishda tekshiring.",
+                    "response_show_stats":"Statistikani ko'rsatish",
+                    "response_hide_stats":"Statistikani yashirish",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sek",
+                            "tokens_seconds":"token/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1-token",
+                            "prefill_speed":"Prefill tezligi",
+                            "decode_speed":"Dekodlash tezligi",
+                            "latency":"Kechikish"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

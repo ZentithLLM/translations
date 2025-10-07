@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Dîm"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Bi ZentithLLM re Bixêr hatî",
+                "description":"Alîkarê AI-ya weya kesane ku ji hêla modelên zimanî yên pêşkeftî ve tê hêz kirin."
+            },
+            "onboarding_1":{
+                "title":"Modelek xwe hilbijêrin",
+                "description":"Ji modelên AI-yê yên cihêreng hilbijêrin da ku ya ku herî baş li gorî hewcedariyên we tê bibînin."
+            },
+            "onboarding_2":{
+                "title":"Bi xwezayî sohbet bikin",
+                "description":"Bi alîkarê AI-ya xwe re danûstandinên xwezayî bikin."
+            },
+            "onboarding_3":{
+                "title":"Performansê bişopînin",
+                "description":"Dema bersivdanê û pîvanên performansa modelê bişopînin."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Merc û Nepeniya",
+            "tp_terms_title":"Merc",
+            "tp_privacy_title":"Nepeniya",
+            "tp_accept_checkbox":"Min Merc û Siyaseta Nepenîtiyê xwendiye û qebûl dikim",
+            "tp_accept_button":"Qebûl bike"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Ji min her tişt bipirse...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Dîm",
+            "chat_select_model":"Model hilbijêrin",
+            "response":[
+                {
+                    "response_caution_text":"Bersiva AI dibe ku xelet be.\nJi kerema xwe bersivê serbixwe kontrol bikin.",
+                    "response_show_stats":"Statîstîkan nîşan bide",
+                    "response_hide_stats":"Statîstîkan veşêre",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sec",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1emîn token",
+                            "prefill_speed":"Leza Prefill",
+                            "decode_speed":"Leza Decode",
+                            "latency":"Latency"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

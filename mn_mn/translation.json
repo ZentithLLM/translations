@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "Офлайн хиймэл оюун ухаан • Хувийн хиймэл оюун ухаан"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "ZentithLLM-д тавтай морилно уу",
+                "description": "Таны хувийн хиймэл оюун ухааны туслах, дэвшилтэт хэлний загваруудаар ажилладаг."
+            },
+            "onboarding_1": {
+                "title": "Өөрийн загвараа сонгоно уу",
+                "description": "Хэрэгцээнд тань хамгийн тохирохыг олохын тулд янз бүрийн хиймэл оюун ухааны загваруудаас сонгоно уу"
+            },
+            "onboarding_2": {
+                "title": "Байгалийн жамаар чатлах",
+                "description": "Таны хиймэл оюун ухааны туслахтай байгалийн жамаар харилцана уу"
+            },
+            "onboarding_3": {
+                "title": "Гүйцэтгэлийг хянах",
+                "description": "Хариу өгөх хугацаа болон загварын гүйцэтгэлийн хэмжүүрийг хянана уу"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Нөхцөл ба Нууцлал",
+            "tp_terms_title": "Нөхцөл",
+            "tp_privacy_title": "Нууцлал",
+            "tp_accept_checkbox": "Би Нөхцөл ба Нууцлалын бодлогыг уншиж, зөвшөөрч байна",
+            "tp_accept_button": "Хүлээн зөвшөөрөх"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Надаас юу ч асуугаарай...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "Офлайн хиймэл оюун ухаан • Хувийн хиймэл оюун ухаан",
+            "chat_select_model": "Загвар сонгох",
+            "response": [
+                {
+                    "response_caution_text": "Хиймэл оюун ухааны хариулт буруу байж болно. \n Хариултыг бие даан шалгана уу.",
+                    "response_show_stats": "Статистик харуулах",
+                    "response_hide_stats": "Статистик нуух",
+                    "response_stats_units": [
+                        {
+                            "seconds": "секунд",
+                            "tokens_seconds": "токен/сек"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "1 дэх токен",
+                            "prefill_speed": "Урьдчилан бөглөх хурд",
+                            "decode_speed": "Декодлох хурд",
+                            "latency": "Хоцрогдол"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

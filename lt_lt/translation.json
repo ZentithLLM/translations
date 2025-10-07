@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Neprisijungęs DI • Privatus DI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Sveiki atvykę į ZentithLLM",
+                "description":"Jūsų asmeninis DI padėjėjas, veikiantis naudojant pažangius kalbos modelius."
+            },
+            "onboarding_1":{
+                "title":"Pasirinkite savo modelį",
+                "description":"Pasirinkite iš įvairių DI modelių, kad rastumėte tinkamiausią jūsų poreikiams."
+            },
+            "onboarding_2":{
+                "title":"Kalbėkite natūraliai",
+                "description":"Natūraliai bendraukite su savo DI padėjėju."
+            },
+            "onboarding_3":{
+                "title":"Stebėti našumą",
+                "description":"Stebėkite atsakymų laikus ir modelio našumo metrikas."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Sąlygos ir privatumas",
+            "tp_terms_title":"Sąlygos",
+            "tp_privacy_title":"Privatumas",
+            "tp_accept_checkbox":"Aš perskaičiau ir sutinku su Sąlygomis ir Privatumo politika.",
+            "tp_accept_button":"Sutikti"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Klauskite manęs bet ko...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Neprisijungęs DI • Privatus DI",
+            "chat_select_model":"Pasirinkite modelį",
+            "response":[{"response_caution_text":"DI atsakymas gali būti neteisingas. \n Prašome patikrinti atsakymą savarankiškai.","response_show_stats":"Rodyti statistiką","response_hide_stats":"Slėpti statistiką","response_stats_units":[{"seconds":"sek","tokens_seconds":"tokenai/s"}],"response_stats_titles":[{"1st_token":"1-asis tokenas","prefill_speed":"Užpildymo greitis","decode_speed":"Dekodavimo greitis","latency":"Vėlavimas"}]}]}
+]
+}

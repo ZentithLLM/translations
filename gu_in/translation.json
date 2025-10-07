@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ઑફલાઇન AI • ખાનગી AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM માં આપનું સ્વાગત છે",
+                "description":"તમારા અદ્યતન ભાષા મોડેલો દ્વારા સંચાલિત વ્યક્તિગત AI સહાયક."
+            },
+            "onboarding_1":{
+                "title":"તમારું મોડેલ પસંદ કરો",
+                "description":"તમારી જરૂરિયાતોને શ્રેષ્ઠ અનુરૂપ હોય તે શોધવા માટે વિવિધ AI મોડેલોમાંથી પસંદ કરો."
+            },
+            "onboarding_2":{
+                "title":"કુદરતી રીતે ચેટ કરો",
+                "description":"તમારા AI સહાયક સાથે કુદરતી વાતચીત કરો."
+            },
+            "onboarding_3":{
+                "title":"પ્રદર્શન ટ્રેક કરો",
+                "description":"પ્રતિભાવ સમય અને મોડેલ પ્રદર્શન મેટ્રિક્સનું નિરીક્ષણ કરો."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"શરતો અને ગોપનીયતા",
+            "tp_terms_title":"શરતો",
+            "tp_privacy_title":"ગોપનીયતા",
+            "tp_accept_checkbox":"મેં નિયમો અને ગોપનીયતા નીતિ વાંચી છે અને હું સ��મત છું",
+            "tp_accept_button":"સ્વીકારો"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"મને કંઈપણ પૂછો...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ઑફલાઇન AI • ખાનગી AI",
+            "chat_select_model":"મોડેલ પસંદ કરો",
+            "response":[
+                {
+                    "response_caution_text":"AI પ્રતિભાવ ખોટો હોઈ શકે છે. \n કૃપા કરીને જવાબ સ્વતંત્ર રીતે તપાસો.",
+                    "response_show_stats":"આંકડા બતાવો",
+                    "response_hide_stats":"આંકડા છુપાવો",
+                    "response_stats_units":[
+                        {
+                            "seconds":"સેક",
+                            "tokens_seconds":"ટોકન્સ/સેક"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1લું ટોકન",
+                            "prefill_speed":"પ્રીફિલ સ્પીડ",
+                            "decode_speed":"ડીકોડ સ્પીડ",
+                            "latency":"લેટન્સી"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

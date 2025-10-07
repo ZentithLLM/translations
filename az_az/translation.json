@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offlayn AI • Şəxsi AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM-ə xoş gəlmisiniz",
+                "description":"Şəxsi AI köməkçiniz, qabaqcıl dil modelləri ilə təchiz edilmişdir."
+            },
+            "onboarding_1":{
+                "title":"Modelinizi seçin",
+                "description":"Ehtiyaclarınıza ən uyğun olanı tapmaq üçün müxtəlif AI modelləri arasından seçin"
+            },
+            "onboarding_2":{
+                "title":"Təbii danışın",
+                "description":"AI köməkçinizlə təbii söhbətlər edin"
+            },
+            "onboarding_3":{
+                "title":"Performansı izləyin",
+                "description":"Cavab müddətlərini və model performans metriklerini izləyin"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Şərtlər və Məxfilik",
+            "tp_terms_title":"Şərtlər",
+            "tp_privacy_title":"Məxfilik",
+            "tp_accept_checkbox":"Mən Qaydaları və Məxfilik Siyasətini oxudum və razıyam",
+            "tp_accept_button":"Qəbul et"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Məndən nə istədiyinizi soruşun...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offlayn AI • Şəxsi AI",
+            "chat_select_model":"Modeli seçin",
+            "response":[{"response_caution_text":"AI cavabı səhv ola bilər.\nXahiş edirik cavabı müstəqil olaraq yoxlayın.","response_show_stats":"Statistika göstər","response_hide_stats":"Statistika gizlət","response_stats_units":[{"seconds":"san","tokens_seconds":"token/san"}],"response_stats_titles":[{"1st_token":"1-ci token","prefill_speed":"Ön doldurma sürəti","decode_speed":"Dekodlama sürəti","latency":"Gecikmə"}]}]}
+]
+}

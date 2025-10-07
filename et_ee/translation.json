@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Võrguühenduseta tehisintellekt • Privaatne tehisintellekt"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Tere tulemast ZentithLLM-i",
+                "description":"Teie isiklik tehisintellekti assistent, mida toetavad täiustatud keelemudelid."
+            },
+            "onboarding_1":{
+                "title":"Valige oma mudel",
+                "description":"Valige erinevate tehisintellekti mudelite hulgast, et leida see, mis vastab teie vajadustele kõige paremini."
+            },
+            "onboarding_2":{
+                "title":"Vestelge loomulikult",
+                "description":"Pidage loomulikke vestlusi oma tehisintellekti assistendiga."
+            },
+            "onboarding_3":{
+                "title":"Jälgige jõudlust",
+                "description":"Jälgige reageerimisaegu ja mudeli jõudlusmõõdikuid."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Tingimused ja privaatsus",
+            "tp_terms_title":"Tingimused",
+            "tp_privacy_title":"Privaatsus",
+            "tp_accept_checkbox":"Olen lugenud ja nõustun Tingimuste ja privaatsuspoliitikaga.",
+            "tp_accept_button":"Nõustu"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Küsige minult kõike...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Võrguühenduseta tehisintellekt • Privaatne tehisintellekt",
+            "chat_select_model":"Valige mudel",
+            "response":[{"response_caution_text":"AI vastus võib olla vale.\nPalun kontrollige vastust iseseisvalt.","response_show_stats":"Kuva statistika","response_hide_stats":"Peida statistika","response_stats_units":[{"seconds":"sek","tokens_seconds":"tokenit/s"}],"response_stats_titles":[{"1st_token":"1. token","prefill_speed":"Eeltäite kiirus","decode_speed":"Dekodeerimiskiirus","latency":"Latentsus"}]}]}
+    ]
+}

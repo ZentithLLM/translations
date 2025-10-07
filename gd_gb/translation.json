@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI far-loidhne • AI prìobhaideach"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Fàilte gu ZentithLLM",
+                "description":"An neach-taic AI pearsanta agad air a stiùradh le modailean cànain adhartach."
+            },
+            "onboarding_1":{
+                "title":"Tagh do Mhodail",
+                "description":"Tagh bho mhodalan AI eadar-dhealaichte gus am fear as fheàrr a fhreagras ort a lorg."
+            },
+            "onboarding_2":{
+                "title":"Còmhradh gu Nàdarra",
+                "description":"Dèan còmhraidhean nàdarra leis an neach-taic AI agad."
+            },
+            "onboarding_3":{
+                "title":"Cùm sùil air Coileanadh",
+                "description":"Cum sùil air amannan freagairt agus clàran-ama coileanaidh modal."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Teirmichean & Prìobhaideachd",
+            "tp_terms_title":"Teirmichean",
+            "tp_privacy_title":"Prìobhaideachd",
+            "tp_accept_checkbox":"Tha mi air na Teirmichean is Poileasaidh Prìobhaideachd a leughadh agus tha mi ag aontachadh",
+            "tp_accept_button":"Gabh ris"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Faighnich dhomh rud sam bith...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI far-loidhne • AI prìobhaideach",
+            "chat_select_model":"Tagh Modail",
+            "response":[
+                {
+                    "response_caution_text":"Dh’fhaodadh freagairt AI a bhith ceàrr.\nThoir sùil air an fhreagairt neo-eisimeileach.",
+                    "response_show_stats":"Seall Clàran-ama",
+                    "response_hide_stats":"Folaich Clàran-ama",
+                    "response_stats_units":[
+                        {
+                            "seconds":"diog",
+                            "tokens_seconds":"comharran/diog"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1d comharra",
+                            "prefill_speed":"Astar ro-lìonaidh",
+                            "decode_speed":"Astar dì-chòdaidh",
+                            "latency":"Dàil"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

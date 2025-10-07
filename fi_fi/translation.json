@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Yksityinen tekoäly"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Tervetuloa ZentithLLM:ään",
+                "description":"Henkilökohtainen tekoälyavustajasi, joka toimii edistyneillä kielimalleilla."
+            },
+            "onboarding_1":{
+                "title":"Valitse mallisi",
+                "description":"Valitse useista tekoälymalleista löytääksesi tarpeisiisi parhaiten sopivan."
+            },
+            "onboarding_2":{
+                "title":"Keskustele luonnollisesti",
+                "description":"Käy luonnollisia keskusteluja tekoälyavustajasi kanssa."
+            },
+            "onboarding_3":{
+                "title":"Seuraa suorituskykyä",
+                "description":"Seuraa vastausaikoja ja mallin suorituskykymittareita."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Käyttöehdot ja tietosuoja",
+            "tp_terms_title":"Käyttöehdot",
+            "tp_privacy_title":"Tietosuoja",
+            "tp_accept_checkbox":"Olen lukenut ja hyväksynyt käyttöehdot ja tietosuojakäytännön.",
+            "tp_accept_button":"Hyväksy"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Kysy mitä tahansa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Yksityinen tekoäly",
+            "chat_select_model":"Valitse malli",
+            "response":[
+                {
+                    "response_caution_text":"Tekoälyn vastaus voi olla virheellinen.\nTarkista vastaus itsenäisesti.",
+                    "response_show_stats":"Näytä tilastot",
+                    "response_hide_stats":"Piilota tilastot",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sek",
+                            "tokens_seconds":"merkkiä/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1. merkki",
+                            "prefill_speed":"Esitäyttönopeus",
+                            "decode_speed":"Dekoodausnopeus",
+                            "latency":"Latenssi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

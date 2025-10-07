@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Ótengt gervigreind • Einkagervigreind"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Velkomin til ZentithLLM",
+                "description":"Þjónn þinn persónulegur gervigreindar, knúinn af háþróuðum tungumálalíkönum."
+            },
+            "onboarding_1":{
+                "title":"Veldu þitt líkan",
+                "description":"Veldu úr ýmsum gervigreindarlíkönum til að finna það sem hentar þínum þörfum best"
+            },
+            "onboarding_2":{
+                "title":"Spjallaðu náttúrulega",
+                "description":"Hafðu náttúrulegar samræður við þinn gervigreindarþjónn"
+            },
+            "onboarding_3":{
+                "title":"Fylgstu með afköstum",
+                "description":"Fylgstu með svar tíma og líkan afköst mælikvörðum"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Skilmálar & Persónuvernd",
+            "tp_terms_title":"Skilmálar",
+            "tp_privacy_title":"Persónuvernd",
+            "tp_accept_checkbox":"Ég hef lesið og samþykki skilmála og persónuverndarstefnu",
+            "tp_accept_button":"Samþykkja"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Spurðu mig hverju sem er...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Ótengt gervigreind • Einkagervigreind",
+            "chat_select_model":"Velja líkan",
+            "response":[{"response_caution_text":"Gervigreindar svar gæti verið rangt. \n Vinsamlegast athugaðu svarið sjálfstætt.","response_show_stats":"Sýna tölfræði","response_hide_stats":"Fela tölfræði","response_stats_units":[{"seconds":"sek","tokens_seconds":"tokens/sek"}],"response_stats_titles":[{"1st_token":"fyrsti token","prefill_speed":"Forskeytis hraði","decode_speed":"Afkóðunar hraði","latency":"Biðtími"}]}]}
+    ]
+}

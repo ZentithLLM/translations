@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Офлайн ШІ • Приватний ШІ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Ласкаво просимо до ZentithLLM",
+                "description":"Ваш персональний ШІ-асистент, керований передовими мовними моделями."
+            },
+            "onboarding_1":{
+                "title":"Оберіть свою модель",
+                "description":"Виберіть із різних моделей ШІ, щоб знайти ту, яка найкраще відп��відає вашим потребам"
+            },
+            "onboarding_2":{
+                "title":"Спілкуйтеся природно",
+                "description":"Ведіть природні розмови зі своїм ШІ-асистентом"
+            },
+            "onboarding_3":{
+                "title":"Відстежуйте продуктивність",
+                "description":"Відстежуйте час відгуку та показники продуктивності моделі"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Умови та конфіденційність",
+            "tp_terms_title":"Умови",
+            "tp_privacy_title":"Конфіденційність",
+            "tp_accept_checkbox":"Я прочитав і погоджуюся з Умовами та Політикою конфіденційності",
+            "tp_accept_button":"Прийняти"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Запитай мене про що завгодно...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Офлайн ШІ • Приватний ШІ",
+            "chat_select_model":"Вибрати модель",
+            "response":[{"response_caution_text":"Відповідь ШІ може бути некоректною. \n Будь ласка, перевірте відповідь самостійно.","response_show_stats":"Показати статистику","response_hide_stats":"Приховати статистику","response_stats_units":[{"seconds":"сек","tokens_seconds":"токенів/с"}],"response_stats_titles":[{"1st_token":"1-й токен","prefill_speed":"Швидкість попереднього заповнення","decode_speed":"Швидкість декодування","latency":"Затримка"}]}]}
+    ]
+}

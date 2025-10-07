@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"離線 AI • 私人 AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"歡迎使用 ZentithLLM",
+                "description":"您的個人 AI 助理，由先進語言模型支援。"
+            },
+            "onboarding_1":{
+                "title":"選擇您的模型",
+                "description":"從各種 AI 模型中選擇，找到最適合您需求的模型"
+            },
+            "onboarding_2":{
+                "title":"自然地聊天",
+                "description":"與您的 AI 助理進行自然對話"
+            },
+            "onboarding_3":{
+                "title":"追蹤效能",
+                "description":"監控回應時間和模型效能指標"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"條款與隱私權",
+            "tp_terms_title":"條款",
+            "tp_privacy_title":"隱私權",
+            "tp_accept_checkbox":"我已閱讀並同意條款與隱私權政策",
+            "tp_accept_button":"接受"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"問我任何問題...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"離線 AI • 私人 AI",
+            "chat_select_model":"選擇模型",
+            "response":[
+                {
+                    "response_caution_text":"AI 回應可能不正確。\n 請獨立檢查答案。",
+                    "response_show_stats":"顯示統計數據",
+                    "response_hide_stats":"隱藏統計數據",
+                    "response_stats_units":[
+                        {
+                            "seconds":"秒",
+                            "tokens_seconds":"tokens/秒"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"首次 token",
+                            "prefill_speed":"預填速度",
+                            "decode_speed":"解碼速度",
+                            "latency":"延遲"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

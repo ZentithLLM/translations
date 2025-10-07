@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"آفلاین AI • شخصي AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM ته ښه راغلاست",
+                "description":"ستاسو شخصي AI مرستیال چې د پرمختللو ژبو ماډلونو لخوا پرمخ وړل کیږي."
+            },
+            "onboarding_1":{
+                "title":"خپل ماډل غوره کړئ",
+                "description":"د مختلفو AI ماډلونو څخه غوره کړئ ترڅو ستاسو د اړتیاو سره سمون خوري."
+            },
+            "onboarding_2":{
+                "title":"طبیعي خبرې وکړئ",
+                "description":"د خپل AI مرستیال سره طبیعي خبرې ولرئ."
+            },
+            "onboarding_3":{
+                "title":"د فعالیت تعقیب کړئ",
+                "description":"د ځواب وخت او د ماډل د فعالیت میتریکونو څارنه وکړئ."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"شرایط او محرمیت",
+            "tp_terms_title":"شرایط",
+            "tp_privacy_title":"محرمیت",
+            "tp_accept_checkbox":"ما د شرایطو او محرمیت پالیسي لوستلې او موافق یم",
+            "tp_accept_button":"منل"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"له ما څخه هر څه پوښتئ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"آفلاین AI • شخصي AI",
+            "chat_select_model":"ماډل غوره کړئ",
+            "response":[
+                {
+                    "response_caution_text":"د AI ځواب ممکن غلط وي. \n مهرباني وکړئ ځواب په خپلواک ډول وکاروئ.",
+                    "response_show_stats":"اعداد وښایاست",
+                    "response_hide_stats":"اعداد پټ کړئ",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sec",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"لومړی ټوکن",
+                            "prefill_speed":"د ډکولو سرعت",
+                            "decode_speed":"د ډیکوډ سرعت",
+                            "latency":"ځنډ"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

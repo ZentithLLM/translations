@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Prive AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Wolkom by ZentithLLM",
+                "description":"Jo persoanlike AI-assistint oandreaun troch avansearre taalmodellen."
+            },
+            "onboarding_1":{
+                "title":"Kies Dyn Model",
+                "description":"Kies út ferskate AI-modellen om it model te finen dat it bêste by jo behoeften past."
+            },
+            "onboarding_2":{
+                "title":"Chat Natuerlik",
+                "description":"Haw natuerlike petearen mei jo AI-assistint."
+            },
+            "onboarding_3":{
+                "title":"Folgje Utfiering",
+                "description":"Monitor responstiiden en modelprestaasjemetrikken."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Betingsten & Privacy",
+            "tp_terms_title":"Betingsten",
+            "tp_privacy_title":"Privacy",
+            "tp_accept_checkbox":"Ik haw de Betingsten en Privacybelied lêzen en stimme dermei yn.",
+            "tp_accept_button":"Akseptearje"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Freegje my alles...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Prive AI",
+            "chat_select_model":"Kies Model",
+            "response":[
+                {
+                    "response_caution_text":"AI-antwurd kin ferkeard wêze.\nKontrolearje it antwurd selsstannich.",
+                    "response_show_stats":"Lit Stats Sjen",
+                    "response_hide_stats":"Ferbergje Stats",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sek",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1e token",
+                            "prefill_speed":"Prefill-snelheid",
+                            "decode_speed":"Dekodearingssnelheid",
+                            "latency":"Latinsje"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

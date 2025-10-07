@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI ออฟไลน์ • AI ส่วนตัว"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ยินดีต้อนรับสู่ ZentithLLM",
+                "description":"ผู้ช่วย AI ส่วนตัวของคุณ ขับเคลื่อนด้วยโมเดลภาษาขั้นสูง"
+            },
+            "onboarding_1":{
+                "title":"เลือกโมเดลของคุณ",
+                "description":"เลือกจากโมเดล AI ต่าง��� เพื่อค้นหาโมเดลที่เหมาะสมกับความต้องการของคุณมากที่สุด"
+            },
+            "onboarding_2":{
+                "title":"แชทอย่างเป็นธรรมชาติ",
+                "description":"สนทนาโต้ตอบกับผู้ช่วย AI ของคุณอย่างเป็นธรรมชาติ"
+            },
+            "onboarding_3":{
+                "title":"ติดตามประสิทธิภาพ",
+                "description":"ตรวจสอบเวลาตอบสนองและตัวชี้วัดประสิทธิภาพของโมเดล"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"ข้อกำหนดและนโยบายความเป็นส่วนตัว",
+            "tp_terms_title":"ข้อกำหนด",
+            "tp_privacy_title":"ความเป็นส่วนตัว",
+            "tp_accept_checkbox":"ฉันได้อ่านและยอมรับข้อกำหนดและนโยบายความเป็นส่วนตัวแล้ว",
+            "tp_accept_button":"ยอมรับ"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ถามอะไรฉันก็ได้...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI ออฟไลน์ • AI ส่วนตัว",
+            "chat_select_model":"เลือกโมเดล",
+            "response":[
+                {
+                    "response_caution_text":"การตอบสนองของ AI อาจไม่ถูกต้อง \n โปรดตรวจ���อบคำตอบด้วยตนเอง",
+                    "response_show_stats":"แสดงสถิติ",
+                    "response_hide_stats":"ซ่อนสถิติ",
+                    "response_stats_units":[
+                        {
+                            "seconds":"วินาที",
+                            "tokens_seconds":"โทเค็น/วินาที"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"โทเค็นแรก",
+                            "prefill_speed":"ความเร็ว Prefill",
+                            "decode_speed":"ความเร็ว Decode",
+                            "latency":"ความหน่วง"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "AI Engasebenziyo • AI Yobuqu"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Wamkelekile kwiZentithLLM",
+                "description": "Umncedisi wakho we-AI, osenziwa ngezilwimi ezikrelekrele."
+            },
+            "onboarding_1": {
+                "title": "Khetha Imodyuli Yakho",
+                "description": "Khetha iimodeli ezahlukeneyo ze-AI ukuze ufumane leyo ilungele iimfuno zakho."
+            },
+            "onboarding_2": {
+                "title": "Ncokola Ngokwendalo",
+                "description": "Nxibelelana ngokwendalo nomncedisi wakho we-AI."
+            },
+            "onboarding_3": {
+                "title": "Landelela Ukusebenza",
+                "description": "Gcina iliso kwixesha lokuphendula kunye nemilinganiselo yokusebenza yomzekelo."
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Imimiselo Nobumfihlo",
+            "tp_terms_title": "Imimiselo",
+            "tp_privacy_title": "Ubumfihlo",
+            "tp_accept_checkbox": "Ndifundile kwaye ndiyavuma kwiMigqaliselo neNqawa yoBumfihlo.",
+            "tp_accept_button": "Yamkele"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Undibuze nantoni na...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "AI Engasebenziyo • AI Yobuqu",
+            "chat_select_model": "Khetha Imodyuli",
+            "response": [
+                {
+                    "response_caution_text": "Impendulo ye-AI ingaba ayichanekanga. \n Nceda uhlole impendulo ngokwakho.",
+                    "response_show_stats": "Bonisa Iinkcukacha",
+                    "response_hide_stats": "Fihla Iinkcukacha",
+                    "response_stats_units": [
+                        {
+                            "seconds": "sec",
+                            "tokens_seconds": "tokens/s"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "i-token yokuqala",
+                            "prefill_speed": "Isantya sokugalela kwangaphambili",
+                            "decode_speed": "Isantya sokucaphula",
+                            "latency": "Ukubambezeleka"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

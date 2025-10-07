@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ஆஃப்லைன் AI • தனிப்பட்ட AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM-க்கு வரவேற்கிறோம்",
+                "description":"மேம்பட்ட மொழி மாதிரிகளால் இயக்கப்படும் உங்கள் தனிப்பட்ட AI உதவியாளர்."
+            },
+            "onboarding_1":{
+                "title":"உங்கள் மாதிரியைத் தேர்ந்தெடுக்கவும்",
+                "description":"உங்கள் தேவைகளுக்கு மிகவும் பொருத்தமானதைக் கண்டறிய பல்வேறு AI மாதிரிகளில் இருந்து தேர்ந்தெடுக்கவும்"
+            },
+            "onboarding_2":{
+                "title":"இயற்கையாக உரையாடுங்கள்",
+                "description":"உங்கள் AI உதவியாளருடன் இயற்கையான உரையாடல்களை மேற்கொள்ளுங்கள்"
+            },
+            "onboarding_3":{
+                "title":"செயல்திறனைக் கண்காணிக்கவும்",
+                "description":"பதில் நேரங்கள் மற்றும் மாதிரி செயல்திறன் அளவீடுகளைக் கண்காணிக்கவும்"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"விதிமுறைகள் & தனியுரிமை",
+            "tp_terms_title":"விதிமுறைகள்",
+            "tp_privacy_title":"தனியுரிமை",
+            "tp_accept_checkbox":"நான் விதிமுறைகள் மற்றும் தனியுரிமைக் கொள்கையைப் படித்து ஏற்கிறேன்",
+            "tp_accept_button":"ஏற்கவும்"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"என்னிடம் ஏதாவது கேளுங்கள்...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ஆஃப்லைன் AI • தனிப்பட்ட AI",
+            "chat_select_model":"மாதிரியைத் தேர்ந்தெடுக்கவும்",
+            "response":[
+                {
+                    "response_caution_text":"AI பதில் தவறாக இருக்கலாம். \n தயவுசெய்து பதிலை சுயாதீனமாகச் சரிபார்க்கவும்.",
+                    "response_show_stats":"புள்ளிவிவரங்களைக் காட்டு",
+                    "response_hide_stats":"புள்ளிவிவரங்களை மறை",
+                    "response_stats_units":[
+                        {
+                            "seconds":"விநாடி",
+                            "tokens_seconds":"டோக்கன்கள்/வி"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"முதல் டோக்கன்",
+                            "prefill_speed":"முன்பிரதி வேகம்",
+                            "decode_speed":"டிகோட் வேகம்",
+                            "latency":"தாமதம்"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

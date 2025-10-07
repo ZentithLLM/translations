@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ऑफलाइन एआय • खाजगी एआय"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM मध्ये आपले स्वागत आहे",
+                "description":"तुमचे वैयक्तिक एआय सहाय्यक, प्रगत भाषा मॉडेल्सद्वारे समर्थित."
+            },
+            "onboarding_1":{
+                "title":"तुमचे मॉडेल निवडा",
+                "description":"तुमच्या गर��ांसाठी सर्वोत्तम जुळणारे मॉडेल शोधण्यासाठी विविध एआय मॉडेल्समधून निवडा"
+            },
+            "onboarding_2":{
+                "title":"नैसर्गिकरित्या गप्पा मारा",
+                "description":"तुमच्या एआय सहाय्यकाशी नैसर्गिक संवाद साधा"
+            },
+            "onboarding_3":{
+                "title":"कार्यप्रदर्शन तपासा",
+                "description":"प्रतिसाद वेळ आणि मॉडेल कार्यप्रदर्शन मेट्रिक्सचे निरीक्षण करा"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"नियम आणि गोपनीयता",
+            "tp_terms_title":"नियम",
+            "tp_privacy_title":"गोपनीयता",
+            "tp_accept_checkbox":"मी नियम आणि ग���पनीयता धोरण वाचले आहे आणि सहमत आहे",
+            "tp_accept_button":"स्वीकार करा"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"मला काहीही विचारा...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ऑफलाइन एआय • खाजगी एआय",
+            "chat_select_model":"मॉडेल निवडा",
+            "response":[{"response_caution_text":"एआय प्रतिसाद चुकीचा असू शकतो. \n कृपया उत्तर स्वतंत्रपणे तपासा.","response_show_stats":"आकडेवारी दर्शवा","response_hide_stats":"आकडेवारी लपवा","response_stats_units":[{"seconds":"सेकंद","tokens_seconds":"टोकन/से"}],"response_stats_titles":[{"1st_token":"पहिला टोकन","prefill_speed":"प्रीफिल गती","decode_speed":"डीकोड गती","latency":"��िलंब"}]}]}
+    ]
+}

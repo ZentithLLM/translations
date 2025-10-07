@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "I-AI Yomibili • I-AI Eyimfihlo"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Siyakwamukela kuZentithLLM",
+                "description": "Usizo lwakho lomuntu siqu lwe-AI olunikezwa amamodeli olulimi oluthuthukile."
+            },
+            "onboarding_1": {
+                "title": "Khetha Imodyuli Yakho",
+                "description": "Khetha kumamodeli ahlukahlukene e-AI ukuze uthole lowo ofanele izidingo zakho"
+            },
+            "onboarding_2": {
+                "title": "Xoxa Ngokwemvelo",
+                "description": "Yiba nezingxoxo zemvelo nosizo lwakho lwe-AI"
+            },
+            "onboarding_3": {
+                "title": "Landelela Ukusebenza",
+                "description": "Gada izikhathi zokuphendula nezilinganiso zokusebenza zemodyuli"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Imigomo NesiVikelwa",
+            "tp_terms_title": "Imigomo",
+            "tp_privacy_title": "Isivikelwa",
+            "tp_accept_checkbox": "Ngifunde futhi ngiyavumelana neMigomo Nenqubomgomo Yesivikelwa",
+            "tp_accept_button": "Yamukela"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Ngibuze noma yini...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "I-AI Yomibili • I-AI Eyimfihlo",
+            "chat_select_model": "Khetha Imodyuli",
+            "response": [
+                {
+                    "response_caution_text": "Impendulo ye-AI ingase ibe yiphutha.\n Sicela uhlole impendulo ngokuzimele.",
+                    "response_show_stats": "Bonisa Izibalo",
+                    "response_hide_stats": "Fihla Izibalo",
+                    "response_stats_units": [
+                        {
+                            "seconds": "sec",
+                            "tokens_seconds": "amathokheni/s"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "Ithokheni loku-1",
+                            "prefill_speed": "Isivinini sokugcwalisa",
+                            "decode_speed": "Isivinini sokukhipha",
+                            "latency": "Ukusilela kwesikhathi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

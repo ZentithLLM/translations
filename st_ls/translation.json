@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI ea Offline • AI ea Porofete"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Rea u amohela ho ZentithLLM",
+                "description":"Mothusi oa hau oa AI oa botho o matlafalitsoeng ke mefuta e tsoetseng pele ea puo."
+            },
+            "onboarding_1":{
+                "title":"Khetha Mohlala oa Hao",
+                "description":"Khetha ho mefuta e sa tšoaneng ea AI ho fumana eo e loketseng litlhoko tsa hau."
+            },
+            "onboarding_2":{
+                "title":"Bolela Ka Tlhaho",
+                "description":"Bua lipuisano tsa tlhaho le mothusi oa hau oa AI."
+            },
+            "onboarding_3":{
+                "title":"Latela Ts'ebetso",
+                "description":"Hlahloba linako tsa karabelo le metrika a ts'ebetso ea mohlala."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Litema le Lekunutu",
+            "tp_terms_title":"Litema",
+            "tp_privacy_title":"Lekunutu",
+            "tp_accept_checkbox":"Ke balile ebile ke lumela Litema le Leano la Lekunutu",
+            "tp_accept_button":"AMOHELA"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Nipotsa eng kapa eng...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI ea Offline • AI ea Porofete",
+            "chat_select_model":"Khetha Mohlala",
+            "response":[
+                {
+                    "response_caution_text":"Karabelo ea AI e kanna ea fosahetse. \n Ka kopo, hlahloba karabo ka boikemelo.",
+                    "response_show_stats":"Hlahisa Lipalo-tsohle",
+                    "response_hide_stats":"Pata Lipalo-tsohle",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sek",
+                            "tokens_seconds":"lithokolo/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"Tokolo ea pele",
+                            "prefill_speed":"Lebelo la ho tlatsa pele",
+                            "decode_speed":"Lebelo la ho fetola",
+                            "latency":"Nako ea ho lieha"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

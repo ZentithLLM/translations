@@ -1,0 +1,42 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"የመስመር ውጭ AI • ግላዊ AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM እንኳን ደህና መጡ",
+                "description":"የላቁ የቋንቋ ሞዴሎች የነቃ የእርስዎ የግል AI ረዳት።"
+            },
+            "onboarding_1":{
+                "title":"ሞዴልዎን ይምረጡ",
+                "description":"ለፍላጎትዎ በጣም የሚስማማውን ለማግኘት ከተለያዩ የ AI ሞዴሎች ይምረጡ"
+            },
+            "onboarding_2":{
+                "title":"በተፈጥሮ ይወያዩ",
+                "description":"ከእርስዎ AI ረዳት ጋር ተፈጥሯዊ ውይይቶችን ያድርጉ"
+            },
+            "onboarding_3":{
+                "title":"አፈጻጸምን ይከታተሉ",
+                "description":"የምላሽ ጊዜዎችን እና የሞዴል አፈጻጸም መለኪያዎችን ይቆጣጠሩ"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"ውሎች እና ግላዊነት",
+            "tp_terms_title":"ውሎች",
+            "tp_privacy_title":"ግላዊነት",
+            "tp_accept_checkbox":"የውሎች እና የግላዊነት ፖሊሲን አነበብኩ እና ተስማማሁ",
+            "tp_accept_button":"ተቀበል"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ምንኛውንም ነገር ጠይቁኝ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"የመስመር ውጭ AI • ግላዊ AI",
+            "chat_select_model":"ሞዴል ይምረጡ",
+            "response":[{"response_caution_text":"የAI ምላሽ ትክክል ላይሆን ይችላል። \nእባክዎ መልሱን በራስዎ ያረጋግጡ።","response_show_stats":"ስታትስቲክስ አሳይ","response_hide_stats":"ስታትስቲክስ ደብቅ","response_stats_units":[{"seconds":"ሰከንድ","tokens_seconds":"ቶከኖች/ሰከንድ"}],"response_stats_titles":[{"1st_token":"1ኛ ቶከን","prefill_speed":"ቅድመ-መሙያ ፍጥነት","decode_speed":"ማፍታታት ፍጥነት","latency":"መዘግየት"}]}]}]}

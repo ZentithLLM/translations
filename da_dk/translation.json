@@ -1,0 +1,53 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Privat AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Velkommen til ZentithLLM",
+                "description":"Din personlige AI-assistent drevet af avancerede sprogmodeller."
+            },
+            "onboarding_1":{
+                "title":"Vælg din model",
+                "description":"Vælg mellem forskellige AI-modeller for at finde den, der bedst passer til dine behov."
+            },
+            "onboarding_2":{
+                "title":"Chat naturligt",
+                "description":"Hav naturlige samtaler med din AI-assistent."
+            },
+            "onboarding_3":{
+                "title":"Spor ydeevne",
+                "description":"Overvåg svartider og modelperformance-metrikker."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Vilkår & Privatliv",
+            "tp_terms_title":"Vilkår",
+            "tp_privacy_title":"Privatliv",
+            "tp_accept_checkbox":"Jeg har læst og accepterer Vilkår og Privatlivspolitik.",
+            "tp_accept_button":"Accepter"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Spørg mig om hvad som helst...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Privat AI",
+            "chat_select_model":"Vælg model",
+            "response":[
+                {
+                    "response_caution_text":"AI-svar kan være forkert. \n Tjek venligst svaret uafhængigt.",
+                    "response_show_stats":"Vis statistik",
+                    "response_hide_stats":"Skjul statistik",
+                    "response_stats_units":[{"seconds":"sek","tokens_seconds":"tokens/s"}],
+                    "response_stats_titles":[{"1st_token":"1. token","prefill_speed":"Prefill-hastighed","decode_speed":"Afkodningshastighed","latency":"Latens"}]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI all-lein • AI preifat"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Croeso i ZentithLLM",
+                "description":"Eich cynorthwyydd AI personol wedi'i bweru gan fodelau iaith uwch."
+            },
+            "onboarding_1":{
+                "title":"Dewiswch Eich Model",
+                "description":"Dewiswch o blith amrywiol fodelau AI i ddod o hyd i'r un sy'n gweddu orau i'ch anghenion."
+            },
+            "onboarding_2":{
+                "title":"Siaradwch yn Naturol",
+                "description":"Cael sgyrsiau naturiol gyda'ch cynorthwyydd AI."
+            },
+            "onboarding_3":{
+                "title":"Traciwch Berfformiad",
+                "description":"Monitro amseroedd ymateb a metrigau perfformiad y model."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Telerau a Phreifatrwydd",
+            "tp_terms_title":"Telerau",
+            "tp_privacy_title":"Preifatrwydd",
+            "tp_accept_checkbox":"Rwyf wedi darllen ac yn cytuno i'r Polisi Telerau a Phreifatrwydd",
+            "tp_accept_button":"Derbyn"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Gofynnwch beth bynnag i mi...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI all-lein • AI preifat",
+            "chat_select_model":"Dewis Model",
+            "response":[
+                {
+                    "response_caution_text":"Gall ymateb AI fod yn anghywir. \n Gwiriwch yr ateb yn annibynnol.",
+                    "response_show_stats":"Dangos Ystadegau",
+                    "response_hide_stats":"Cuddio Ystadegau",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sec",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1af tocyn",
+                            "prefill_speed":"cyflymder llenwi ymlaen",
+                            "decode_speed":"cyflymder dadgodio",
+                            "latency":"Oedi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

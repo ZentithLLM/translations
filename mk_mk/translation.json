@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Офлајн АИ • Приватно АИ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Добредојдовте во ZentithLLM",
+                "description":"Вашиот личен АИ асистент, напојуван од напредни јазични модели."
+            },
+            "onboarding_1":{
+                "title":"Изберете го вашиот модел",
+                "description":"Изберете од различни АИ модели за да го најдете оној што најдобро одговара на вашите потреби"
+            },
+            "onboarding_2":{
+                "title":"Разговарајте природно",
+                "description":"Водете природни разговори со вашиот АИ асистент"
+            },
+            "onboarding_3":{
+                "title":"Следете ги перформансите",
+                "description":"Надгледувајте ги времињата на одговор и метриките за перформансите на моделот"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Услови и приватност",
+            "tp_terms_title":"Услови",
+            "tp_privacy_title":"Приватност",
+            "tp_accept_checkbox":"Ги прочитав и се согласувам со Условите и Политиката за приватност",
+            "tp_accept_button":"Прифати"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Прашај ме нешто...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Офлајн АИ • Приватно АИ",
+            "chat_select_model":"Избери модел",
+            "response":[{"response_caution_text":"Одговорот од АИ може да биде неточен. \n Ве молиме проверете го одговорот самостојно.","response_show_stats":"Прикажи статистики","response_hide_stats":"Сокриј статистики","response_stats_units":[{"seconds":"сек","tokens_seconds":"токени/с"}],"response_stats_titles":[{"1st_token":"1-ви токен","prefill_speed":"Брзина на попунување","decode_speed":"Брзина на декодирање","latency":"Латентност"}]}]}
+]
+}

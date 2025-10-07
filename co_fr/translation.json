@@ -1,0 +1,53 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Privata"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Benvenuti à ZentithLLM",
+                "description":"U vostru assistente AI persunale alimentatu da mudelli di lingua avanzati."
+            },
+            "onboarding_1":{
+                "title":"Sceglite u Vostru Modello",
+                "description":"Selezziunate trà diversi mudelli AI per truvà quellu chì risponde megliu à i vostri bisogni."
+            },
+            "onboarding_2":{
+                "title":"Chatte Naturalmente",
+                "description":"Aruvate cunversazioni naturali cù u vostru assistente AI."
+            },
+            "onboarding_3":{
+                "title":"Segui a Prestazione",
+                "description":"Monitorate i tempi di risposta è e metriche di prestazione di u mudellu."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termini è Privacy",
+            "tp_terms_title":"Termini",
+            "tp_privacy_title":"Privacy",
+            "tp_accept_checkbox":"Aghju lettu è accunsentu à i Termini è a Pulitica di Privacy",
+            "tp_accept_button":"Accetta"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Dumandatemi nunda...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Privata",
+            "chat_select_model":"Sceglite Modello",
+            "response":[
+                {
+                    "response_caution_text":"A risposta AI puderia esse incorretta. \n Per piacè verificate a risposta in modu indipendente.",
+                    "response_show_stats":"Mostra Statistiche",
+                    "response_hide_stats":"Ammuccia Statistiche",
+                    "response_stats_units":[{"seconds":"sec","tokens_seconds":"tokens/s"}],
+                    "response_stats_titles":[{"1st_token":"1u token","prefill_speed":"Velocità di Prefill","decode_speed":"Velocità di Decodifica","latency":"Latenza"}]
+                }
+            ]
+        }
+    ]
+}

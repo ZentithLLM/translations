@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Vanlyn KI • Privaat KI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Welkom by ZentithLLM",
+                "description":"Jou persoonlike KI-assistent aangedryf deur gevorderde taalmodelle."
+            },
+            "onboarding_1":{
+                "title":"Kies Jou Model",
+                "description":"Kies uit verskeie KI-modelle om die een te vind wat die beste by jou behoeftes pas"
+            },
+            "onboarding_2":{
+                "title":"Gesels Natuurlik",
+                "description":"Voer natuurlike gesprekke met jou KI-assistent"
+            },
+            "onboarding_3":{
+                "title":"Volg Prestasie",
+                "description":"Monitor reaksietye en modelprestasie-maatstawwe"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Terme & Privaatheid",
+            "tp_terms_title":"Terme",
+            "tp_privacy_title":"Privaatheid",
+            "tp_accept_checkbox":"Ek het die Terme en Privaatheidsbeleid gelees en stem daarmee in",
+            "tp_accept_button":"Aanvaar"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Vra my enige iets...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Vanlyn KI • Privaat KI",
+            "chat_select_model":"Kies Model",
+            "response":[
+                {
+                    "response_caution_text":"KI-antwoord kan onjuist wees. \n Gaan asseblief die antwoord onafhanklik na.",
+                    "response_show_stats":"Wys Statistieke",
+                    "response_hide_stats":"Versteek Statistieke",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sek",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1ste token",
+                            "prefill_speed":"Voorafvulsnelheid",
+                            "decode_speed":"Dekodeersnelheid",
+                            "latency":"Latenstyd"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

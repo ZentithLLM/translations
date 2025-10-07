@@ -1,0 +1,42 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Автономный ИИ • Частный ИИ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Добро пожаловать в ZentithLLM",
+                "description":"Ваш персональный ИИ-ассистент на базе передовых языковых моделей."
+            },
+            "onboarding_1":{
+                "title":"Выберите свою модель",
+                "description":"Выберите из различных моделей ИИ, чтобы найти ту, которая наилучшим образом соответствует вашим потребностям."
+            },
+            "onboarding_2":{
+                "title":"Общайтесь естественно",
+                "description":"Ведите естественные беседы с вашим ИИ-ассистентом."
+            },
+            "onboarding_3":{
+                "title":"Отслеживайте производительность",
+                "description":"Отслеживайте время отклика и метрики производительности модели."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Условия и конфиденциальность",
+            "tp_terms_title":"Условия",
+            "tp_privacy_title":"Конфиденциальность",
+            "tp_accept_checkbox":"Я прочитал и согласен с Условиями и Политикой конфиденциальности.",
+            "tp_accept_button":"Принять"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Спросите меня о чем угодно...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Автономный ИИ • Частный ИИ",
+            "chat_select_model":"Выбрать модель",
+            "response":[{"response_caution_text":"Ответ ИИ может быть неверным. \n Пожалуйста, проверьте ответ самостоятельно.","response_show_stats":"Показать статистику","response_hide_stats":"Скрыть статистику","response_stats_units":[{"seconds":"сек","tokens_seconds":"токенов/с"}],"response_stats_titles":[{"1st_token":"1-й токен","prefill_speed":"Скорость предварительного заполнения","decode_speed":"Скорость декодирования","latency":"Задержка"}]}]}]}

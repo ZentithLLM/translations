@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Soukromá AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Vítejte v ZentithLLM",
+                "description":"Váš osobní asistent AI poháněný pokročilými jazykovými modely."
+            },
+            "onboarding_1":{
+                "title":"Vyberte svůj model",
+                "description":"Vyberte si z různých modelů AI, abyste našli ten, který nejlépe vyhovuje vašim potřebám."
+            },
+            "onboarding_2":{
+                "title":"Chatujte přirozeně",
+                "description":"Mějte přirozené konverzace se svým asistentem AI."
+            },
+            "onboarding_3":{
+                "title":"Sledovat výkon",
+                "description":"Sledujte dobu odezvy a metriky výkonu modelu."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Podmínky a soukromí",
+            "tp_terms_title":"Podmínky",
+            "tp_privacy_title":"Soukromí",
+            "tp_accept_checkbox":"Přečetl jsem si a souhlasím s podmínkami a zásadami ochrany osobních údajů.",
+            "tp_accept_button":"Přijmout"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Zeptejte se mě na cokoliv...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Soukromá AI",
+            "chat_select_model":"Vybrat model",
+            "response":[{"response_caution_text":"Odpověď AI může být nepřesná. \n Odpověď si prosím ověřte nezávisle.","response_show_stats":"Zobrazit statistiky","response_hide_stats":"Skrýt statistiky","response_stats_units":[{"seconds":"s","tokens_seconds":"tokenů/s"}],"response_stats_titles":[{"1st_token":"1. token","prefill_speed":"Rychlost přednačtení","decode_speed":"Rychlost dekódování","latency":"Latence"}]}]}
+]
+}

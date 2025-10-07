@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "ਔਫਲਾਈਨ ਏ ਆਈ • ਨਿੱਜੀ ਏ ਆਈ"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "ZentithLLM ਵਿੱਚ ਤੁਹਾਡਾ ਸੁਆਗਤ ਹੈ",
+                "description": "ਤੁਹਾਡਾ ਨਿੱਜੀ ਏ ਆਈ ਸਹਾਇਕ, ਜੋ ਕਿ ਉੱਨਤ ਭਾਸ਼ਾ ਮਾਡਲਾਂ ਦੁਆਰਾ ਸੰਚਾਲਿਤ ਹੈ।"
+            },
+            "onboarding_1": {
+                "title": "ਆਪਣਾ ਮਾਡਲ ਚੁਣੋ",
+                "description": "ਤੁਹਾਡੀਆਂ ਲੋੜਾਂ ਲਈ ਸਭ ਤੋਂ ਢੁਕਵਾਂ ਲੱਭਣ ਲਈ ਵੱਖ-ਵੱਖ ਏ ਆਈ ਮਾਡਲਾਂ ਵਿੱਚੋਂ ਚੁਣੋ।"
+            },
+            "onboarding_2": {
+                "title": "ਬੇਝਿਜਕ ਗੱਲਬਾਤ ਕਰੋ",
+                "description": "ਆਪਣੇ ਏ ਆਈ ਸਹਾਇਕ ਨਾਲ ਕੁਦਰਤੀ ਗੱਲਬਾ�� ਕਰੋ।"
+            },
+            "onboarding_3": {
+                "title": "ਪ੍ਰਦਰਸ਼ਨ ਨੂੰ ਟਰੈਕ ਕਰੋ",
+                "description": "ਪ੍ਰਤੀਕ੍ਰਿਆ ਸਮੇਂ ਅਤੇ ਮਾਡਲ ਪ੍ਰਦਰਸ਼ਨ ਮੈਟ੍ਰਿਕਸ ਦੀ ਨਿਗਰਾਨੀ ਕਰੋ।"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "ਨਿਯਮ ਅਤੇ ਗੋਪਨੀਯਤਾ",
+            "tp_terms_title": "ਨਿਯਮ",
+            "tp_privacy_title": "ਗੋਪਨੀਯਤਾ",
+            "tp_accept_checkbox": "ਮੈਂ ਨਿਯਮਾਂ ਅਤੇ ਗੋਪਨੀਯਤਾ ਨੀਤੀ ਨੂੰ ਪੜ੍ਹਿਆ ਹੈ ਅਤੇ ਸਹਿਮਤ ਹਾਂ",
+            "tp_accept_button": "ਸਵੀਕਾਰ ਕਰੋ"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "ਮੈਨੂੰ ਕੁਝ ਵੀ ਪੁੱਛੋ...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "ਔਫਲਾਈਨ ਏ ਆਈ • ਨਿੱਜੀ ਏ ਆਈ",
+            "chat_select_model": "ਮਾਡਲ ਚੁਣੋ",
+            "response": [
+                {
+                    "response_caution_text": "ਏ ਆਈ ਜਵਾਬ ਗਲਤ ਹੋ ਸਕਦਾ ਹੈ। \n ਕਿਰਪਾ ਕਰਕੇ ਜਵਾਬ ਨੂੰ ਸੁਤੰਤਰ ਤੌਰ 'ਤੇ ਜਾਂਚੋ।",
+                    "response_show_stats": "ਅੰਕੜੇ ਦਿਖਾਓ",
+                    "response_hide_stats": "ਅੰਕੜੇ ਲੁਕਾਓ",
+                    "response_stats_units": [
+                        {
+                            "seconds": "ਸੈਕੰਡ",
+                            "tokens_seconds": "ਟੋਕਨ/ਸੈਕੰਡ"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "ਪਹਿਲਾ ਟੋਕਨ",
+                            "prefill_speed": "ਪ੍ਰੀਫਿਲ ਸਪੀਡ",
+                            "decode_speed": "ਡਿਕੋਡ ਸਪੀਡ",
+                            "latency": "ਲੇਟੈਂਸੀ"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

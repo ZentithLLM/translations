@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Paʻa ʻole • AI Pilikino"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"E komo mai i ZentithLLM",
+                "description":"Kō kōkua AI pilikino i hoʻohana ʻia e nā kumu hoʻohālike ʻōlelo holomua."
+            },
+            "onboarding_1":{
+                "title":"Koho i Kou Kumu Hoʻohālike",
+                "description":"E koho mai i nā ʻano kumu hoʻohālike AI e ʻike ai i ka mea kūpono loa i kāu mau pono."
+            },
+            "onboarding_2":{
+                "title":"Kamaʻilio Maoli",
+                "description":"E kamaʻilio maoli me kāu kōkua AI."
+            },
+            "onboarding_3":{
+                "title":"Nānā i ka Hana",
+                "description":"E nānā i nā manawa pane a me nā ana hana kumu hoʻohālike."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Nā Kūlana & Pilikino",
+            "tp_terms_title":"Nā Kūlana",
+            "tp_privacy_title":"Pilikino",
+            "tp_accept_checkbox":"Ua heluhelu au a ʻae hoʻi i nā Kūlana a me ke Kulekele Pilikino",
+            "tp_accept_button":"ʻAe"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Nīnau mai i kekahi mea iaʻu...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Paʻa ʻole • AI Pilikino",
+            "chat_select_model":"Koho Kumu Hoʻohālike",
+            "response":[
+                {
+                    "response_caution_text":"Hiki ke hewa ka pane AI. \n E ʻoluʻolu e nānā i ka pane iā ʻoe iho.",
+                    "response_show_stats":"Hōʻike i nā Helu",
+                    "response_hide_stats":"Hūnā i nā Helu",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sekona",
+                            "tokens_seconds":"hōʻailona/sekona"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"hōʻailona mua",
+                            "prefill_speed":"wikiwiki hoʻopiha mua",
+                            "decode_speed":"wikiwiki wehewehe",
+                            "latency":"lohi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

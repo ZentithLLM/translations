@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Желіде емес AI • Жеке AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM-ге қош келдіңіз",
+                "description":"Сіздің жеке AI көмекшіңіз, озық тілдік модельдермен жұмыс істейді."
+            },
+            "onboarding_1":{
+                "title":"Моделіңізді таңдаңыз",
+                "description":"Әртүрлі AI модельдерінен өзіңізге сәйкес келетін бірді табыңыз"
+            },
+            "onboarding_2":{
+                "title":"Табиғи түрде сөйлесіңіз",
+                "description":"AI көмекшіңізбен табиғи әңгімелесіңіз"
+            },
+            "onboarding_3":{
+                "title":"Өнімділікті бақылау",
+                "description":"Жауап уақытын және модель өнімділігінің көрсеткіштерін бақылаңыз"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Шарттар мен Құпиялылық",
+            "tp_terms_title":"Шарттар",
+            "tp_privacy_title":"Құпиялылық",
+            "tp_accept_checkbox":"Мен Шарттар мен Құпиялылық саясатын оқып, келісемін",
+            "tp_accept_button":"Қабылдау"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Маған бәрін сұраңыз...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Желіде емес AI • Жеке AI",
+            "chat_select_model":"Модельді таңдау",
+            "response":[{"response_caution_text":"AI жауабы қате болуы мүмкін. \n Жауапты өзіңіз тексеріңіз.","response_show_stats":"Статистиканы көрсету","response_hide_stats":"Статистиканы жасыру","response_stats_units":[{"seconds":"сек","tokens_seconds":"токен/сек"}],"response_stats_titles":[{"1st_token":"1-ші токен","prefill_speed":"Алдын ала толтыру жылдамдығы","decode_speed":"Декодтау жылдамдығы","latency":"Кідіріс"}]}]}
+    ]
+}

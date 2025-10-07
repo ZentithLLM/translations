@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Çevrimdışı Yapay Zeka • Özel Yapay Zeka"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM'e Hoş Geldiniz",
+                "description":"Gelişmiş dil modelleriyle desteklenen kişisel yapay zeka asistanınız."
+            },
+            "onboarding_1":{
+                "title":"Modelinizi Seçin",
+                "description":"İhtiyaçlarınıza en uygun olanı bulmak için çeşitli yapay zeka modelleri arasından seçim yapın."
+            },
+            "onboarding_2":{
+                "title":"Doğal Sohbet Edin",
+                "description":"Yapay zeka asistanınızla doğal sohbetler yapın."
+            },
+            "onboarding_3":{
+                "title":"Performansı İzleyin",
+                "description":"Yanıt sürelerini ve model performans metriklerini izleyin."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Şartlar ve Gizlilik",
+            "tp_terms_title":"Şartlar",
+            "tp_privacy_title":"Gizlilik",
+            "tp_accept_checkbox":"Şartlar ve Gizlilik Politikasını okudum ve kabul ediyorum",
+            "tp_accept_button":"Kabul Et"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Bana her şeyi sorun...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Çevrimdışı Yapay Zeka • Özel Yapay Zeka",
+            "chat_select_model":"Model Seç",
+            "response":[
+                {
+                    "response_caution_text":"Yapay zeka yanıtı yanlış olabilir. \n Lütfen yanıtı bağımsız olarak kontrol edin.",
+                    "response_show_stats":"İstatistikleri Göster",
+                    "response_hide_stats":"İstatistikleri Gizle",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sn",
+                            "tokens_seconds":"token/sn"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1. jeton",
+                            "prefill_speed":"Ön doldurma hızı",
+                            "decode_speed":"Çözme hızı",
+                            "latency":"Gecikme"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

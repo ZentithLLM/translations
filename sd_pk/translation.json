@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"آف لائن AI • پرائيويٽ AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM ۾ ڀليڪار",
+                "description":"توهان جو ذاتي AI اسسٽنٽ، ترقي يافته لساني ماڊلز پاران هلندڙ."
+            },
+            "onboarding_1":{
+                "title":"پنهنجو ماڊل چونڊيو",
+                "description":"مختلف AI ماڊلز مان چونڊيو ته جيئن توهان جي ضرورتن لاءِ بهترين ماڊل ڳوليو"
+            },
+            "onboarding_2":{
+                "title":"قدرتي طور تي ڳالهه ٻولهه ڪريو",
+                "description":"پنهنجي AI اسسٽنٽ سان قدرتي گفتگو ڪريو"
+            },
+            "onboarding_3":{
+                "title":"پروسيسنگ ٽريڪ ڪريو",
+                "description":"جوابي وقت ۽ ماڊل جي ڪارڪردگي جي ماپن جي نگراني ڪريو"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"شرط ۽ رازداري",
+            "tp_terms_title":"شرط",
+            "tp_privacy_title":"رازداري",
+            "tp_accept_checkbox":"مون شرط ۽ رازداري پاليسي پڙهي آهي ۽ مان متفق آهيان",
+            "tp_accept_button":"قبول ڪريو"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"مون کان ڪجھ به پڇو...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"آف لائن AI • پرائيويٽ AI",
+            "chat_select_model":"ماڊل چونڊيو",
+            "response":[
+                {
+                    "response_caution_text":"AI جواب غلط ٿي سگهي ٿو. \n مھرباني ڪري جواب کي آزادانه چيڪ ڪريو.",
+                    "response_show_stats":"ڊيٽا ڏيکاريو",
+                    "response_hide_stats":"ڊيٽا لڪايو",
+                    "response_stats_units":[
+                        {
+                            "seconds":"سيڪنڊ",
+                            "tokens_seconds":"ٽوڪنز/س"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"پهريون ٽوڪن",
+                            "prefill_speed":"پري فل اسپيڊ",
+                            "decode_speed":"ڊيڪوڊ اسپيڊ",
+                            "latency":"ليٽنسي"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

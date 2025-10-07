@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"IA Hors Ligne • IA Privée"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Bienvenue sur ZentithLLM",
+                "description":"Votre assistant IA personnel alimenté par des modèles linguistiques avancés."
+            },
+            "onboarding_1":{
+                "title":"Choisissez Votre Modèle",
+                "description":"Sélectionnez parmi divers modèles d'IA pour trouver celui qui répond le mieux à vos besoins."
+            },
+            "onboarding_2":{
+                "title":"Chattez Naturellement",
+                "description":"Ayez des conversations naturelles avec votre assistant IA."
+            },
+            "onboarding_3":{
+                "title":"Suivre les Performances",
+                "description":"Surveillez les temps de réponse et les métriques de performance du modèle."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termes & Confidentialité",
+            "tp_terms_title":"Termes",
+            "tp_privacy_title":"Confidentialité",
+            "tp_accept_checkbox":"J'ai lu et j'accepte la Politique de Confidentialité et les Conditions d'Utilisation",
+            "tp_accept_button":"Accepter"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Demandez-moi n'importe quoi...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"IA Hors Ligne • IA Privée",
+            "chat_select_model":"Sélectionner un Modèle",
+            "response":[
+                {
+                    "response_caution_text":"La réponse de l'IA pourrait être incorrecte. \nVeuillez vérifier la réponse de manière indépendante.",
+                    "response_show_stats":"Afficher les Statistiques",
+                    "response_hide_stats":"Masquer les Statistiques",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sec",
+                            "tokens_seconds":"jetons/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1er jeton",
+                            "prefill_speed":"Vitesse de préremplissage",
+                            "decode_speed":"Vitesse de décodage",
+                            "latency":"Latence"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

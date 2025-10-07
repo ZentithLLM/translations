@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "AI Offline • AI Pribadi"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Sugeng rawuh ing ZentithLLM",
+                "description": "Panjenenganipun AI pribadi ingkang dipun damel ngangge model basa ingkang canggih."
+            },
+            "onboarding_1": {
+                "title": "Pilih Model Panjenengan",
+                "description": "Pilih saking model AI ingkang maneka warna kangge manggihaken ingkang paling cocok kaliyan kabetahan panjenengan"
+            },
+            "onboarding_2": {
+                "title": "Obrolan kanthi alami",
+                "description": "Kadadosaken obrolan alami kaliyan asisten AI panjenengan"
+            },
+            "onboarding_3": {
+                "title": "Monitor Kinerja",
+                "description": "Pantau wektu respon lan metrik kinerja model"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Persyaratan &amp; Privasi",
+            "tp_terms_title": "Persyaratan",
+            "tp_privacy_title": "Privasi",
+            "tp_accept_checkbox": "Kula sampun maos lan sarujuk kaliyan Kabijakan Persyaratan lan Privasi",
+            "tp_accept_button": "Trima"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Pitakona menapa mawon...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "AI Offline • AI Pribadi",
+            "chat_select_model": "Pilih Model",
+            "response": [
+                {
+                    "response_caution_text": "Wangsulan AI saged mboten leres.\nMangga pariksa wangsulan kanthi mandhiri.",
+                    "response_show_stats": "Tampilaken Statistik",
+                    "response_hide_stats": "Andhapaken Statistik",
+                    "response_stats_units": [
+                        {
+                            "seconds": "dtk",
+                            "tokens_seconds": "tokens/dtk"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "Token kapisan",
+                            "prefill_speed": "Kecepatan Prefill",
+                            "decode_speed": "Kecepatan Decode",
+                            "latency": "Latensi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

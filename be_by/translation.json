@@ -1,0 +1,53 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Афлайн ІІ • прыватны ІІ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Вітаем у ZentithLLM",
+                "description":"Ваш асабісты ІІ-памочнік на аснове сучасных моўных мадэляў."
+            },
+            "onboarding_1":{
+                "title":"Выберыце сваю мадэль",
+                "description":"Выберыце з розных ІІ-мадэляў, каб знайсці найбольш прыдатную для вашых патрэб"
+            },
+            "onboarding_2":{
+                "title":"Размяўляйце натуральна",
+                "description":"Вядзіце натуральныя размовы са сваім ІІ-памочнікам"
+            },
+            "onboarding_3":{
+                "title":"Адсочвайце прадукцыйнасць",
+                "description":"Сачыце за часам водгуку і паказчыкамі прадукцыйнасці мадэлі"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Умовы і прыватнасць",
+            "tp_terms_title":"Умовы",
+            "tp_privacy_title":"Прыватнасць",
+            "tp_accept_checkbox":"Я прачытаў і згаджаюся з Умовамі і Палітыкай прыватнасці",
+            "tp_accept_button":"Прыняць"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Спытайце ў мяне што заўгодна...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Афлайн ІІ • прыватны ІІ",
+            "chat_select_model":"Выбраць мадэль",
+            "response":[
+                {
+                    "response_caution_text":"Адказ ІІ можа быць няправільным. \n Калі ласка, праверце адказ самастойна.",
+                    "response_show_stats":"Паказаць статыстыку",
+                    "response_hide_stats":"Схаваць статыстыку",
+                    "response_stats_units":[{"seconds":"сек","tokens_seconds":"токены/с"}],
+                    "response_stats_titles":[{"1st_token":"1-ы токен","prefill_speed":"Хуткасць падрыхтоўкі","decode_speed":"Хуткасць дэкадавання","latency":"Затрымка"}]
+                }
+            ]
+        }
+    ]
+}

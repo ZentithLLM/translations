@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI brez povezave • Zasebna AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Dobrodošli v ZentithLLM",
+                "description":"Vaš osebni pomočnik AI, ki ga poganjajo napredni jezikovni modeli."
+            },
+            "onboarding_1":{
+                "title":"Izberite svoj model",
+                "description":"Izberite med različnimi modeli AI, da poiščete tistega, ki najbolje ustreza vašim potrebam."
+            },
+            "onboarding_2":{
+                "title":"Klepetajte naravno",
+                "description":"Vodite naravne pogovore s svojim pomočnikom AI."
+            },
+            "onboarding_3":{
+                "title":"Sledite uspešnosti",
+                "description":"Spremljajte odzivne čase in metrike uspešnosti modela."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Pogoji & Zasebnost",
+            "tp_terms_title":"Pogoji",
+            "tp_privacy_title":"Zasebnost",
+            "tp_accept_checkbox":"Prebral/a sem in se strinjam s Pogoji in Pravilnikom o zasebnosti.",
+            "tp_accept_button":"Sprejmi"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Vprašajte me karkoli...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI brez povezave • Zasebna AI",
+            "chat_select_model":"Izberite model",
+            "response":[
+                {
+                    "response_caution_text":"Odgovor AI je morda napačen. Preverite odgovor neodvisno.",
+                    "response_show_stats":"Prikaži statistiko",
+                    "response_hide_stats":"Skrij statistiko",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sek",
+                            "tokens_seconds":"žetonov/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1. žeton",
+                            "prefill_speed":"Hitrost prednapolnitve",
+                            "decode_speed":"Hitrost dekodiranja",
+                            "latency":"Latenca"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

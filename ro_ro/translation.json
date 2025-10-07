@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Privat"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Bun venit la ZentithLLM",
+                "description":"Asistentul tău personal AI, bazat pe modele lingvistice avansate."
+            },
+            "onboarding_1":{
+                "title":"Alege-ți Modelul",
+                "description":"Selectează dintre diverse modele AI pentru a-l găsi pe cel mai potrivit nevoilor tale."
+            },
+            "onboarding_2":{
+                "title":"Conversație Naturală",
+                "description":"Poartă conversații naturale cu asistentul tău AI."
+            },
+            "onboarding_3":{
+                "title":"Monitorizează Performanța",
+                "description":"Monitorizează timpii de răspuns și metricile de performanță ale modelului."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termeni și Confidențialitate",
+            "tp_terms_title":"Termeni",
+            "tp_privacy_title":"Confidențialitate",
+            "tp_accept_checkbox":"Am citit și sunt de acord cu Termenii și Politica de Confidențialitate",
+            "tp_accept_button":"Acceptă"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Întreabă-mă orice...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Privat",
+            "chat_select_model":"Selectează Modelul",
+            "response":[{"response_caution_text":"Răspunsul AI ar putea fi incorect. \n Vă rugăm să verificați răspunsul independent.","response_show_stats":"Afișează Statistici","response_hide_stats":"Ascunde Statistici","response_stats_units":[{"seconds":"sec","tokens_seconds":"tokeni/s"}],"response_stats_titles":[{"1st_token":"primul token","prefill_speed":"Viteză preumplere","decode_speed":"Viteză decodare","latency":"Latență"}]}]}
+    ]
+}

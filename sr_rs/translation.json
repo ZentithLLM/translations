@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Офлајн АИ • Приватна АИ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Добродошли у ZentithLLM",
+                "description":"Ваш лични АИ асистент, покретан напредним језичким моделима."
+            },
+            "onboarding_1":{
+                "title":"Изаберите свој модел",
+                "description":"Изаберите из различитих АИ модела да бисте пронашли онај који најбоље одгова��а вашим потребама."
+            },
+            "onboarding_2":{
+                "title":"Ћаскајте природно",
+                "description":"Водите природне разговоре са својим АИ асистентом."
+            },
+            "onboarding_3":{
+                "title":"Пратите перформансе",
+                "description":"Пратите време одзива и метрике перформанси модела."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Услови и Политике приватности",
+            "tp_terms_title":"Услови",
+            "tp_privacy_title":"Приватност",
+            "tp_accept_checkbox":"Прочитао/ла сам и слажем се са Условима коришћења и Политиком приватности.",
+            "tp_accept_button":"Прихвати"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Питајте ме било шта...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Офлајн АИ • Приватна АИ",
+            "chat_select_model":"Изаберите модел",
+            "response":[
+                {
+                    "response_caution_text":"АИ одговор може бити нетачан. \n Молимо проверите одговор самостално.",
+                    "response_show_stats":"Прикажи статистику",
+                    "response_hide_stats":"Сакриј статистику",
+                    "response_stats_units":[
+                        {
+                            "seconds":"сек",
+                            "tokens_seconds":"токена/с"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1. токен",
+                            "prefill_speed":"Брзина попуњавања",
+                            "decode_speed":"Брзина декодирања",
+                            "latency":"Латентност"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

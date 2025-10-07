@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ಆಫ್‌ಲೈನ್ AI • ಖಾಸಗಿ AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM ಗೆ ಸುಸ್ವಾಗತ",
+                "description":"ಅತ್ಯಾಧುನಿಕ ಭಾಷಾ ಮಾದರಿಗಳಿಂದ ಚಾಲಿತವಾಗಿರುವ ನಿಮ್ಮ ವೈಯಕ್ತಿಕ AI ಸಹಾಯಕ."
+            },
+            "onboarding_1":{
+                "title":"ನಿಮ್ಮ ಮಾದರಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+                "description":"ನಿಮ್ಮ ಅಗತ���ಯಗಳಿಗೆ ಉತ್ತಮವಾಗಿ ಸರಿಹೊಂದುವ ಒಂದನ್ನು ಕಂಡುಹಿಡಿಯಲು ವಿವಿಧ AI ಮಾದರಿಗಳಿಂದ ಆಯ್ಕೆಮಾಡಿ"
+            },
+            "onboarding_2":{
+                "title":"ಸಹಜವಾಗಿ ಚಾಟ್ ಮಾಡಿ",
+                "description":"ನಿಮ್ಮ AI ಸಹಾಯಕನೊಂದಿಗೆ ಸಹಜ ಸಂಭಾಷಣೆಗಳನ್ನು ನಡೆಸಿ"
+            },
+            "onboarding_3":{
+                "title":"ಕಾರ್ಯಕ್ಷಮತೆಯನ್ನು ಟ್ರ್ಯಾಕ್ ಮಾಡಿ",
+                "description":"ಪ್ರತಿಕ್ರಿಯೆ ಸಮಯ ಮತ್ತು ಮಾದರಿಯ ಕಾರ್ಯಕ್ಷಮತೆಯ ಮೆಟ್ರಿಕ್‌ಗಳನ್ನು ಮೇಲ್ವಿಚಾರಣೆ ಮಾಡಿ"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"ನಿಯಮಗಳು ಮತ್ತು ಗೌಪ್ಯತೆ",
+            "tp_terms_title":"ನಿಯಮಗಳು",
+            "tp_privacy_title":"ಗೌಪ���ಯತೆ",
+            "tp_accept_checkbox":"ನಾನು ನಿಯಮಗಳು ಮತ್ತು ಗೌಪ್ಯತಾ ನೀತಿಯನ್ನು ಓದಿದ್ದೇನೆ ಮತ್ತು ಒಪ್ಪುತ್ತೇನೆ",
+            "tp_accept_button":"ಒಪ್ಪಿಕೊಳ್ಳಿ"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ನನ್ನನ್ನು ಏನಾದರೂ ಕೇಳಿ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ಆಫ್‌ಲೈನ್ AI • ಖಾಸಗಿ AI",
+            "chat_select_model":"ಮಾದರಿಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+            "response":[
+                {
+                    "response_caution_text":"AI ಪ್ರತಿಕ್ರಿಯೆಯು ತಪ್ಪಾಗಿರಬಹುದು. \n ದಯವಿಟ್ಟು ಉತ್ತರವನ್ನು ಸ್ವತಂತ್ರವಾಗಿ ಪರಿಶೀಲಿಸಿ.",
+                    "response_show_stats":"ಆರಂಶಗಳನ್ನು ತೋರಿಸಿ",
+                    "response_hide_stats":"ಆರಂಶಗಳನ್ನ�� ಮರೆಮಾಡಿ",
+                    "response_stats_units":[
+                        {
+                            "seconds":"ಸೆಕೆಂಡು",
+                            "tokens_seconds":"ಟೋಕನ್/ಸೆಕೆಂಡು"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1ನೇ ಟೋಕನ್",
+                            "prefill_speed":"ಪೂರ್ವ-ಪೂರೈಕೆ ವೇಗ",
+                            "decode_speed":"ಡಿಕೋಡ್ ವೇಗ",
+                            "latency":"ವಿಳಂಬ"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

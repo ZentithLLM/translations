@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"آف لائن اے آئی • نجی اے آئی"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM میں خوش آمدید",
+                "description":"آپ کا ذاتی اے آئی اسسٹنٹ، جو جدید زبان کے ماڈلز سے تقویت یافتہ ہے۔"
+            },
+            "onboarding_1":{
+                "title":"اپنا ماڈل منتخب کریں",
+                "description":"مختلف اے آئی ماڈلز میں سے وہ منتخب کریں جو آپ کی ضروریات کے مطابق بہترین ہو۔"
+            },
+            "onboarding_2":{
+                "title":"قدرتی طور پر چیٹ کریں",
+                "description":"اپنے اے آئی اسسٹنٹ کے ساتھ قدرتی گفتگو کریں۔"
+            },
+            "onboarding_3":{
+                "title":"کارکردگی کو ٹریک کریں",
+                "description":"جوابات کے وقت اور ماڈل کی کارکردگی کے میٹرکس کی نگرانی کریں۔"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"شرائط و رازداری",
+            "tp_terms_title":"شرائط",
+            "tp_privacy_title":"رازداری",
+            "tp_accept_checkbox":"میں نے شرائط و رازداری کی پالیسی پڑھ لی ہے اور اس سے متفق ہوں۔",
+            "tp_accept_button":"قبول کریں"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"مجھ سے کچھ بھی پوچھیں...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"آف لائن اے آئی • نجی اے آئی",
+            "chat_select_model":"ماڈل منتخب کریں",
+            "response":[
+                {
+                    "response_caution_text":"اے آئی کا جواب غلط ہو سکتا ہے۔ \n براہ کرم جواب کو آزادانہ طور پر چیک کریں۔",
+                    "response_show_stats":"اعداد و شمار دکھائیں",
+                    "response_hide_stats":"اعداد و شمار چھپائیں",
+                    "response_stats_units":[
+                        {
+                            "seconds":"سیکنڈ",
+                            "tokens_seconds":"ٹوکنز/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"پہلا ٹوکن",
+                            "prefill_speed":"پریفِل رفتار",
+                            "decode_speed":"ڈیکوڈ رفتار",
+                            "latency":"تاخیر"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

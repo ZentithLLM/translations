@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Prive"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Byenveni nan ZentithLLM",
+                "description":"Asistan AI pèsonèl ou a ki mache ak gwo modèl lang yo."
+            },
+            "onboarding_1":{
+                "title":"Chwazi Modèl Ou",
+                "description":"Chwazi nan divès modèl AI pou jwenn youn ki pi bon pou bezwen ou yo"
+            },
+            "onboarding_2":{
+                "title":"Chat Natirèlman",
+                "description":"Fè konvèsasyon natirèl ak asistan AI ou a"
+            },
+            "onboarding_3":{
+                "title":"Swiv Pèfòmans",
+                "description":"Siveye tan repons yo ak mezi pèfòmans modèl yo"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Tèm & Konfidansyalite",
+            "tp_terms_title":"Tèm",
+            "tp_privacy_title":"Konfidansyalite",
+            "tp_accept_checkbox":"Mwen li epi mwen dakò ak Tèm ak Règleman Konfidansyalite yo",
+            "tp_accept_button":"Aksepte"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Mande m kèlkeswa sa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Prive",
+            "chat_select_model":"Chwazi Modèl",
+            "response":[
+                {
+                    "response_caution_text":"Repons AI a ka pa kòrèk.\nTanpri verifye repons lan poukont ou.",
+                    "response_show_stats":"Montre Estatistik",
+                    "response_hide_stats":"Kache Estatistik",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sec",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1ye token",
+                            "prefill_speed":"Vitès Prefill",
+                            "decode_speed":"Vitès Dekode",
+                            "latency":"Latansi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

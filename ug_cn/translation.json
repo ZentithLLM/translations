@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"تىنقى AI • شەخسىي AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM گە خۇش كېلىپسىز",
+                "description":"ئىلغار تىل مودېللىرى بىلەن تەمىنلەنگەن شەخسىي AI ياردەمچىڭىز."
+            },
+            "onboarding_1":{
+                "title":"مودېلىڭىزنى تاللاڭ",
+                "description":"ئىھتىياجىڭىزغا ئەڭ ماس كېلىدىغاننى تاللاش ئۈچۈن ھەر خىل AI مودېللىرىدىن تاللاڭ"
+            },
+            "onboarding_2":{
+                "title":"تەبىئىي ھالدا پاراڭلىشىڭ",
+                "description":"AI ياردەمچىڭىز بىلەن تەبىئىي پاراڭلىشىڭ"
+            },
+            "onboarding_3":{
+                "title":"ئىقتىدارنى كۆزدىن كەچۈرۈڭ",
+                "description":"جاۋاب قايتۇرۇش ۋاقتى ۋە مودېلنىڭ ئىقتىدار كۆرسەتكۈچلىرىنى نازارەت قىلىڭ"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"شەرتلەر ۋە تىنقىلىق",
+            "tp_terms_title":"شەرتلەر",
+            "tp_privacy_title":"تىنقىلىق",
+            "tp_accept_checkbox":"مەن شەرتلەر ۋە تىنقىلىق سىياسىتىنى ئوقۇپ چىقتىم ۋە قوشۇلدىم.",
+            "tp_accept_button":"قوبۇل قىلىش"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ماڭا نېمە بولسا شۇنى سورىڭ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"تىنقى AI • شەخسىي AI",
+            "chat_select_model":"مودېل تاللاش",
+            "response":[
+                {
+                    "response_caution_text":"AI جاۋابى خاتالاشقان بولۇشى مۇمكىن. \n جاۋابنى مۇستەقىل تەكشۈرۈپ بېقىڭ.",
+                    "response_show_stats":"ستاتىستىكىنى كۆرسىتىش",
+                    "response_hide_stats":"ستاتىستىكىنى يوشۇرۇش",
+                    "response_stats_units":[
+                        {
+                            "seconds":"سېك",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1-توم",
+                            "prefill_speed":"ئالدىن تولدۇرۇش سۈرئىتى",
+                            "decode_speed":"چىقىرىش سۈرئىتى",
+                            "latency":"كېچىكىش"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

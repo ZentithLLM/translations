@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI ອอฟລາຍ • AI ສ່ວນຕົວ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ຍິນດີຕ້ອນຮັບສູ່ ZentithLLM",
+                "description":"ຜູ້ຊ່ວຍ AI ສ່ວນຕົວຂອງທ່ານ, ໃຊ້ແບບຈຳລອງພາສາທີ່ກ້າວໜ້າ."
+            },
+            "onboarding_1":{
+                "title":"ເລືອກຕົວແບບຂອງທ່ານ",
+                "description":"ເລືອກຈາກ AI ຕົວແບບທີ່ຫຼ��ກຫຼາຍເພື່ອຊອກຫາອັນທີ່ເໝາະສົມກັບຄວາມຕ້ອງການຂອງທ່ານທີ່ສຸດ"
+            },
+            "onboarding_2":{
+                "title":"ສົນທະນາຢ່າງເປັນທຳມະຊາດ",
+                "description":"ສົນທະນາຢ່າງເປັນທຳມະຊາດກັບຜູ້ຊ່ວຍ AI ຂອງທ່ານ"
+            },
+            "onboarding_3":{
+                "title":"ຕິດຕາມການປະຕິບັດງານ",
+                "description":"ຕິດຕາມເວລາຕອບສະໜອງ ແລະ ຕົວວັດແທກການປະຕິບັດງານຂອງຕົວແບບ"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"ຂໍ້ກຳນົດ ແລະ ຄວາມເປັນສ່ວນຕົວ",
+            "tp_terms_title":"ຂໍ້ກຳນົດ",
+            "tp_privacy_title":"ຄວາມເປັນສ່ວນຕົວ",
+            "tp_accept_checkbox":"ຂ້າພະເຈົ້າໄດ້ອ່ານ ແລະ ຕົກລົງເຫັນດີນຳຂໍ້ກຳນົດ ແລະ ນະໂຍບາຍຄວາມເປັນສ່ວນຕົວ",
+            "tp_accept_button":"ຍອມຮັບ"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ຖາມຂ້ອຍຫຍັງກໍໄດ້...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI ອอฟລາຍ • AI ສ່ວນຕົວ",
+            "chat_select_model":"ເລືອກຕົວແບບ",
+            "response":[
+                {
+                    "response_caution_text":"ການຕອບສະໜອງຂອງ AI ອາດບໍ່ຖືກຕ້��ງ. \n ກະລຸນາກວດສອບຄຳຕອບດ້ວຍຕົນເອງ.",
+                    "response_show_stats":"ສະແດງສະຖິຕິ",
+                    "response_hide_stats":"ເຊື່ອງສະຖິຕິ",
+                    "response_stats_units":[
+                        {
+                            "seconds":"ວິ",
+                            "tokens_seconds":"tokens/ວິ"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"token ທຳອິດ",
+                            "prefill_speed":"ຄວາມໄວ Prefill",
+                            "decode_speed":"ຄວາມໄວ Decode",
+                            "latency":"Latency"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

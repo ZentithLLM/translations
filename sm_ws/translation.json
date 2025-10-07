@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Tu'atasi • AI Fa'alilolilo"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Talofa i le ZentithLLM",
+                "description":"O lau sui fesoasoani AI fa'atasi ma fa'ata'ita'iga gagana maualuga."
+            },
+            "onboarding_1":{
+                "title":"Filifili Lau Fa'ata'ita'iga",
+                "description":"Filifili mai le tele o fa'ata'ita'iga AI e maua ai le tasi e sili ona fetaui ma ou mana'oga."
+            },
+            "onboarding_2":{
+                "title":"Talanoa Fa'alenatura",
+                "description":"Ia faia ni talanoaga masani ma lau fesoasoani AI."
+            },
+            "onboarding_3":{
+                "title":"Su'esu'e Fa'atinoga",
+                "description":"Mata'ituina taimi o tali ma fua o fa'atinoga o fa'ata'ita'iga."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Tulafono & Fa'alilolilo",
+            "tp_terms_title":"Tulafono",
+            "tp_privacy_title":"Fa'alilolilo",
+            "tp_accept_checkbox":"Ua ou faitau ma malilie i Tu'utu'uga ma Faiga Fa'alilolilo.",
+            "tp_accept_button":"Talia"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Ia fesili mai ia te a'u so'o se mea...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Tu'atasi • AI Fa'alilolilo",
+            "chat_select_model":"Filifili Fa'ata'ita'iga",
+            "response":[{"response_caution_text":"E ono sese le tali a le AI. \n Fa'amolemole siaki tuto'atasi le tali.","response_show_stats":"Fa'aali Fa'amaumauga","response_hide_stats":"Lilo Fa'amaumauga","response_stats_units":[{"seconds":"sec","tokens_seconds":"tokens/s"}],"response_stats_titles":[{"1st_token":"1st token","prefill_speed":"Vavega Prefill","decode_speed":"Vavega Decode","latency":"Latency"}]}]}
+]
+}

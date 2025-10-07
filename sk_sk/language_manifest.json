@@ -1,0 +1,24 @@
+{
+  "language_name": "Slovak",
+  "language_id": "sk_sk",
+  "language_version": "1.0",
+  "language_contributers": [
+    "npmnishantsharma"
+  ],
+  "language_updates": [
+    {
+      "version": "1.0",
+      "date": "2025-09-27",
+      "description": "Initial release of Slovak language support."
+    }
+  ],
+  "language_file": "translation.json",
+  "language_icon": "icon.png",
+  "app_version_supported": [
+    "1.0"
+  ],
+  "developer_notes": [
+    "This is the initial version of the English (US) language manifest.",
+    "Ensure all translations are accurate and contextually appropriate."
+  ]
+}

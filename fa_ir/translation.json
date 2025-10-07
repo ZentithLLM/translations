@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"هوش مصنوعی آفلاین • هوش مصنوعی خصوصی"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"به ZentithLLM خوش آمدید",
+                "description":"دستیار هوش مصنوعی شخصی شما که با مدل‌های زبان پیشرفته قدرت گرفته است."
+            },
+            "onboarding_1":{
+                "title":"مدل خود را انتخاب کنید",
+                "description":"مدل‌های مختلف هوش مصنوعی را انتخاب کنید تا مدلی را پ��دا کنید که به بهترین وجه نیازهای شما را برآورده می‌کند."
+            },
+            "onboarding_2":{
+                "title":"به طور طبیعی چت کنید",
+                "description":"با دستیار هوش مصنوعی خود مکالمات طبیعی داشته باشید."
+            },
+            "onboarding_3":{
+                "title":"عملکرد را ردیابی کنید",
+                "description":"زمان پاسخ‌دهی و معیارهای عملکرد مدل را نظارت کنید."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"شرایط و حریم خصوصی",
+            "tp_terms_title":"شرایط",
+            "tp_privacy_title":"حریم خصوصی",
+            "tp_accept_checkbox":"من شرایط و خط مشی رازداری را خوانده‌ام و با آنها موافقم.",
+            "tp_accept_button":"پذیرفتن"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"هر چیزی از من بپرسید...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"هوش مصنوعی آفلاین • هوش مصنوعی خصوصی",
+            "chat_select_model":"انتخاب مدل",
+            "response":[
+                {
+                    "response_caution_text":"پاسخ هوش مصنوعی ممکن است نادرست باشد. \n لطفاً پاسخ را به طور مستقل بررسی کنید.",
+                    "response_show_stats":"نمایش آمار",
+                    "response_hide_stats":"پنهان کردن آمار",
+                    "response_stats_units":[
+                        {
+                            "seconds":"ثانیه",
+                            "tokens_seconds":"توکن/ثانیه"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"اولین توکن",
+                            "prefill_speed":"سرعت پیش‌پر کردن",
+                            "decode_speed":"سرعت رمزگشایی",
+                            "latency":"تأخیر"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

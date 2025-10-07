@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI-и офлайн • AI-и шахсӣ"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Хуш омадед ба ZentithLLM",
+                "description":"Ёрдамчии шахсии AI-и шумо, ки аз ҷониби моделҳои забонии пешрафта қувват гирифтааст."
+            },
+            "onboarding_1":{
+                "title":"Модели худро интихоб кунед",
+                "description":"Аз моделҳои гуногуни AI интихоб кунед, то онро, ки ба ниёзҳои шумо мувофиқ аст, пайдо кунед"
+            },
+            "onboarding_2":{
+                "title":"Табииён сӯҳбат кунед",
+                "description":"Бо ёрдамчии AI-и худ сӯҳбатҳои табиӣ дошта бошед"
+            },
+            "onboarding_3":{
+                "title":"Иҷроишро пайгирӣ кунед",
+                "description":"Вақтҳои посух ва метрикаҳои иҷрои моделро назорат кунед."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Шартҳо ва Махфият",
+            "tp_terms_title":"Шартҳо",
+            "tp_privacy_title":"Махфият",
+            "tp_accept_checkbox":"Ман шартҳо ва сиёсати махфиятро хондаам ва розӣ ҳастам",
+            "tp_accept_button":"Қабул кунед"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Аз ман чизеро бипурс...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI-и офлайн • AI-и шахсӣ",
+            "chat_select_model":"Моделро интихоб кунед",
+            "response":[{"response_caution_text":"Ҷавоби AI метавонад нодуруст бошад. \n Лутфан ҷавобро мустақилона тафтиш кунед.","response_show_stats":"Нишондиҳандаҳоро нишон диҳед","response_hide_stats":"Нишондиҳандаҳоро пинҳон кунед","response_stats_units":[{"seconds":"сек","tokens_seconds":"токен/с"}],"response_stats_titles":[{"1st_token":"1-ум токен","prefill_speed":"Сурати пеш-пуркунӣ","decode_speed":"Сурати декод","latency":"Басташавӣ"}]}]}
+]
+}

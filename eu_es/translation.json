@@ -1,0 +1,42 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Lineako AI • Pribatua AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Ongi etorri ZentithLLM-era",
+                "description":"Zure AI pertsonala, hizkuntza-eredu aurreratuek bultzatuta."
+            },
+            "onboarding_1":{
+                "title":"Aukeratu Zure Eredua",
+                "description":"Aukeratu hainbat AI ereduren artean, zure beharretara hobekien egokitzen dena aurkitzeko."
+            },
+            "onboarding_2":{
+                "title":"Berriketan Naturaltasunez",
+                "description":"Eman elkarrizketa naturalak zure AI laguntzailearekin."
+            },
+            "onboarding_3":{
+                "title":"Jarraitu Errendimendua",
+                "description":"Monitorizatu erantzun-denborak eta modeloaren errendimendu-metrikak."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Baldintzak eta Pribatutasuna",
+            "tp_terms_title":"Baldintzak",
+            "tp_privacy_title":"Pribatutasuna",
+            "tp_accept_checkbox":"Baldintzak eta Pribatutasun Politika irakurri eta ados nago",
+            "tp_accept_button":"Onartu"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Galdidazu edozer...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Lineako AI • Pribatua AI",
+            "chat_select_model":"Aukeratu Eredua",
+            "response":[{"response_caution_text":"AI erantzuna okerra izan daiteke.\nMesedez, egiaztatu erantzuna modu independentean.","response_show_stats":"Erakutsi Estatistikak","response_hide_stats":"Ezkutatu Estatistikak","response_stats_units":[{"seconds":"seg","tokens_seconds":"token/s"}],"response_stats_titles":[{"1st_token":"1. token","prefill_speed":"Betetze-abiadura","decode_speed":"Dekodetze-abiadura","latency":"Latentzia"}]}]}]}

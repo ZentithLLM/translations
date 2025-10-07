@@ -1,0 +1,53 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ଅଫଲାଇନ AI • ଘରୋଇ AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM ରେ ସ୍ୱାଗତ",
+                "description":"ଆପଣଙ୍କ ବ୍ୟକ୍ତିଗତ AI ସାହାଯ୍ୟକାରୀ, ଉନ୍ନତ ଭାଷା ମଡେଲ୍ ଦ୍ୱାରା ଚାଲିତ।"
+            },
+            "onboarding_1":{
+                "title":"ଆପଣଙ୍କ ମଡେଲ୍ ବାଛନ୍ତୁ",
+                "description":"ବିଭିନ୍ନ AI ମଡେଲ୍ ତୁଳନାରେ ଆ��ଣଙ୍କ ଆବଶ୍ୟକତା ଅନୁସାରେ ଉତ୍ତମ ମଡେଲ୍ ଖୋଜନ୍ତୁ"
+            },
+            "onboarding_2":{
+                "title":"ସ୍ୱାଭାବିକ ଭାବରେ ଚାଟ୍ କରନ୍ତୁ",
+                "description":"ଆପଣଙ୍କ AI ସାହାଯ୍ୟକାରୀ ସହ ସ୍ୱାଭାବିକ ଆଲୋଚନା କରନ୍ତୁ"
+            },
+            "onboarding_3":{
+                "title":"କାର୍ଯ୍ୟକ୍ଷମତା ଟ୍ରାକ୍ କରନ୍ତୁ",
+                "description":"ପ୍ରତିକ୍ରିୟା ସମୟ ଏବଂ ମଡେଲ୍ କାର୍ଯ୍ୟକ୍ଷମତା ମେଟ୍ରିକ୍ସ ଉପରେ ନଜର ରଖନ୍ତୁ"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"ନିୟମ ଓ ଗୋପନୀୟତା",
+            "tp_terms_title":"ନିୟମ",
+            "tp_privacy_title":"ଗୋପନୀୟତା",
+            "tp_accept_checkbox":"ମୁଁ ନିୟମ ଓ ଗୋପନୀୟତା ନୀତି ପଢ଼ିଛି ଏବଂ ରାଜି ଅଛି",
+            "tp_accept_button":"ଗ୍ରହଣ କରନ୍ତୁ"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"ମୋତେ କିଛି ବି ପଚାରନ୍ତୁ...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ଅଫଲାଇନ AI • ଘରୋଇ AI",
+            "chat_select_model":"ମଡେଲ୍ ବାଛନ୍ତୁ",
+            "response":[
+                {
+                    "response_caution_text":"AI ଉତ୍ତର ଭୁଲ୍ ହୋଇପାରେ ।\n ଦୟାକରି ଉତ୍ତରକୁ ନିଜେ ଯାଞ୍ଚ କରନ୍ତୁ ।",
+                    "response_show_stats":"ଷ୍ଟାଟ୍ ଦେଖ��ନ୍ତୁ",
+                    "response_hide_stats":"ଷ୍ଟାଟ୍ ଲୁଚାନ୍ତୁ",
+                    "response_stats_units":[{"seconds":"ସେକେଣ୍ଡ","tokens_seconds":"ଟୋକେନ୍/ସେକେଣ୍ଡ"}],
+                    "response_stats_titles":[{"1st_token":"ପ୍ରଥମ ଟୋକେନ୍","prefill_speed":"ପ୍ରିଫିଲ୍ ସ୍ପିଡ୍","decode_speed":"ଡିକୋଡ୍ ସ୍ପିଡ୍","latency":"ଲାଟେନ୍ସି"}]
+                }
+            ]
+        }
+    ]
+}

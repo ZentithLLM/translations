@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Privat AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Wëllkomm op ZentithLLM",
+                "description":"Äre perséinlechen AI Assistent ugedriwwe vun fortgeschrattene Sproochemodeller."
+            },
+            "onboarding_1":{
+                "title":"Wielt Äre Modell",
+                "description":"Wielt aus verschiddene AI Modeller fir deen ze fannen, deen am beschte passt."
+            },
+            "onboarding_2":{
+                "title":"Chat Natierlech",
+                "description":"Féiert natierlech Gespréicher mat Ärem AI Assistent"
+            },
+            "onboarding_3":{
+                "title":"Performance verfollegen",
+                "description":"Iwwerwaacht Äntwertzäiten a Modell Leeschtungsmessungen"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Konditioune & Privatsphär",
+            "tp_terms_title":"Konditioune",
+            "tp_privacy_title":"Privatsphär",
+            "tp_accept_checkbox":"Ech hunn d'Konditioune an d'Privatsphär Politik gelies a stëmmen zou",
+            "tp_accept_button":"Akzeptéieren"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Frot mech alles...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Privat AI",
+            "chat_select_model":"Modell wielen",
+            "response":[
+                {
+                    "response_caution_text":"AI Äntwert kéint falsch sinn. \n Préift d'Äntwert onofhängeg.",
+                    "response_show_stats":"Weis Statistiken",
+                    "response_hide_stats":"Verstoppt Statistiken",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sek",
+                            "tokens_seconds":"Tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1. Token",
+                            "prefill_speed":"Prefill Geschwindegkeet",
+                            "decode_speed":"Dekodéierungsgeschwindegkeet",
+                            "latency":"Latenz"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Senreta AI • Privata AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Bonvenon al ZentithLLM",
+                "description":"Via persona AI-asistanto funkciigita de altnivelaj lingvomodeloj."
+            },
+            "onboarding_1":{
+                "title":"Elektu Vian Modelon",
+                "description":"Elektu el diversaj AI-modeloj por trovi tiun, kiu plej taŭgas por viaj bezonoj"
+            },
+            "onboarding_2":{
+                "title":"Babilu Nature",
+                "description":"Havu naturajn konversaciojn kun via AI-asistanto"
+            },
+            "onboarding_3":{
+                "title":"Sekvi Rendimenton",
+                "description":"Monitoru respondajn tempojn kaj modelajn rendimentajn metrikojn"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Terminoj & Privateco",
+            "tp_terms_title":"Terminoj",
+            "tp_privacy_title":"Privateco",
+            "tp_accept_checkbox":"Mi legis kaj konsentas pri la Terminoj kaj Privateca Politiko",
+            "tp_accept_button":"Akcepti"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Demandu min ion ajn...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Senreta AI • Privata AI",
+            "chat_select_model":"Elektu Modelon",
+            "response":[{"response_caution_text":"AI-respondo povus esti malĝusta. \n Bonvolu sendepende kontroli la respondon.","response_show_stats":"Montri Statistikon","response_hide_stats":"Kaŝi Statistikon","response_stats_units":[{"seconds":"sek","tokens_seconds":"signoj/s"}],"response_stats_titles":[{"1st_token":"1-a signo","prefill_speed":"Antaŭpleniga rapido","decode_speed":"Malkoda rapido","latency":"Latenco"}]}]}
+]
+}

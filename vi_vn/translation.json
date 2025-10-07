@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI ngoại tuyến • AI riêng tư"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Chào mừng bạn đến với ZentithLLM",
+                "description":"Trợ lý AI cá nhân của bạn được cung cấp bởi các mô hình ngôn ngữ tiên tiến."
+            },
+            "onboarding_1":{
+                "title":"Chọn Mô hình của bạn",
+                "description":"Chọn từ nhiều mô hình AI khác nhau để tìm ra mô hình phù hợp nhất với nhu cầu của bạn"
+            },
+            "onboarding_2":{
+                "title":"Trò chuyện Tự nhiên",
+                "description":"Trò chuyện tự nhiên với trợ lý AI của bạn"
+            },
+            "onboarding_3":{
+                "title":"Theo dõi Hiệu suất",
+                "description":"Theo dõi thời gian phản hồi và các chỉ số hiệu suất của mô hình"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Điều khoản & Quyền riêng tư",
+            "tp_terms_title":"Điều khoản",
+            "tp_privacy_title":"Quyền riêng tư",
+            "tp_accept_checkbox":"Tôi đã đọc và đồng ý với Điều khoản và Chính sách quyền riêng tư",
+            "tp_accept_button":"Chấp nhận"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Hỏi tôi bất cứ điều gì...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI ngoại tuyến • AI riêng tư",
+            "chat_select_model":"Chọn Mô hình",
+            "response":[
+                {
+                    "response_caution_text":"Phản hồi của AI có thể không chính xác. \n Vui lòng kiểm tra câu trả lời một cách độc lập.",
+                    "response_show_stats":"Hiển thị Thống kê",
+                    "response_hide_stats":"Ẩn Thống kê",
+                    "response_stats_units":[
+                        {
+                            "seconds":"giây",
+                            "tokens_seconds":"token/giây"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"token đầu tiên",
+                            "prefill_speed":"Tốc độ Prefill",
+                            "decode_speed":"Tốc độ Decode",
+                            "latency":"Độ trễ"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

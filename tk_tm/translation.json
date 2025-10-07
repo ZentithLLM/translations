@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "Oflaýn UI • Hususy UI"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "ZentithLLM hoş geldiňiz",
+                "description": "Iňlis dil modelleri bilen güýçlendirilen şahsyňyzyň kömekçisi."
+            },
+            "onboarding_1": {
+                "title": "Modelyňyzy saýlaň",
+                "description": "Siziň islegleriňize iň laýyk gelýänini tapmak üçin dürli AI modellerinden saýlaň."
+            },
+            "onboarding_2": {
+                "title": "Dostlukly söhbetdeşlik ediň",
+                "description": "AI kömekçiňiz bilen dostlukly söhbetdeşlik ediň."
+            },
+            "onboarding_3": {
+                "title": "Işlemegiň gözegçiligi",
+                "description": "Jogap wagtlaryny we model işläp çykmagynyň görkezijilerini dolandyryň."
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Şertler we gizlinlik",
+            "tp_terms_title": "Şertler",
+            "tp_privacy_title": "Gizlinlik",
+            "tp_accept_checkbox": "Men Şertnamany we Gizlinlik Syýasatyny okadym we razy bolýaryn.",
+            "tp_accept_button": "Kabul et"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Menden islendik zady sorap bilersiňiz...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "Oflaýn UI • Hususy UI",
+            "chat_select_model": "Modely saýlaň",
+            "response": [
+                {
+                    "response_caution_text": "AI jogaby nädogry bolmagy mümkin.\nHemme zady özbaşdak barlap görüň.",
+                    "response_show_stats": "Statistika görkez",
+                    "response_hide_stats": "Statistika gizle",
+                    "response_stats_units": [
+                        {
+                            "seconds": "sekunt",
+                            "tokens_seconds": "token/s"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "1-nji token",
+                            "prefill_speed": "Ilkinji berlen tizligi",
+                            "decode_speed": "Dekodirleme tizligi",
+                            "latency": "Gijikme"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

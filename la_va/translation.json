@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Privata"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Salvē in ZentithLLM",
+                "description":"Tua adiutrix AI personalis, a provectis exemplaribus linguisticis praedita."
+            },
+            "onboarding_1":{
+                "title":"Elige Tuum Exemplar",
+                "description":"Elige ex variis exemplaribus AI ut invenias illud quod maxime necessitatibus tuis convenit."
+            },
+            "onboarding_2":{
+                "title":"Fabula Naturaliter",
+                "description":"Habē colloquia naturalia cum adiutrice tua AI."
+            },
+            "onboarding_3":{
+                "title":"Monitōria Effectus",
+                "description":"Monitora tempora responsorum et mensuras effectus exemplaris."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termini et Secretum",
+            "tp_terms_title":"Termini",
+            "tp_privacy_title":"Secretum",
+            "tp_accept_checkbox":"Legi et assentior Terminis et Politiae Secreti.",
+            "tp_accept_button":"Accipe"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Interroga me quidvis...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Privata",
+            "chat_select_model":"Elige Exemplar",
+            "response":[
+                {
+                    "response_caution_text":"Responsum AI fortasse non accuratum sit. \n Quaeso, proba responsum independenter.",
+                    "response_show_stats":"Ostende Statistica",
+                    "response_hide_stats":"Celā Statistica",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sec",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"Primum signum",
+                            "prefill_speed":"Celeritas Prae-impletionis",
+                            "decode_speed":"Celeritas Decodificandi",
+                            "latency":"Latentia"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

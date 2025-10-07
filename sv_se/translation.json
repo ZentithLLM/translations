@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Privat AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Välkommen till ZentithLLM",
+                "description":"Din personliga AI-assistent driven av avancerade språkmodeller."
+            },
+            "onboarding_1":{
+                "title":"Välj din modell",
+                "description":"Välj bland olika AI-modeller för att hitta den som bäst passar dina behov"
+            },
+            "onboarding_2":{
+                "title":"Chatta naturligt",
+                "description":"Ha naturliga samtal med din AI-assistent"
+            },
+            "onboarding_3":{
+                "title":"Följ prestanda",
+                "description":"Övervaka svarstider och modellprestandamått"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Villkor & Sekretess",
+            "tp_terms_title":"Villkor",
+            "tp_privacy_title":"Sekretess",
+            "tp_accept_checkbox":"Jag har läst och godkänner användarvillkoren och sekretesspolicyn",
+            "tp_accept_button":"Acceptera"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Fråga mig vad som helst...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Privat AI",
+            "chat_select_model":"Välj modell",
+            "response":[{"response_caution_text":"AI-svar kan vara felaktigt. \n Kontrollera svaret självständigt.","response_show_stats":"Visa statistik","response_hide_stats":"Dölj statistik","response_stats_units":[{"seconds":"sek","tokens_seconds":"tokens/s"}],"response_stats_titles":[{"1st_token":"1:a token","prefill_speed":"Prefillhastighet","decode_speed":"Avkodningshastighet","latency":"Latens"}]}]}
+    ]
+}

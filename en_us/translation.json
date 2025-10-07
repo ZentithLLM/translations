@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Offline AI • Private AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Welcome to ZentithLLM",
+                "description":"Your personal AI assistant powered by advanced language models."
+            },
+            "onboarding_1":{
+                "title":"Choose Your Model",
+                "description":"Select from various AI models to find the one that best suits your needs"
+            },
+            "onboarding_2":{
+                "title":"Chat Naturally",
+                "description":"Have natural conversations with your AI assistant"
+            },
+            "onboarding_3":{
+                "title":"Track Performance",
+                "description":"Monitor response times and model performance metrics"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Terms & Privacy",
+            "tp_terms_title":"Terms",
+            "tp_privacy_title":"Privacy",
+            "tp_accept_checkbox":"I have read and agree to the Terms and Privacy Policy",
+            "tp_accept_button":"Accept"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Ask me anything...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Offline AI • Private AI",
+            "chat_select_model":"Select Model",
+            "response":[
+                {
+                    "response_caution_text":"AI response might be incorrect. \n Please check the answer independently.",
+                    "response_show_stats":"Show Stats",
+                    "response_hide_stats":"Hide Stats",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sec",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1st token",
+                            "prefill_speed":"Prefill speed",
+                            "decode_speed":"Decode speed",
+                            "latency":"Latency"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

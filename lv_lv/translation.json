@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Bezsaistes AI • Privātā AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Laipni lūdzam ZentithLLM",
+                "description":"Jūsu personīgais AI palīgs, ko darbina progresīvi valodu modeļi."
+            },
+            "onboarding_1":{
+                "title":"Izvēlieties savu modeli",
+                "description":"Izvēlieties no dažādiem AI modeļiem, lai atrastu to, kas vislabāk atbilst jūsu vajadzībām."
+            },
+            "onboarding_2":{
+                "title":"Tērzējiet dabiski",
+                "description":"Rīkojiet dabiskas sarunas ar savu AI palīgu."
+            },
+            "onboarding_3":{
+                "title":"Izsekot veiktspēju",
+                "description":"Pārraugiet atbildes laiku un modeļa veiktspējas rādītājus."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Noteikumi un privātums",
+            "tp_terms_title":"Noteikumi",
+            "tp_privacy_title":"Privātums",
+            "tp_accept_checkbox":"Esmu izlasījis un piekrītu Noteikumiem un privātuma politikai",
+            "tp_accept_button":"Pieņemt"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Jautājiet man jebko...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Bezsaistes AI • Privātā AI",
+            "chat_select_model":"Izvēlieties modeli",
+            "response":[{"response_caution_text":"AI atbilde var būt neprecīza. \n Lūdzu, pārbaudiet atbildi neatkarīgi.","response_show_stats":"Rādīt statistiku","response_hide_stats":"Slēpt statistiku","response_stats_units":[{"seconds":"sek","tokens_seconds":"tok/sek"}],"response_stats_titles":[{"1st_token":"1. zīme","prefill_speed":"Priekšielādes ātrums","decode_speed":"Dekodēšanas ātrums","latency":"Latence"}]}]}
+    ]
+}

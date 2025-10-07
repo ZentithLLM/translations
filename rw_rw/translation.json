@@ -1,0 +1,53 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Nta murongo • AI Yihariye"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Ikaze kuri ZentithLLM",
+                "description":"Ubufasha bwawe bwite bwa mudasobwa ukoresheje amamodeli adasanzwe y'ururimi."
+            },
+            "onboarding_1":{
+                "title":"Hitamo Igikoresho cyawe",
+                "description":"Tanga amahitamo mu bikoresho bitandukanye bya mudasobwa kugirango uhitemo ibikugoye bikunze."
+            },
+            "onboarding_2":{
+                "title":"Biganira Bisanzwe",
+                "description":"Gira ibiganiro bisanzwe n'ubufasha bwawe bwa mudasobwa."
+            },
+            "onboarding_3":{
+                "title":"Genzura Imikorere",
+                "description":"Shakisha ibihe byo gusubiza no gupima imikorere y'ibikoresho."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Amategeko n'Ibanga",
+            "tp_terms_title":"Amategeko",
+            "tp_privacy_title":"Ibanga",
+            "tp_accept_checkbox":"Ndasomye kandi nemeye amategeko n'ibanga",
+            "tp_accept_button":"Nemeye"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Nsobanuze ibintu byose...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Nta murongo • AI Yihariye",
+            "chat_select_model":"Hitamo Igikoresho",
+            "response":[
+                {
+                    "response_caution_text":"Igisubizo cya mudasobwa gishobora kuba kidakwiye. \n Nyabuneka genzura igisubizo wenyine.",
+                    "response_show_stats":"Kwereka Ibihugu",
+                    "response_hide_stats":"Kwihisha Ibihugu",
+                    "response_stats_units":[{"seconds":"sano","tokens_seconds":"ibimenyetso/s"}],
+                    "response_stats_titles":[{"1st_token":"igikoresho cya mbere","prefill_speed":"Vitesse ya Prefill","decode_speed":"Vitesse ya Decode","latency":"Latency"}]
+                }
+            ]
+        }
+    ]
+}

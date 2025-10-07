@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Asionline • AI Príobháideach"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Fáilte go ZentithLLM",
+                "description":"Do chúntóir AI pearsanta cumasaithe ag samhlacha teanga chun cinn."
+            },
+            "onboarding_1":{
+                "title":"Roghnaigh Do Shamhail",
+                "description":"Roghnaigh ó mhúnlaí éagsúla AI chun an ceann is fearr a oireann do riachtanais a fháil."
+            },
+            "onboarding_2":{
+                "title":"Comhrá go Nádúrtha",
+                "description":"Bíodh comhráite nádúrtha agat le do chúntóir AI."
+            },
+            "onboarding_3":{
+                "title":"Rianaigh Feidhmíocht",
+                "description":"Faireachán ar amanna freagartha agus ar mhéadrachtaí feidhmíochta samhlacha."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Téarmaí & Príobháideacht",
+            "tp_terms_title":"Téarmaí",
+            "tp_privacy_title":"Príobháideacht",
+            "tp_accept_checkbox":"Tá na Téarmaí agus an Polasaí Príobháideachta léite agam agus aontaím leo.",
+            "tp_accept_button":"Glac"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Fiafraigh rud ar bith díom...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Asionline • AI Príobháideach",
+            "chat_select_model":"Roghnaigh Samhail",
+            "response":[
+                {
+                    "response_caution_text":"Féadfaidh freagra AI a bheith mícheart. \n Seiceáil an freagra go neamhspleách le do thoil.",
+                    "response_show_stats":"Taispeáin Staidreamh",
+                    "response_hide_stats":"Folaigh Staidreamh",
+                    "response_stats_units":[
+                        {
+                            "seconds":"soic",
+                            "tokens_seconds":"comharthaí/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"1ú comhartha",
+                            "prefill_speed":"Luas réamh-líonta",
+                            "decode_speed":"Luas díchódaithe",
+                            "latency":"Moill"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

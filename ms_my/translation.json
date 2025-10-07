@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Luar Talian • AI Peribadi"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Selamat Datang ke ZentithLLM",
+                "description":"Pembantu AI peribadi anda dikuasakan oleh model bahasa lanjutan."
+            },
+            "onboarding_1":{
+                "title":"Pilih Model Anda",
+                "description":"Pilih daripada pelbagai model AI untuk mencari yang paling sesuai dengan keperluan anda"
+            },
+            "onboarding_2":{
+                "title":"Sembang Secara Semula Jadi",
+                "description":"Berbual secara semula jadi dengan pembantu AI anda"
+            },
+            "onboarding_3":{
+                "title":"Jejaki Prestasi",
+                "description":"Pantau masa respons dan metrik prestasi model"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Terma & Privasi",
+            "tp_terms_title":"Terma",
+            "tp_privacy_title":"Privasi",
+            "tp_accept_checkbox":"Saya telah membaca dan bersetuju dengan Terma dan Dasar Privasi",
+            "tp_accept_button":"Terima"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Tanya saya apa sahaja...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Luar Talian • AI Peribadi",
+            "chat_select_model":"Pilih Model",
+            "response":[
+                {
+                    "response_caution_text":"Respons AI mungkin tidak betul. \n Sila semak jawapan secara bebas.",
+                    "response_show_stats":"Tunjukkan Statistik",
+                    "response_hide_stats":"Sembunyikan Statistik",
+                    "response_stats_units":[
+                        {
+                            "seconds":"saat",
+                            "tokens_seconds":"token/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"Token pertama",
+                            "prefill_speed":"Kelajuan Prefill",
+                            "decode_speed":"Kelajuan Dekod",
+                            "latency":"Latensi"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

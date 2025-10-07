@@ -1,0 +1,53 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Оффлайн AI • Шәхси AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLMга рәхим итегез",
+                "description":"Сезнең шәхси AI ярдәмчегез, алдынгы тел модельләре белән эшләнгән."
+            },
+            "onboarding_1":{
+                "title":"Моделегезне сайлагыз",
+                "description":"Сезнең ихтыяҗларыгызга туры килгәнне табу өчен төрле AI модельләреннән са��лагыз."
+            },
+            "onboarding_2":{
+                "title":"Табигый аралашыгыз",
+                "description":"AI ярдәмчегез белән табигый сөйләшүләр алып барыгыз."
+            },
+            "onboarding_3":{
+                "title":"Эшчәнлекне күзәтегез",
+                "description":"Җавап бирү вакытларын һәм модельнең эшчәнлек метрикасын күзәтегез."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Шартлар һәм хосусыйлык",
+            "tp_terms_title":"Шартлар",
+            "tp_privacy_title":"Хосусыйлык",
+            "tp_accept_checkbox":"Мин Шартлар һәм Хосусыйлык Сәясәтен укыдым һәм аңа ризамын.",
+            "tp_accept_button":"Кабул итәргә"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Миңа теләсә нәрсә сорагыз...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Оффлайн AI • Шәхси AI",
+            "chat_select_model":"Модельне сайлагыз",
+            "response":[
+                {
+                    "response_caution_text":"AI җавабы дөрес булмаска мөмкин. Зинһар, җавапны бәйсез тикшерегез.",
+                    "response_show_stats":"Статистиканы күрсәтү",
+                    "response_hide_stats":"Статистиканы яшерү",
+                    "response_stats_units":[{"seconds":"сек","tokens_seconds":"токен/с"}],
+                    "response_stats_titles":[{"1st_token":"1 нче токен","prefill_speed":"Алдан тутыру тизлеге","decode_speed":"Декодлау тизлеге","latency":"Көтеп тору вакыты"}]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"Офлайн AI • Частно AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Добре дошли в ZentithLLM",
+                "description":"Вашият личен AI асистент, захранван от усъвършенствани езикови модели."
+            },
+            "onboarding_1":{
+                "title":"Изберете своя модел",
+                "description":"Изберете от различни AI модели, за да намерите най-подходящия за вашите ну��ди"
+            },
+            "onboarding_2":{
+                "title":"Чат естествено",
+                "description":"Водете естествени разговори с вашия AI асистент"
+            },
+            "onboarding_3":{
+                "title":"Проследяване на производителността",
+                "description":"Наблюдавайте времето за отговор и показателите за производителността на модела"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Условия и поверителност",
+            "tp_terms_title":"Условия",
+            "tp_privacy_title":"Поверителност",
+            "tp_accept_checkbox":"Прочетох и съм съгласен с Условията и Политиката за поверителност",
+            "tp_accept_button":"Приемам"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Попитайте ме нещо...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"Офлайн AI • Частно AI",
+            "chat_select_model":"Изберете модел",
+            "response":[{"response_caution_text":"AI отговорът може да е неправилен. \n Моля, проверете отговора самостоятелно.","response_show_stats":"Покажи статистики","response_hide_stats":"Скрий статистики","response_stats_units":[{"seconds":"сек","tokens_seconds":"токени/сек"}],"response_stats_titles":[{"1st_token":"1-ви токен","prefill_speed":"Скорост на предварително зареждане","decode_speed":"Скорост на декодиране","latency":"Латентност"}]}]}
+    ]
+}

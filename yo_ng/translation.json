@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "AI offline • AI ti ara ẹni"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Ẹ kaabọ si ZentithLLM",
+                "description": "Asaṣiṣẹ AI ti ara ẹni rẹ ti awọn awoṣe ede ti ilọsiwaju nṣiṣẹ."
+            },
+            "onboarding_1": {
+                "title": "Yan Awoṣe Rẹ",
+                "description": "Yan lati ọpọlọpọ awọn awoṣe AI lati wa eyi ti o ba awọn aini rẹ mu dara julọ"
+            },
+            "onboarding_2": {
+                "title": "Ba sọrọ ni Adayeba",
+                "description": "Ni awọn iwiregbe adayeba pẹlu asaṣiṣẹ AI rẹ"
+            },
+            "onboarding_3": {
+                "title": "Tọpa Iṣẹ",
+                "description": "Ṣe atẹle awọn akoko idahun ati awọn wiwọn iṣẹ awoṣe"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Awọn Ọrọ & Asiri",
+            "tp_terms_title": "Awọn Ọrọ",
+            "tp_privacy_title": "Asiri",
+            "tp_accept_checkbox": "Mo ti ka ati pe mo gba si Awọn Ọrọ ati Afihan Asiri",
+            "tp_accept_button": "Gba"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Bi mi ni ohunkohun...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "AI offline • AI ti ara ẹni",
+            "chat_select_model": "Yan Awoṣe",
+            "response": [
+                {
+                    "response_caution_text": "Idahun AI le jẹ aṣiṣe. \n Jọwọ ṣayẹwo idahun ni ominira.",
+                    "response_show_stats": "Fihan Awọn iṣiro",
+                    "response_hide_stats": "Pamọ Awọn iṣiro",
+                    "response_stats_units": [
+                        {
+                            "seconds": "sec",
+                            "tokens_seconds": "tokens/s"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "ami akọkọ",
+                            "prefill_speed": "iyara ṣaju kikun",
+                            "decode_speed": "iyara ṣiṣii koodu",
+                            "latency": "iduroṣinṣin"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

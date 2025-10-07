@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Private"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Mirë se erdhët në ZentithLLM",
+                "description":"Asistenti juaj personal AI i fuqizuar nga modelet e avancuara të gjuhës."
+            },
+            "onboarding_1":{
+                "title":"Zgjidhni Modelin Tuaj",
+                "description":"Zgjidhni nga modele të ndryshme AI për të gjetur atë që i përshtatet më së miri nevojave tuaja"
+            },
+            "onboarding_2":{
+                "title":"Bisedoni Natyrshëm",
+                "description":"Bisedoni natyrshëm me asistentin tuaj AI"
+            },
+            "onboarding_3":{
+                "title":"Monitoroni Performancën",
+                "description":"Monitoroni kohët e përgjigjes dhe metrikën e performancës së modelit"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termat & Privatësia",
+            "tp_terms_title":"Termat",
+            "tp_privacy_title":"Privatësia",
+            "tp_accept_checkbox":"Kam lexuar dhe pajtohem me Termat dhe Politikën e Privatësisë",
+            "tp_accept_button":"Prano"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Më pyesni çdo gjë...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Private",
+            "chat_select_model":"Zgjidhni Modelin",
+            "response":[
+                {
+                    "response_caution_text":"Përgjigja e AI mund të jetë e pasaktë. \n Ju lutemi kontrolloni përgjigjen në mënyrë të pavarur.",
+                    "response_show_stats":"Trego Statistikat",
+                    "response_hide_stats":"Fshih Statistikat",
+                    "response_stats_units":[
+                        {
+                            "seconds":"sekonda",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"Tokeni i parë",
+                            "prefill_speed":"Shpejtësia e plotësimit paraprak",
+                            "decode_speed":"Shpejtësia e dekodimit",
+                            "latency":"Vonesa"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

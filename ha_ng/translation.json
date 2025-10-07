@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI na Waje • AI Na Keɓaɓɓe"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Barka da zuwa ZentithLLM",
+                "description":"Mataimakin AI na kanku wanda manyan samfura masu harshe ke sarrafawa."
+            },
+            "onboarding_1":{
+                "title":"Zaɓi Samfurinka",
+                "description":"Zaɓi daga nau'ikan samfuran AI daban-daban don nemo wanda ya dace da buƙatunka."
+            },
+            "onboarding_2":{
+                "title":"Yi Magana ta Halitta",
+                "description":"Yi tattaunawa ta halitta tare da mataimakin AI na ku."
+            },
+            "onboarding_3":{
+                "title":"Kula da Ayyuka",
+                "description":"Kula da lokutan amsawa da ma'aunan aikin samfurin."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Sharuɗɗa & Sirri",
+            "tp_terms_title":"Sharuɗɗa",
+            "tp_privacy_title":"Sirri",
+            "tp_accept_checkbox":"Na karanta kuma na yarda da Sharuɗɗan da Manufofin Sirri",
+            "tp_accept_button":"Yardawa"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Tambaye ni komai...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI na Waje • AI Na Keɓaɓɓe",
+            "chat_select_model":"Zaɓi Samfurin",
+            "response":[
+                {
+                    "response_caution_text":"Amsar AI na iya zama ba daidai ba. Da fatan bincika amsar da kanku.",
+                    "response_show_stats":"Nuna Kididdiga",
+                    "response_hide_stats":"ɓoye Kididdiga",
+                    "response_stats_units":[
+                        {
+                            "seconds":"dakika",
+                            "tokens_seconds":"tokens/s"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"token na farko",
+                            "prefill_speed":"Saurin Shirin Farko",
+                            "decode_speed":"Saurin Sake Sarrafawa",
+                            "latency":"Jinkiri"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

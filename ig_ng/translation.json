@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "AI Mụrụ ọnụ • AI nkeonwe"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Nnọọ na ZentithLLM",
+                "description": "Onye enyemaka AI nkeonwe gị nke teknụzụ asụsụ dị elu na-akwado."
+            },
+            "onboarding_1": {
+                "title": " Họrọ Ngwaọrụ Gị",
+                "description": "Họrọ site na ngwaọrụ AI dị iche iche iji chọta nke kachasị mma maka mkpa gị"
+            },
+            "onboarding_2": {
+                "title": "Kwurịta Okwu Nke Ọma",
+                "description": "Nwee mkparịta ụka nkịtị na onye enyemaka AI gị"
+            },
+            "onboarding_3": {
+                "title": "Nyochaa Arụmọrụ",
+                "description": "Nye oge nzaghachi na nha arụmọrụ ngwaọrụ"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Usoro na Nzuzo",
+            "tp_terms_title": "Usoro",
+            "tp_privacy_title": "Nzuzo",
+            "tp_accept_checkbox": "E goro m ma kwenye na Usoro na Amụma Nzuzo",
+            "tp_accept_button": "Nabata"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Jụọ m ihe ọbụla...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "AI Mụrụ ọnụ • AI nkeonwe",
+            "chat_select_model": "Họrọ Ngwaọrụ",
+            "response": [
+                {
+                    "response_caution_text": "Nzaghachi AI nwere ike bụrụ ezighi ezi. \n Biko lelee azịza ya naanị gị.",
+                    "response_show_stats": "Gosi Ndekọ",
+                    "response_hide_stats": "Zoo Ndekọ",
+                    "response_stats_units": [
+                        {
+                            "seconds": "sec",
+                            "tokens_seconds": "tokens/s"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "1st token",
+                            "prefill_speed": "Prefill speed",
+                            "decode_speed": "Decode speed",
+                            "latency": "nkwụsị"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,53 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI offline • Prywatne AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Witamy w ZentithLLM",
+                "description":"Twój osobisty asystent AI, zasilany zaawansowanymi modelami językowymi."
+            },
+            "onboarding_1":{
+                "title":"Wybierz swój model",
+                "description":"Wybierz spośród różnych modeli AI, aby znaleźć ten, który najlepiej odpowiada Twoim potrzebom."
+            },
+            "onboarding_2":{
+                "title":"Rozmawiaj naturalnie",
+                "description":"Prowadź naturalne rozmowy ze swoim asystentem AI."
+            },
+            "onboarding_3":{
+                "title":"Śledź wydajność",
+                "description":"Monitoruj czasy odpowiedzi i metryki wydajności modelu."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Warunki i prywatność",
+            "tp_terms_title":"Warunki",
+            "tp_privacy_title":"Prywatność",
+            "tp_accept_checkbox":"Przeczytałem i zgadzam się z Warunkami i Polityką Prywatności",
+            "tp_accept_button":"Akceptuj"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Zapytaj mnie o cokolwiek...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI offline • Prywatne AI",
+            "chat_select_model":"Wybierz model",
+            "response":[
+                {
+                    "response_caution_text":"Odpowiedź AI może być nieprawidłowa. Proszę niezależnie sprawdzić odpowiedź.",
+                    "response_show_stats":"Pokaż statystyki",
+                    "response_hide_stats":"Ukryj statystyki",
+                    "response_stats_units":[{"seconds":"sek","tokens_seconds":"tokenów/s"}],
+                    "response_stats_titles":[{"1st_token":"1. token","prefill_speed":"Prędkość prefill","decode_speed":"Prędkość dekodowania","latency":"Opóźnienie"}]
+                }
+            ]
+        }
+    ]
+}

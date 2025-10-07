@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Offline • AI Privata"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Merħba lil ZentithLLM",
+                "description":"L-assistent personali tiegħek tal-AI mħaddem minn mudelli tal-lingwa avvanzati."
+            },
+            "onboarding_1":{
+                "title":"Agħżel il-Mudell Tiegħek",
+                "description":"Agħżel minn diversi mudelli tal-AI biex issib dak li jaqbel l-aħjar għall-bżonnijiet tiegħek"
+            },
+            "onboarding_2":{
+                "title":"Iċċettja B'mod Naturali",
+                "description":"Agħmel konversazzjonijiet naturali mal-assistent tiegħek tal-AI"
+            },
+            "onboarding_3":{
+                "title":"Segwi l-Prestazzjoni",
+                "description":"Immonitorja l-ħinijiet tar-rispons u l-metriċi tal-prestazzjoni tal-mudell"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Termini u Privatezza",
+            "tp_terms_title":"Termini",
+            "tp_privacy_title":"Privatezza",
+            "tp_accept_checkbox":"Qrajt u naqbel mat-Termini u l-Politika tal-Privatezza",
+            "tp_accept_button":"Aċċetta"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Staqsini xi ħaġa...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Offline • AI Privata",
+            "chat_select_model":"Agħżel Mudell",
+            "response":[{"response_caution_text":"Ir-rispons tal-AI jista' jkun skorrett.\n Jekk jogħġbok iċċekkja t-tweġiba b'mod indipendenti.","response_show_stats":"Uri Statistika","response_hide_stats":"Aħbi Statistika","response_stats_units":[{"seconds":"sek","tokens_seconds":"tokens/s"}],"response_stats_titles":[{"1st_token":"L-ewwel token","prefill_speed":"Veloċità tal-Prefill","decode_speed":"Veloċità tad-Dekodifikazzjoni","latency":"Latency"}]}]}
+    ]
+}

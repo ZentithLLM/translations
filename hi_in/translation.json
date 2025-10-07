@@ -1,0 +1,65 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ऑफ़लाइन एआई • निजी एआई"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLM में आपका स्वागत है",
+                "description":"आपका व्यक्तिगत एआई सहायक, उन्नत भाषा मॉडलों द्वारा संचालित।"
+            },
+            "onboarding_1":{
+                "title":"अपना मॉडल चुनें",
+                "description":"विभिन्न एआई मॉडलों में से चुनें ताकि आपकी ज़रूरतों के लिए सबसे उपयुक्त मिले।"
+            },
+            "onboarding_2":{
+                "title":"स्वाभाविक रूप से बात करें",
+                "description":"अपने एआई सहायक के साथ प्राकृतिक बातचीत करें।"
+            },
+            "onboarding_3":{
+                "title":"प्रदर्शन ट्रैक करें",
+                "description":"प्रतिक्रिया समय और मॉडल के प्रदर्शन मापदंडों की निगरानी करें।"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"नियम और गोपनीयता",
+            "tp_terms_title":"नियम",
+            "tp_privacy_title":"गोपनीयता",
+            "tp_accept_checkbox":"मैंने नियम और गोपनीयता नीति पढ़ी ��ै और सहमत हूँ",
+            "tp_accept_button":"स्वीकार करें"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"मुझसे कुछ भी पूछें...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ऑफ़लाइन एआई • निजी एआई",
+            "chat_select_model":"मॉडल चुनें",
+            "response":[
+                {
+                    "response_caution_text":"एआई प्रतिक्रिया गलत हो सकती है।\n कृपया उत्तर स्वतंत्र रूप से जांचें।",
+                    "response_show_stats":"आँकड़े दिखाएं",
+                    "response_hide_stats":"आँकड़े छिपाएं",
+                    "response_stats_units":[
+                        {
+                            "seconds":"सेकंड",
+                            "tokens_seconds":"टोकन/सेकंड"
+                        }
+                    ],
+                    "response_stats_titles":[
+                        {
+                            "1st_token":"पहला टोकन",
+                            "prefill_speed":"प्रीफिल स्पीड",
+                            "decode_speed":"डिकोड स्पीड",
+                            "latency":"विलंबता"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

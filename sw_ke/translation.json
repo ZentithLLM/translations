@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI ya Nje ya Mtandao • AI ya Kibinafsi"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Karibu ZentithLLM",
+                "description":"Msaidizi wako wa kibinafsi wa AI unaoendeshwa na miundo ya lugha ya hali ya juu."
+            },
+            "onboarding_1":{
+                "title":"Chagua Kielelezo Chako",
+                "description":"Chagua kutoka kwa miundo mbalimbali ya AI ili upate inayokufaa zaidi."
+            },
+            "onboarding_2":{
+                "title":"Ongea kawaida",
+                "description":"Fanya mazungumzo ya asili na msaidizi wako wa AI."
+            },
+            "onboarding_3":{
+                "title":"Fuatilia Utendaji",
+                "description":"Fuatilia nyakati za majibu na vipimo vya utendaji wa mfumo."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Sheria na Faragha",
+            "tp_terms_title":"Sheria",
+            "tp_privacy_title":"Faragha",
+            "tp_accept_checkbox":"Nimesoma na kukubali Sera ya Sheria na Faragha",
+            "tp_accept_button":"Kubali"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Niulize chochote...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI ya Nje ya Mtandao • AI ya Kibinafsi",
+            "chat_select_model":"Chagua Kielelezo",
+            "response":[{"response_caution_text":"Jibu la AI linaweza kuwa si sahihi. \n Tafadhali angalia jibu lako mwenyewe.","response_show_stats":"Onyesha Takwimu","response_hide_stats":"Ficha Takwimu","response_stats_units":[{"seconds":"sekunde","tokens_seconds":"tokeni/s"}],"response_stats_titles":[{"1st_token":"tokeni ya 1","prefill_speed":"Kasi ya kujaza awali","decode_speed":"Kasi ya kusimbua","latency":"Uchelewaji"}]}]}
+    ]
+}

@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "Offline AI • Privatni AI"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Dobrodošli u ZentithLLM",
+                "description": "Vaš lični AI asistent pokretan naprednim jezičkim modelima."
+            },
+            "onboarding_1": {
+                "title": "Odaberite svoj model",
+                "description": "Izaberite između različitih AI modela da biste pronašli onaj koji najbolje odgovara vašim potrebama."
+            },
+            "onboarding_2": {
+                "title": "Razgovarajte prirodno",
+                "description": "Vodite prirodne razgovore sa svojim AI asistentom."
+            },
+            "onboarding_3": {
+                "title": "Pratite performanse",
+                "description": "Pratite vreme odziva i metrike performansi modela."
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Uslovi i privatnost",
+            "tp_terms_title": "Uslovi",
+            "tp_privacy_title": "Privatnost",
+            "tp_accept_checkbox": "Pročitao/la sam i slažem se sa Uslovima i Politikom privatnosti",
+            "tp_accept_button": "Prihvatite"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Pitajte me bilo šta...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "Offline AI • Privatni AI",
+            "chat_select_model": "Odaberite model",
+            "response": [
+                {
+                    "response_caution_text": "AI odgovor može biti netačan. \n Molimo provjerite odgovor nezavisno.",
+                    "response_show_stats": "Prikaži statistiku",
+                    "response_hide_stats": "Sakrij statistiku",
+                    "response_stats_units": [
+                        {
+                            "seconds": "sec",
+                            "tokens_seconds": "tokena/s"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "1. token",
+                            "prefill_speed": "Prefill brzina",
+                            "decode_speed": "Brzina dekodiranja",
+                            "latency": "Latencija"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

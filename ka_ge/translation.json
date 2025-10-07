@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ხაზგარეშე AI • პირადი AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"კეთილი იყოს თქვენი მობრძანება ZentithLLM-ში",
+                "description":"თქვენი პერსონალური AI ასისტენტი, რომელიც მუშაობს მოწინავე ენობრივი მოდელებით."
+            },
+            "onboarding_1":{
+                "title":"აირჩიეთ თქვენი მ���დელი",
+                "description":"აირჩიეთ სხვადასხვა AI მოდელებიდან, რათა იპოვოთ ის, რომელიც საუკეთესოდ შეესაბამება თქვენს საჭიროებებს"
+            },
+            "onboarding_2":{
+                "title":"ესაუბრეთ ბუნებრივად",
+                "description":"გაქვთ ბუნებრივი საუბრები თქვენს AI ასისტენტთან"
+            },
+            "onboarding_3":{
+                "title":"აკონტროლეთ შესრულება",
+                "description":"აკონტროლეთ პასუხის დრო და მოდელის შესრულების მეტრიკები"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"წესები და კონფიდენციალურობა",
+            "tp_terms_title":"წესები",
+            "tp_privacy_title":"კონფიდენციალურობა",
+            "tp_accept_checkbox":"მე წავიკითხე და ვეთანხმები წესებსა და კონფიდენციალურობის პოლიტიკას",
+            "tp_accept_button":"მიღება"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"მკითხეთ რამე...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ხაზგარეშე AI • პირადი AI",
+            "chat_select_model":"აირჩიეთ მოდელი",
+            "response":[{"response_caution_text":"AI პასუხი შეიძლება არასწორი იყოს. \n გთხოვთ, დამოუკიდებლად შეამოწმოთ პასუხი.","response_show_stats":"აჩვენეთ სტატისტიკა","response_hide_stats":"დამალეთ სტატისტიკა","response_stats_units":[{"seconds":"წმ","tokens_seconds":"tokens/წმ"}],"response_stats_titles":[{"1st_token":"1-ლი ტოკენი","prefill_speed":"Prefill სიჩქარე","decode_speed":"Decode სიჩქარე","latency":"დაყოვნება"}]}]}
+    ]
+}

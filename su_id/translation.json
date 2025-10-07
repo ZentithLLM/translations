@@ -1,0 +1,65 @@
+{
+    "splash_screen": [
+        {
+            "splash_screen_tagline": "AI Offline • AI Pribadi"
+        }
+    ],
+    "onboarding": [
+        {
+            "onboarding_0": {
+                "title": "Wilujeng sumping di ZentithLLM",
+                "description": "Asisten AI pribadi anjeun anu didukung ku modél basa canggih."
+            },
+            "onboarding_1": {
+                "title": "Pilih Modél Anjeun",
+                "description": "Pilih tina sababaraha modél AI pikeun mendakan anu paling cocog sareng kabutuhan anjeun"
+            },
+            "onboarding_2": {
+                "title": "Ngobrol Sacara Alami",
+                "description": "Ngobrol sacara alami sareng asisten AI anjeun"
+            },
+            "onboarding_3": {
+                "title": "Lacak Kinerja",
+                "description": "Pantau waktos réspon sareng metrik kinerja modél"
+            }
+        }
+    ],
+    "terms_and_privacy": [
+        {
+            "tp_title": "Sarat & Privasi",
+            "tp_terms_title": "Sarat",
+            "tp_privacy_title": "Privasi",
+            "tp_accept_checkbox": "Kuring parantos maca sareng satuju kana Sarat sareng Kabijakan Privasi",
+            "tp_accept_button": "Tampa"
+        }
+    ],
+    "chat_screen": [
+        {
+            "chat_input_placeholder": "Tanya naon waé...",
+            "chat_title": "ZentithLLM",
+            "chat_description": "AI Offline • AI Pribadi",
+            "chat_select_model": "Pilih Modél",
+            "response": [
+                {
+                    "response_caution_text": "Réspon AI tiasa salah.\nMangga pariksa waleran sacara mandiri.",
+                    "response_show_stats": "Témbongkeun Stats",
+                    "response_hide_stats": "Sumputkeun Stats",
+                    "response_stats_units": [
+                        {
+                            "seconds": "sec",
+                            "tokens_seconds": "token/s"
+                        }
+                    ],
+                    "response_stats_titles": [
+                        {
+                            "1st_token": "token kahiji",
+                            "prefill_speed": "Prefill speed",
+                            "decode_speed": "Decode speed",
+                            "latency": "Latency"
+                        }
+                    ]
+                }
+            ]
+        }
+    ]
+}

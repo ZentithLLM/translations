@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ذكاء اصطناعي غير متصل • ذكاء اصطناعي خاص"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"مرحبًا بك في ZentithLLM",
+                "description":"مساعدك الشخصي بالذكاء الاصطناعي مدعوم بنماذج لغوية متقدمة."
+            },
+            "onboarding_1":{
+                "title":"اختر نموذجك",
+                "description":"اختر من بين نماذج الذكاء الاصطناعي المختلفة للعثور على الأنسب لاحتياجاتك"
+            },
+            "onboarding_2":{
+                "title":"تحدث بشكل طبيعي",
+                "description":"أجرِ محادثات طبيعية مع مساعدك بالذكاء الاصطناعي"
+            },
+            "onboarding_3":{
+                "title":"تتبع الأداء",
+                "description":"راقب أوقات الاستجابة ومقاييس أداء النموذج"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"الشروط والخصوصية",
+            "tp_terms_title":"الشروط",
+            "tp_privacy_title":"الخصوصية",
+            "tp_accept_checkbox":"لقد قرأت ووافقت على الشروط وسياسة الخصوصية",
+            "tp_accept_button":"قبول"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"اسألني أي شيء...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ذكاء اصطناعي غير متصل • ذكاء اصطناعي خاص",
+            "chat_select_model":"اختر النموذج",
+            "response":[{"response_caution_text":"قد يكون رد الذكاء الاصطناعي غير صحيح. \n يرجى التحقق من الإجابة بشكل مستقل.","response_show_stats":"عرض الإحصائيات","response_hide_stats":"إخفاء الإحصائيات","response_stats_units":[{"seconds":"ثانية","tokens_seconds":"رموز/ثانية"}],"response_stats_titles":[{"1st_token":"الرمز الأول","prefill_speed":"سرعة الملء المسبق","decode_speed":"سرعة فك التشفير","latency":"زمن الاستجابة"}]}]}
+]
+}

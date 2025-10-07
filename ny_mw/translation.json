@@ -1,0 +1,53 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"AI Yopanda Maukonde • AI Yanu Payekha"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"Landirani ku ZentithLLM",
+                "description":"Wothandizira wanu wa AI wamphamvu, wopangidwa ndi zitsanzo zolankhula zapamwamba."
+            },
+            "onboarding_1":{
+                "title":"Sankhani Chitsanzo Chanu",
+                "description":"Sankhani kuchokera ku mitundu yosiyanasiyana ya AI kuti mupeze yomwe ikugwirizana ndi zosowa zanu."
+            },
+            "onboarding_2":{
+                "title":"Kambiranani Mwachilengedwe",
+                "description":"Kambiranani mwachilengedwe ndi wothandizira wanu wa AI."
+            },
+            "onboarding_3":{
+                "title":"Onani Zochita",
+                "description":"Yang'anirani nthawi yoyankhira ndi njira zowunikira momwe chitsanzo chikuyendera."
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"Malamulo & Zachinsinsi",
+            "tp_terms_title":"Malamulo",
+            "tp_privacy_title":"Zachinsinsi",
+            "tp_accept_checkbox":"Ndaŵerenga ndipo ndavomereza Malamulo ndi Ndondomeko ya Zachinsinsi.",
+            "tp_accept_button":"Landirani"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"Nifunseni chilichonse...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"AI Yopanda Maukonde • AI Yanu Payekha",
+            "chat_select_model":"Sankhani Chitsanzo",
+            "response":[
+                {
+                    "response_caution_text":"Yankho la AI likhoza kukhala losavomerezeka.\n Chonde onani yankho palokha.",
+                    "response_show_stats":"Onetsani Zomwe Zili",
+                    "response_hide_stats":"Bisani Zomwe Zili",
+                    "response_stats_units":[{"seconds":"sec","tokens_seconds":"tokens/s"}],
+                    "response_stats_titles":[{"1st_token":"tokeni yoyamba","prefill_speed":"Liwiro la Prefill","decode_speed":"Liwiro la Decode","latency":"Latency"}]
+                }
+            ]
+        }
+    ]
+}

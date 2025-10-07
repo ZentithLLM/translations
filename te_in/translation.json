@@ -1,0 +1,44 @@
+{
+    "splash_screen":[
+        {
+            "splash_screen_tagline":"ఆఫ్‌లైన్ AI • ప్రైవేట్ AI"
+        }
+    ],
+    "onboarding":[
+        {
+            "onboarding_0":{
+                "title":"ZentithLLMకి స్వాగతం",
+                "description":"అధునాతన భాషా నమూనాలతో నడిచే మీ వ్యక్తిగత AI సహాయకుడు."
+            },
+            "onboarding_1":{
+                "title":"మీ మోడల్‌ను ఎంచుకోండి",
+                "description":"మీ అవసరాలకు సరిపోయేదాన్��ి కనుగొనడానికి వివిధ AI మోడళ్ల నుండి ఎంచుకోండి"
+            },
+            "onboarding_2":{
+                "title":"సహజంగా చాట్ చేయండి",
+                "description":"మీ AI సహాయకుడితో సహజ సంభాషణలు చేయండి"
+            },
+            "onboarding_3":{
+                "title":"పనితీరును ట్రాక్ చేయండి",
+                "description":"ప్రతిస్పందన సమయాలు మరియు మోడల్ పనితీరు కొలమానాలను పర్యవేక్షించండి"
+            }
+        }
+    ],
+    "terms_and_privacy":[
+        {
+            "tp_title":"నియమాలు & గోప్యత",
+            "tp_terms_title":"నియమాలు",
+            "tp_privacy_title":"గోప్యత",
+            "tp_accept_checkbox":"నేను నిబంధనలు మరియు గోప్యతా విధానాన్ని చదివి, అంగీకరిస్తున్నాను",
+            "tp_accept_button":"అంగీకరించు"
+        }
+    ],
+    "chat_screen":[
+        {
+            "chat_input_placeholder":"నన్ను ఏదైనా అడగండి...",
+            "chat_title":"ZentithLLM",
+            "chat_description":"ఆఫ్‌లైన్ AI • ప్రైవేట్ AI",
+            "chat_select_model":"మోడల్‌ను ఎంచుకోండి",
+            "response":[{"response_caution_text":"AI ప్రతిస్పందన తప్పుగా ఉండవచ్చు. \n దయచేసి సమాధానాన్ని స్వతంత్రంగా తనిఖీ చేయండి.","response_show_stats":"గణాంకాలను చూపించు","response_hide_stats":"గణాంకాలను దాచు","response_stats_units":[{"seconds":"సెక","tokens_seconds":"టోకెన్లు/సె"}],"response_stats_titles":[{"1st_token":"1వ టోకెన్","prefill_speed":"ప్రిఫిల్ వేగం","decode_speed":"డీకోడ్ వేగం","latency":"జాప్యం"}]}]}
+]
+}
